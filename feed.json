@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T14:24:19.952408+00:00",
+  "updatedAt": "2026-12-01T20:21:36.696354+00:00",
   "videos": [
     {
       "id": "yCCqtLEhVRk",
@@ -85,6 +85,18 @@
         "street"
       ],
       "url": "https://www.youtube.com/watch?v=JcXQ4jm4_kQ"
+    },
+    {
+      "id": "l-iX1jQyT1o",
+      "title": "We Spent a Month Snowboarding Across Japan in a Van | Full Film",
+      "channel": "Japan Snow",
+      "published": "2026-11-30T02:05:11Z",
+      "thumbnail": "https://i.ytimg.com/vi/l-iX1jQyT1o/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "film"
+      ],
+      "url": "https://www.youtube.com/watch?v=l-iX1jQyT1o"
     },
     {
       "id": "qIilcmaD1Jc",
@@ -217,6 +229,18 @@
         "competition"
       ],
       "url": "https://www.youtube.com/watch?v=ulxE1B_MYhs"
+    },
+    {
+      "id": "xJPX6gccRRM",
+      "title": "WHAT A WIN!! | Mathilde Gremaud wins the first Big Air of the season | FIS Park and Pipe",
+      "channel": "Ski & Snowboard World Cup",
+      "published": "2026-11-27T23:50:26Z",
+      "thumbnail": "https://i.ytimg.com/vi/xJPX6gccRRM/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "competition"
+      ],
+      "url": "https://www.youtube.com/watch?v=xJPX6gccRRM"
     },
     {
       "id": "iYrixnEdGmQ",
@@ -543,6 +567,18 @@
       "url": "https://www.youtube.com/watch?v=smpFnhtj9ws"
     },
     {
+      "id": "6bcr7hxroW0",
+      "title": "SLINGSHOT | Salomon Snowboards ft. Blake Moller &amp; Nils Mindnich",
+      "channel": "Salomon Snowboards",
+      "published": "2026-11-17T15:30:34Z",
+      "thumbnail": "https://i.ytimg.com/vi/6bcr7hxroW0/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "film"
+      ],
+      "url": "https://www.youtube.com/watch?v=6bcr7hxroW0"
+    },
+    {
       "id": "jr510ak9EjA",
       "title": "Mammoth Nov 16 SNOWSTORM DEEP POWDER RUNS! #mammoth #snow #snowboarding",
       "channel": "Rotems Adventures",
@@ -553,6 +589,18 @@
         "powder"
       ],
       "url": "https://www.youtube.com/watch?v=jr510ak9EjA"
+    },
+    {
+      "id": "MEYC0yrbZB4",
+      "title": "Fast in slow motion #youtubeshorts #skating #skatingchannel #skating  #movie #youtubealternative",
+      "channel": "Sunday Francis U",
+      "published": "2026-11-16T21:15:50Z",
+      "thumbnail": "https://i.ytimg.com/vi/MEYC0yrbZB4/hqdefault.jpg",
+      "sport": "skate",
+      "styles": [
+        "film"
+      ],
+      "url": "https://www.youtube.com/watch?v=MEYC0yrbZB4"
     },
     {
       "id": "PEHbE10ZBxA",
@@ -687,6 +735,18 @@
       "url": "https://www.youtube.com/watch?v=j1xjt4K0g_8"
     },
     {
+      "id": "Uzm9iSyjgh0",
+      "title": "FISE SHANGHAI 26 | ROLLERBLADING Battles Top 8 - Pro Final",
+      "channel": "Joe Atkinson",
+      "published": "2026-11-11T18:00:08Z",
+      "thumbnail": "https://i.ytimg.com/vi/Uzm9iSyjgh0/hqdefault.jpg",
+      "sport": "skate",
+      "styles": [
+        "competition"
+      ],
+      "url": "https://www.youtube.com/watch?v=Uzm9iSyjgh0"
+    },
+    {
       "id": "YtBYG-jkTqw",
       "title": "GRAVITY DEFYING Inside the Epic Showdown for Snow League Supremacy 🚀🏔️⚡",
       "channel": "FUEL TV",
@@ -723,16 +783,16 @@
       "url": "https://www.youtube.com/watch?v=_iel8f95DcA"
     },
     {
-      "id": "jsWeB4R-8Jc",
-      "title": "Munster Films – Episode 5: White Dreams | Keaton Roper &amp; Ty Desrochers",
-      "channel": "Munster Films",
-      "published": "2026-11-10T01:19:59Z",
-      "thumbnail": "https://i.ytimg.com/vi/jsWeB4R-8Jc/hqdefault.jpg",
+      "id": "EkEP9477WJM",
+      "title": "WAYWARD | How Women Changed Snowboarding - Official Trailer 2026",
+      "channel": "TOMBOY MEDIA",
+      "published": "2026-11-10T02:49:03Z",
+      "thumbnail": "https://i.ytimg.com/vi/EkEP9477WJM/hqdefault.jpg",
       "sport": "snow",
       "styles": [
         "film"
       ],
-      "url": "https://www.youtube.com/watch?v=jsWeB4R-8Jc"
+      "url": "https://www.youtube.com/watch?v=EkEP9477WJM"
     },
     {
       "id": "eSRWXLyk6Ss",
@@ -759,16 +819,16 @@
       "url": "https://www.youtube.com/watch?v=H8hET3XbuJw"
     },
     {
-      "id": "Ul_mDHXzODI",
-      "title": "Can You Snowboard in a T-Shirt at Palisades Tahoe? #snowboarding #palisades",
-      "channel": "Rotems Adventures",
-      "published": "2026-11-09T04:00:21Z",
-      "thumbnail": "https://i.ytimg.com/vi/Ul_mDHXzODI/hqdefault.jpg",
-      "sport": "snow",
+      "id": "zoGFa_cBexc",
+      "title": "Guy Azulay gets one upped by Guy Mariano in WKND skateboards full length JIT #skateboarding #skit",
+      "channel": "SkateEnsurance",
+      "published": "2026-11-09T04:32:57Z",
+      "thumbnail": "https://i.ytimg.com/vi/zoGFa_cBexc/hqdefault.jpg",
+      "sport": "skate",
       "styles": [
         "film"
       ],
-      "url": "https://www.youtube.com/watch?v=Ul_mDHXzODI"
+      "url": "https://www.youtube.com/watch?v=zoGFa_cBexc"
     },
     {
       "id": "Rg-1S4U2op0",
@@ -781,18 +841,6 @@
         "competition"
       ],
       "url": "https://www.youtube.com/watch?v=Rg-1S4U2op0"
-    },
-    {
-      "id": "M_BWKvOdwL0",
-      "title": "The Craziest snowboarding I’ve ever filmed #snowboarding",
-      "channel": "Theprocam",
-      "published": "2026-11-08T18:11:21Z",
-      "thumbnail": "https://i.ytimg.com/vi/M_BWKvOdwL0/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "film"
-      ],
-      "url": "https://www.youtube.com/watch?v=M_BWKvOdwL0"
     },
     {
       "id": "Rb7-8cYlJRA",
