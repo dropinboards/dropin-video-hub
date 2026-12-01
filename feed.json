@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T08:45:15.953957+00:00",
+  "updatedAt": "2026-12-01T14:24:19.952408+00:00",
   "videos": [
     {
       "id": "yCCqtLEhVRk",
@@ -85,18 +85,6 @@
         "street"
       ],
       "url": "https://www.youtube.com/watch?v=JcXQ4jm4_kQ"
-    },
-    {
-      "id": "jbk4Pzl4oVk",
-      "title": "Second Hand Smoke | Full Skate, Surf &amp; Cult Film Mixtape (51-Min Pirate Broadcast)",
-      "channel": "RONIN gold",
-      "published": "2026-11-30T02:48:32Z",
-      "thumbnail": "https://i.ytimg.com/vi/jbk4Pzl4oVk/hqdefault.jpg",
-      "sport": "skate",
-      "styles": [
-        "film"
-      ],
-      "url": "https://www.youtube.com/watch?v=jbk4Pzl4oVk"
     },
     {
       "id": "qIilcmaD1Jc",
@@ -1118,18 +1106,6 @@
         "competition"
       ],
       "url": "https://www.youtube.com/watch?v=7B1p64YgiZk"
-    },
-    {
-      "id": "BV8ifmMusTs",
-      "title": "1ST PLACE SKATEBOARDING PRO MEN BATTLE - FISE SHANGHAI 2026",
-      "channel": "FISE",
-      "published": "2026-10-17T11:44:03Z",
-      "thumbnail": "https://i.ytimg.com/vi/BV8ifmMusTs/hqdefault.jpg",
-      "sport": "skate",
-      "styles": [
-        "competition"
-      ],
-      "url": "https://www.youtube.com/watch?v=BV8ifmMusTs"
     }
   ]
 }
