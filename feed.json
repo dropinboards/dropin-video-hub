@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-11-30T19:24:24.857687+00:00",
+  "updatedAt": "2026-12-01T02:10:28.361487+00:00",
   "videos": [
+    {
+      "id": "yCCqtLEhVRk",
+      "title": "Second Hand Smoke | Full Skate, Surf &amp; Cult Film Mixtape (52-Min Pirate Broadcast)",
+      "channel": "RONIN gold",
+      "published": "2026-11-30T22:41:42Z",
+      "thumbnail": "https://i.ytimg.com/vi/yCCqtLEhVRk/hqdefault.jpg",
+      "sport": "skate",
+      "styles": [
+        "film"
+      ],
+      "url": "https://www.youtube.com/watch?v=yCCqtLEhVRk"
+    },
     {
       "id": "3q-9mtYO1Q0",
       "title": "Not Another Skateboarding Video 6: 2016 Silent Skate Film",
@@ -75,18 +87,6 @@
       "url": "https://www.youtube.com/watch?v=JcXQ4jm4_kQ"
     },
     {
-      "id": "jbk4Pzl4oVk",
-      "title": "Second Hand Smoke | Full Skate, Surf &amp; Cult Film Mixtape (51-Min Pirate Broadcast)",
-      "channel": "RONIN gold",
-      "published": "2026-11-30T02:48:32Z",
-      "thumbnail": "https://i.ytimg.com/vi/jbk4Pzl4oVk/hqdefault.jpg",
-      "sport": "skate",
-      "styles": [
-        "film"
-      ],
-      "url": "https://www.youtube.com/watch?v=jbk4Pzl4oVk"
-    },
-    {
       "id": "qIilcmaD1Jc",
       "title": "Room#101.3",
       "channel": "Kanato Iwai",
@@ -157,6 +157,18 @@
         "film"
       ],
       "url": "https://www.youtube.com/watch?v=subOtKygxIo"
+    },
+    {
+      "id": "wc9HRJCts3A",
+      "title": "Men&#39;s &amp; Women&#39;s Snowboard Big Air, Innsbruck (AUT) | Highlights | FIS Park &amp; Pipe",
+      "channel": "Ski & Snowboard World Cup",
+      "published": "2026-11-28T22:35:07Z",
+      "thumbnail": "https://i.ytimg.com/vi/wc9HRJCts3A/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "competition"
+      ],
+      "url": "https://www.youtube.com/watch?v=wc9HRJCts3A"
     },
     {
       "id": "-S_ymINU5U8",
@@ -373,18 +385,6 @@
         "film"
       ],
       "url": "https://www.youtube.com/watch?v=C8c1oEG8TUI"
-    },
-    {
-      "id": "gjRp8IFgWSQ",
-      "title": "You Don&#39;t Understand How Gnarly This Is",
-      "channel": "Dan Corrigan",
-      "published": "2026-11-22T20:15:31Z",
-      "thumbnail": "https://i.ytimg.com/vi/gjRp8IFgWSQ/hqdefault.jpg",
-      "sport": "skate",
-      "styles": [
-        "technical"
-      ],
-      "url": "https://www.youtube.com/watch?v=gjRp8IFgWSQ"
     },
     {
       "id": "GwDG0_YlPeg",
@@ -795,18 +795,6 @@
       "url": "https://www.youtube.com/watch?v=PWM-kgXGsWc"
     },
     {
-      "id": "2XnLNbf2Z9Y",
-      "title": "2027 K2 Alchemist Snowboard: Charging Deep Powder &amp; Tight Trees in Jackson Hole K2 Alchemist Review",
-      "channel": "Mountain Weekly News",
-      "published": "2026-11-07T18:41:25Z",
-      "thumbnail": "https://i.ytimg.com/vi/2XnLNbf2Z9Y/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "powder"
-      ],
-      "url": "https://www.youtube.com/watch?v=2XnLNbf2Z9Y"
-    },
-    {
       "id": "Rb7-8cYlJRA",
       "title": "Travis Rice POV: deep powder pillow line ❄️. One line. No cuts.” #snowboarding #boafitsystem",
       "channel": "BOA Fit System",
@@ -1130,30 +1118,6 @@
         "competition"
       ],
       "url": "https://www.youtube.com/watch?v=BV8ifmMusTs"
-    },
-    {
-      "id": "bm6TN295CYc",
-      "title": "Men&#39;s Street Quarterfinal | Skateboarding World Championships | WSG ASU26",
-      "channel": "World Skate SB",
-      "published": "2026-10-16T20:50:26Z",
-      "thumbnail": "https://i.ytimg.com/vi/bm6TN295CYc/hqdefault.jpg",
-      "sport": "skate",
-      "styles": [
-        "competition"
-      ],
-      "url": "https://www.youtube.com/watch?v=bm6TN295CYc"
-    },
-    {
-      "id": "mSI50za_3TU",
-      "title": "RAYSSA LEAL E MAIS CINCO BRASILEIRAS AVANÇAM NO MUNDIAL DE SKATE STREET",
-      "channel": "Itatiaia Esporte",
-      "published": "2026-10-16T20:15:23Z",
-      "thumbnail": "https://i.ytimg.com/vi/mSI50za_3TU/hqdefault.jpg",
-      "sport": "skate",
-      "styles": [
-        "competition"
-      ],
-      "url": "https://www.youtube.com/watch?v=mSI50za_3TU"
     }
   ]
 }
