@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-01T20:21:36.696354+00:00",
+  "updatedAt": "2026-12-02T02:32:32.697887+00:00",
   "videos": [
+    {
+      "id": "hbUYDA2Xi5g",
+      "title": "YIN - Daria Fuchs (Full Film)",
+      "channel": "Fjällräven",
+      "published": "2026-12-01T14:41:58Z",
+      "thumbnail": "https://i.ytimg.com/vi/hbUYDA2Xi5g/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "film"
+      ],
+      "url": "https://www.youtube.com/watch?v=hbUYDA2Xi5g"
+    },
     {
       "id": "yCCqtLEhVRk",
       "title": "Second Hand Smoke | Full Skate, Surf &amp; Cult Film Mixtape (52-Min Pirate Broadcast)",
@@ -447,6 +459,18 @@
       "url": "https://www.youtube.com/watch?v=94VAhki4S-0"
     },
     {
+      "id": "Bz-1xNAZUJg",
+      "title": "35+ Mins of POV Powder Skiing in Japan | Lo-Fi Mix",
+      "channel": "Blaize Kelly",
+      "published": "2026-11-21T08:00:28Z",
+      "thumbnail": "https://i.ytimg.com/vi/Bz-1xNAZUJg/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "powder"
+      ],
+      "url": "https://www.youtube.com/watch?v=Bz-1xNAZUJg"
+    },
+    {
       "id": "fMBPewIAZto",
       "title": "INVITATION LOCKED: Sam Kuch | Ski | Natural Selection Tour",
       "channel": "Natural Selection Tour",
@@ -783,18 +807,6 @@
       "url": "https://www.youtube.com/watch?v=_iel8f95DcA"
     },
     {
-      "id": "EkEP9477WJM",
-      "title": "WAYWARD | How Women Changed Snowboarding - Official Trailer 2026",
-      "channel": "TOMBOY MEDIA",
-      "published": "2026-11-10T02:49:03Z",
-      "thumbnail": "https://i.ytimg.com/vi/EkEP9477WJM/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "film"
-      ],
-      "url": "https://www.youtube.com/watch?v=EkEP9477WJM"
-    },
-    {
       "id": "eSRWXLyk6Ss",
       "title": "Combo line from Roope Rautiainen&#39;s new street part",
       "channel": "The Bomb Hole Podcast",
@@ -817,18 +829,6 @@
         "backcountry"
       ],
       "url": "https://www.youtube.com/watch?v=H8hET3XbuJw"
-    },
-    {
-      "id": "zoGFa_cBexc",
-      "title": "Guy Azulay gets one upped by Guy Mariano in WKND skateboards full length JIT #skateboarding #skit",
-      "channel": "SkateEnsurance",
-      "published": "2026-11-09T04:32:57Z",
-      "thumbnail": "https://i.ytimg.com/vi/zoGFa_cBexc/hqdefault.jpg",
-      "sport": "skate",
-      "styles": [
-        "film"
-      ],
-      "url": "https://www.youtube.com/watch?v=zoGFa_cBexc"
     },
     {
       "id": "Rg-1S4U2op0",
@@ -1105,55 +1105,6 @@
         "film"
       ],
       "url": "https://www.youtube.com/watch?v=hXJUu1qSBNY"
-    },
-    {
-      "id": "p_HkDok3rUA",
-      "title": "World Championships 2026 - Men’s STREET Semifinals",
-      "channel": "firecracker3000",
-      "published": "2026-10-18T00:09:00Z",
-      "thumbnail": "https://i.ytimg.com/vi/p_HkDok3rUA/hqdefault.jpg",
-      "sport": "skate",
-      "styles": [
-        "competition"
-      ],
-      "url": "https://www.youtube.com/watch?v=p_HkDok3rUA"
-    },
-    {
-      "id": "Rp3Bny-y-2c",
-      "title": "Men&#39;s Street Semifinal | Skateboarding World Championships | WSG ASU26",
-      "channel": "World Skate SB",
-      "published": "2026-10-17T22:45:04Z",
-      "thumbnail": "https://i.ytimg.com/vi/Rp3Bny-y-2c/hqdefault.jpg",
-      "sport": "skate",
-      "styles": [
-        "street",
-        "competition"
-      ],
-      "url": "https://www.youtube.com/watch?v=Rp3Bny-y-2c"
-    },
-    {
-      "id": "gAETNvxg9fo",
-      "title": "GIOVANNI VIANNA E IVAN MONTEIRO NA FINAL",
-      "channel": "Olimpíada Todo Dia",
-      "published": "2026-10-17T22:19:32Z",
-      "thumbnail": "https://i.ytimg.com/vi/gAETNvxg9fo/hqdefault.jpg",
-      "sport": "skate",
-      "styles": [
-        "competition"
-      ],
-      "url": "https://www.youtube.com/watch?v=gAETNvxg9fo"
-    },
-    {
-      "id": "7B1p64YgiZk",
-      "title": "FISE SHANGHAI 26 | Skateboarding Pro Men Battles Top 8 - Final",
-      "channel": "FISE",
-      "published": "2026-10-17T20:54:06Z",
-      "thumbnail": "https://i.ytimg.com/vi/7B1p64YgiZk/hqdefault.jpg",
-      "sport": "skate",
-      "styles": [
-        "competition"
-      ],
-      "url": "https://www.youtube.com/watch?v=7B1p64YgiZk"
     }
   ]
 }
