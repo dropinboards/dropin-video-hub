@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-02T08:46:32.802977+00:00",
+  "updatedAt": "2026-12-02T14:33:09.223846+00:00",
   "videos": [
+    {
+      "id": "rqbOK4mgpYk",
+      "title": "DIÁRIO DO SKATE | STREET OU PARK? | 02/12",
+      "channel": "AllSports Brasil",
+      "published": "2026-12-02T14:08:53Z",
+      "thumbnail": "https://i.ytimg.com/vi/rqbOK4mgpYk/hqdefault.jpg",
+      "sport": "skate",
+      "styles": [
+        "competition"
+      ],
+      "url": "https://www.youtube.com/watch?v=rqbOK4mgpYk"
+    },
     {
       "id": "hbUYDA2Xi5g",
       "title": "YIN - Daria Fuchs (Full Film)",
@@ -615,18 +627,6 @@
       "url": "https://www.youtube.com/watch?v=jr510ak9EjA"
     },
     {
-      "id": "MEYC0yrbZB4",
-      "title": "Fast in slow motion #youtubeshorts #skating #skatingchannel #skating  #movie #youtubealternative",
-      "channel": "Sunday Francis U",
-      "published": "2026-11-16T21:15:50Z",
-      "thumbnail": "https://i.ytimg.com/vi/MEYC0yrbZB4/hqdefault.jpg",
-      "sport": "skate",
-      "styles": [
-        "film"
-      ],
-      "url": "https://www.youtube.com/watch?v=MEYC0yrbZB4"
-    },
-    {
       "id": "PEHbE10ZBxA",
       "title": "This is an All Skate! Everybody Skate!",
       "channel": "Stillness Engine",
@@ -1081,18 +1081,6 @@
         "competition"
       ],
       "url": "https://www.youtube.com/watch?v=vI4PocxQehM"
-    },
-    {
-      "id": "8SV54KvVK3o",
-      "title": "Final do Mundial de skate street hoje: Rayssa e Maria Lúcia, horário e onde assistir #Shorts",
-      "channel": "Olympic Esportes",
-      "published": "2026-10-18T10:38:23Z",
-      "thumbnail": "https://i.ytimg.com/vi/8SV54KvVK3o/hqdefault.jpg",
-      "sport": "skate",
-      "styles": [
-        "competition"
-      ],
-      "url": "https://www.youtube.com/watch?v=8SV54KvVK3o"
     }
   ]
 }
