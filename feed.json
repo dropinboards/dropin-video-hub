@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T20:14:23.520356+00:00",
+  "updatedAt": "2026-12-03T02:45:54.741190+00:00",
   "videos": [
     {
       "id": "rqbOK4mgpYk",
@@ -267,6 +267,18 @@
       "url": "https://www.youtube.com/watch?v=ulxE1B_MYhs"
     },
     {
+      "id": "5FoFRo6DRUY",
+      "title": "First World Cup of the 2026/27 season | Big Air in Innsbruck! | FIS Park and Pipe",
+      "channel": "Ski & Snowboard World Cup",
+      "published": "2026-11-28T01:06:38Z",
+      "thumbnail": "https://i.ytimg.com/vi/5FoFRo6DRUY/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "competition"
+      ],
+      "url": "https://www.youtube.com/watch?v=5FoFRo6DRUY"
+    },
+    {
       "id": "xJPX6gccRRM",
       "title": "WHAT A WIN!! | Mathilde Gremaud wins the first Big Air of the season | FIS Park and Pipe",
       "channel": "Ski & Snowboard World Cup",
@@ -519,18 +531,6 @@
       "url": "https://www.youtube.com/watch?v=ZQ2fCMnF_p8"
     },
     {
-      "id": "2uEpFRx2Bg0",
-      "title": "Men&#39;s Qualifier Part 2 | WST World Cup Utsunomiya Street 2026",
-      "channel": "World Skate SB",
-      "published": "2026-11-20T10:09:51Z",
-      "thumbnail": "https://i.ytimg.com/vi/2uEpFRx2Bg0/hqdefault.jpg",
-      "sport": "skate",
-      "styles": [
-        "street"
-      ],
-      "url": "https://www.youtube.com/watch?v=2uEpFRx2Bg0"
-    },
-    {
       "id": "NkBSpDb3haY",
       "title": "1st run, 1st thoughts on the Capita Matriarch snowboard. Full vid on our channel!",
       "channel": "Sun & Ski Sports",
@@ -759,18 +759,6 @@
       "url": "https://www.youtube.com/watch?v=1tKVw2oKWs4"
     },
     {
-      "id": "EnObKjyNi94",
-      "title": "Where Is Your First Day This Ski Season? #snowboarding #palisades",
-      "channel": "Rotems Adventures",
-      "published": "2026-11-13T18:00:15Z",
-      "thumbnail": "https://i.ytimg.com/vi/EnObKjyNi94/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "film"
-      ],
-      "url": "https://www.youtube.com/watch?v=EnObKjyNi94"
-    },
-    {
       "id": "j1xjt4K0g_8",
       "title": "Exposure Skate 2026: Street and Bowl Pro Final Highlights",
       "channel": "The PLATFRM",
@@ -807,18 +795,6 @@
       "url": "https://www.youtube.com/watch?v=YtBYG-jkTqw"
     },
     {
-      "id": "9mrqRYBp_Qk",
-      "title": "John Dilo&#39;s &quot;Ultra Violence&quot; Jacuzzi Unlimited Part",
-      "channel": "ThrasherMagazine",
-      "published": "2026-11-11T17:00:24Z",
-      "thumbnail": "https://i.ytimg.com/vi/9mrqRYBp_Qk/hqdefault.jpg",
-      "sport": "skate",
-      "styles": [
-        "street"
-      ],
-      "url": "https://www.youtube.com/watch?v=9mrqRYBp_Qk"
-    },
-    {
       "id": "NZYZgN2-pOY",
       "title": "CLIFF HANGER | Extreme Ski &amp; Snowboard Action in Jackson Hole &amp; Japan | Full Adventure Film",
       "channel": "Adventure Sports TV",
@@ -829,6 +805,18 @@
         "film"
       ],
       "url": "https://www.youtube.com/watch?v=NZYZgN2-pOY"
+    },
+    {
+      "id": "_iel8f95DcA",
+      "title": "First Tracks: The Boot That Birthed Snowboarding",
+      "channel": "Nidecker Snowboards",
+      "published": "2026-11-10T16:00:38Z",
+      "thumbnail": "https://i.ytimg.com/vi/_iel8f95DcA/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "film"
+      ],
+      "url": "https://www.youtube.com/watch?v=_iel8f95DcA"
     },
     {
       "id": "eSRWXLyk6Ss",
@@ -951,18 +939,6 @@
       "url": "https://www.youtube.com/watch?v=uf3HUUjIZdg"
     },
     {
-      "id": "TvQP5zfcmSM",
-      "title": "Taihou Tokura&#39;s “T4” Part",
-      "channel": "ThrasherMagazine",
-      "published": "2026-11-02T17:00:20Z",
-      "thumbnail": "https://i.ytimg.com/vi/TvQP5zfcmSM/hqdefault.jpg",
-      "sport": "skate",
-      "styles": [
-        "street"
-      ],
-      "url": "https://www.youtube.com/watch?v=TvQP5zfcmSM"
-    },
-    {
       "id": "SpxCrM0vC4U",
       "title": "Arielle Gold&#39;s last run stole the bronze",
       "channel": "Alpine Edge TV",
@@ -1061,7 +1037,7 @@
     {
       "id": "TKvQnZjz97c",
       "title": "World Championships 2026 - Men&#39;s STREET FINAL",
-      "channel": "firecracker3000",
+      "channel": "g00six",
       "published": "2026-10-19T23:45:51Z",
       "thumbnail": "https://i.ytimg.com/vi/TKvQnZjz97c/hqdefault.jpg",
       "sport": "skate",
@@ -1093,30 +1069,6 @@
         "backcountry"
       ],
       "url": "https://www.youtube.com/watch?v=KX9kX4JQMGk"
-    },
-    {
-      "id": "GEYLGuVlxso",
-      "title": "Tampa Am 2026: Finals Webcast",
-      "channel": "Skatepark of Tampa",
-      "published": "2026-10-18T21:05:31Z",
-      "thumbnail": "https://i.ytimg.com/vi/GEYLGuVlxso/hqdefault.jpg",
-      "sport": "skate",
-      "styles": [
-        "competition"
-      ],
-      "url": "https://www.youtube.com/watch?v=GEYLGuVlxso"
-    },
-    {
-      "id": "vI4PocxQehM",
-      "title": "Street Finals | Skateboarding World Championships | WSG ASU26",
-      "channel": "World Skate SB",
-      "published": "2026-10-18T20:44:23Z",
-      "thumbnail": "https://i.ytimg.com/vi/vI4PocxQehM/hqdefault.jpg",
-      "sport": "skate",
-      "styles": [
-        "competition"
-      ],
-      "url": "https://www.youtube.com/watch?v=vI4PocxQehM"
     }
   ]
 }
