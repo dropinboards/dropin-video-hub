@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-03T08:54:14.157945+00:00",
+  "updatedAt": "2026-12-03T14:36:19.162863+00:00",
   "videos": [
+    {
+      "id": "Vp3xNNDb_n4",
+      "title": "WING SW67 | Riding Film Teaser | Makoto Iguchi | MOSS SNOWSTICK",
+      "channel": "moss snowstick",
+      "published": "2026-12-03T11:00:29Z",
+      "thumbnail": "https://i.ytimg.com/vi/Vp3xNNDb_n4/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "film"
+      ],
+      "url": "https://www.youtube.com/watch?v=Vp3xNNDb_n4"
+    },
+    {
+      "id": "Qehgf8ZMiDY",
+      "title": "CANNONBALL [Full Length]",
+      "channel": "ThrasherMagazine",
+      "published": "2026-12-02T17:00:38Z",
+      "thumbnail": "https://i.ytimg.com/vi/Qehgf8ZMiDY/hqdefault.jpg",
+      "sport": "skate",
+      "styles": [
+        "film"
+      ],
+      "url": "https://www.youtube.com/watch?v=Qehgf8ZMiDY"
+    },
     {
       "id": "rqbOK4mgpYk",
       "title": "DIÁRIO DO SKATE | STREET OU PARK? | 02/12",
@@ -135,30 +159,6 @@
       "url": "https://www.youtube.com/watch?v=l-iX1jQyT1o"
     },
     {
-      "id": "6OlpzkaKE4Q",
-      "title": "The Secret Final Teaser | North Lake Tahoe Snowboarding (2008)",
-      "channel": "Strive Productions",
-      "published": "2026-11-29T22:40:21Z",
-      "thumbnail": "https://i.ytimg.com/vi/6OlpzkaKE4Q/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "competition"
-      ],
-      "url": "https://www.youtube.com/watch?v=6OlpzkaKE4Q"
-    },
-    {
-      "id": "qIilcmaD1Jc",
-      "title": "Room#101.3",
-      "channel": "Kanato Iwai",
-      "published": "2026-11-29T10:41:28Z",
-      "thumbnail": "https://i.ytimg.com/vi/qIilcmaD1Jc/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "street"
-      ],
-      "url": "https://www.youtube.com/watch?v=qIilcmaD1Jc"
-    },
-    {
       "id": "M7cfzOvKqmw",
       "title": "First ever World Cup start and straight into finals 🔥",
       "channel": "Ski & Snowboard World Cup",
@@ -231,18 +231,6 @@
       "url": "https://www.youtube.com/watch?v=wc9HRJCts3A"
     },
     {
-      "id": "HM0jegVdImc",
-      "title": "Eli Bouchard is on TOP! | Winning Run | FIS Park &amp; Pipe",
-      "channel": "Ski & Snowboard World Cup",
-      "published": "2026-11-28T22:23:48Z",
-      "thumbnail": "https://i.ytimg.com/vi/HM0jegVdImc/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "competition"
-      ],
-      "url": "https://www.youtube.com/watch?v=HM0jegVdImc"
-    },
-    {
       "id": "-S_ymINU5U8",
       "title": "SUNOBODO | Unsupervised In Japan –  Snowboard Movie",
       "channel": "Reizōko",
@@ -277,6 +265,18 @@
         "film"
       ],
       "url": "https://www.youtube.com/watch?v=GizsknzZb6g"
+    },
+    {
+      "id": "QD3j8nB5p3k",
+      "title": "How Do You Film at Full Speed Without Falling? 🤯 #skiing  #filmmaking #shorts",
+      "channel": "Mirko Paoloni",
+      "published": "2026-11-28T10:00:09Z",
+      "thumbnail": "https://i.ytimg.com/vi/QD3j8nB5p3k/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "film"
+      ],
+      "url": "https://www.youtube.com/watch?v=QD3j8nB5p3k"
     },
     {
       "id": "ulxE1B_MYhs",
@@ -795,30 +795,6 @@
       "url": "https://www.youtube.com/watch?v=YtBYG-jkTqw"
     },
     {
-      "id": "NZYZgN2-pOY",
-      "title": "CLIFF HANGER | Extreme Ski &amp; Snowboard Action in Jackson Hole &amp; Japan | Full Adventure Film",
-      "channel": "Adventure Sports TV",
-      "published": "2026-11-10T23:00:31Z",
-      "thumbnail": "https://i.ytimg.com/vi/NZYZgN2-pOY/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "film"
-      ],
-      "url": "https://www.youtube.com/watch?v=NZYZgN2-pOY"
-    },
-    {
-      "id": "_iel8f95DcA",
-      "title": "First Tracks: The Boot That Birthed Snowboarding",
-      "channel": "Nidecker Snowboards",
-      "published": "2026-11-10T16:00:38Z",
-      "thumbnail": "https://i.ytimg.com/vi/_iel8f95DcA/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "film"
-      ],
-      "url": "https://www.youtube.com/watch?v=_iel8f95DcA"
-    },
-    {
       "id": "eSRWXLyk6Ss",
       "title": "Combo line from Roope Rautiainen&#39;s new street part",
       "channel": "The Bomb Hole Podcast",
@@ -939,6 +915,18 @@
       "url": "https://www.youtube.com/watch?v=uf3HUUjIZdg"
     },
     {
+      "id": "mz9rJeLJV5w",
+      "title": "SLS Paris 2026 Men&#39;s Final | FULL COMPETITION",
+      "channel": "SLS",
+      "published": "2026-11-02T01:35:52Z",
+      "thumbnail": "https://i.ytimg.com/vi/mz9rJeLJV5w/hqdefault.jpg",
+      "sport": "skate",
+      "styles": [
+        "competition"
+      ],
+      "url": "https://www.youtube.com/watch?v=mz9rJeLJV5w"
+    },
+    {
       "id": "SpxCrM0vC4U",
       "title": "Arielle Gold&#39;s last run stole the bronze",
       "channel": "Alpine Edge TV",
@@ -1045,30 +1033,6 @@
         "competition"
       ],
       "url": "https://www.youtube.com/watch?v=TKvQnZjz97c"
-    },
-    {
-      "id": "L8tTh4-scuA",
-      "title": "Freerider Pro: Der neue Skitourenrucksack",
-      "channel": "deuter",
-      "published": "2026-10-19T14:25:37Z",
-      "thumbnail": "https://i.ytimg.com/vi/L8tTh4-scuA/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "backcountry"
-      ],
-      "url": "https://www.youtube.com/watch?v=L8tTh4-scuA"
-    },
-    {
-      "id": "KX9kX4JQMGk",
-      "title": "Freerider Pro: La nueva mochila para esquí de travesía",
-      "channel": "deuter",
-      "published": "2026-10-19T14:25:34Z",
-      "thumbnail": "https://i.ytimg.com/vi/KX9kX4JQMGk/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "backcountry"
-      ],
-      "url": "https://www.youtube.com/watch?v=KX9kX4JQMGk"
     }
   ]
 }
