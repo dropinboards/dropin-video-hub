@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T02:45:54.741190+00:00",
+  "updatedAt": "2026-12-03T08:54:14.157945+00:00",
   "videos": [
     {
       "id": "rqbOK4mgpYk",
@@ -135,6 +135,18 @@
       "url": "https://www.youtube.com/watch?v=l-iX1jQyT1o"
     },
     {
+      "id": "6OlpzkaKE4Q",
+      "title": "The Secret Final Teaser | North Lake Tahoe Snowboarding (2008)",
+      "channel": "Strive Productions",
+      "published": "2026-11-29T22:40:21Z",
+      "thumbnail": "https://i.ytimg.com/vi/6OlpzkaKE4Q/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "competition"
+      ],
+      "url": "https://www.youtube.com/watch?v=6OlpzkaKE4Q"
+    },
+    {
       "id": "qIilcmaD1Jc",
       "title": "Room#101.3",
       "channel": "Kanato Iwai",
@@ -219,6 +231,18 @@
       "url": "https://www.youtube.com/watch?v=wc9HRJCts3A"
     },
     {
+      "id": "HM0jegVdImc",
+      "title": "Eli Bouchard is on TOP! | Winning Run | FIS Park &amp; Pipe",
+      "channel": "Ski & Snowboard World Cup",
+      "published": "2026-11-28T22:23:48Z",
+      "thumbnail": "https://i.ytimg.com/vi/HM0jegVdImc/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "competition"
+      ],
+      "url": "https://www.youtube.com/watch?v=HM0jegVdImc"
+    },
+    {
       "id": "-S_ymINU5U8",
       "title": "SUNOBODO | Unsupervised In Japan –  Snowboard Movie",
       "channel": "Reizōko",
@@ -301,18 +325,6 @@
         "competition"
       ],
       "url": "https://www.youtube.com/watch?v=iYrixnEdGmQ"
-    },
-    {
-      "id": "G1khJEVnbrs",
-      "title": "Giant Snowboard jump in the city!",
-      "channel": "Unsanctioned ",
-      "published": "2026-11-27T21:57:14Z",
-      "thumbnail": "https://i.ytimg.com/vi/G1khJEVnbrs/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "competition"
-      ],
-      "url": "https://www.youtube.com/watch?v=G1khJEVnbrs"
     },
     {
       "id": "sdySodm378A",
@@ -493,18 +505,6 @@
         "competition"
       ],
       "url": "https://www.youtube.com/watch?v=94VAhki4S-0"
-    },
-    {
-      "id": "Bz-1xNAZUJg",
-      "title": "35+ Mins of POV Powder Skiing in Japan | Lo-Fi Mix",
-      "channel": "Blaize Kelly",
-      "published": "2026-11-21T08:00:28Z",
-      "thumbnail": "https://i.ytimg.com/vi/Bz-1xNAZUJg/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "powder"
-      ],
-      "url": "https://www.youtube.com/watch?v=Bz-1xNAZUJg"
     },
     {
       "id": "fMBPewIAZto",
@@ -1025,7 +1025,7 @@
     {
       "id": "8EemulteBmA",
       "title": "World Championships 2026 - Women’s STREET FINAL",
-      "channel": "firecracker3000",
+      "channel": "g00six",
       "published": "2026-10-20T03:24:12Z",
       "thumbnail": "https://i.ytimg.com/vi/8EemulteBmA/hqdefault.jpg",
       "sport": "skate",
