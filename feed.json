@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-04T13:38:08.015116+00:00",
+  "updatedAt": "2026-12-04T19:25:59.323504+00:00",
   "videos": [
+    {
+      "id": "tiQnye8s7qU",
+      "title": "Sunset Park at 7th Heaven | HOME  | Whistler Blackcomb",
+      "channel": "Whistler Blackcomb",
+      "published": "2026-12-04T17:53:11Z",
+      "thumbnail": "https://i.ytimg.com/vi/tiQnye8s7qU/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "film"
+      ],
+      "url": "https://www.youtube.com/watch?v=tiQnye8s7qU"
+    },
+    {
+      "id": "YPBYFNldF34",
+      "title": "【MID】 2026 full movie",
+      "channel": "MID",
+      "published": "2026-12-04T09:00:21Z",
+      "thumbnail": "https://i.ytimg.com/vi/YPBYFNldF34/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "film"
+      ],
+      "url": "https://www.youtube.com/watch?v=YPBYFNldF34"
+    },
     {
       "id": "fS85zEog_Vg",
       "title": "RYUJI GUSHIKEN - PARTICLE MIND2",
@@ -12,6 +36,18 @@
         "film"
       ],
       "url": "https://www.youtube.com/watch?v=fS85zEog_Vg"
+    },
+    {
+      "id": "p36mTpzMNSI",
+      "title": "She showboated on the last jump of the Olympic final and lost the gold 💀",
+      "channel": "AFTER THE BUZZ",
+      "published": "2026-12-03T23:37:53Z",
+      "thumbnail": "https://i.ytimg.com/vi/p36mTpzMNSI/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "competition"
+      ],
+      "url": "https://www.youtube.com/watch?v=p36mTpzMNSI"
     },
     {
       "id": "Jz_pwbdX0jg",
@@ -411,6 +447,18 @@
       "url": "https://www.youtube.com/watch?v=0gOH7M50KRE"
     },
     {
+      "id": "fgdAj2XcvYg",
+      "title": "🪂 John Shanahan shines in his &quot;Again and Again&quot; part",
+      "channel": "ThrasherMagazine",
+      "published": "2026-11-26T20:00:04Z",
+      "thumbnail": "https://i.ytimg.com/vi/fgdAj2XcvYg/hqdefault.jpg",
+      "sport": "skate",
+      "styles": [
+        "technical"
+      ],
+      "url": "https://www.youtube.com/watch?v=fgdAj2XcvYg"
+    },
+    {
       "id": "t3FRvsoVUOE",
       "title": "VELVET BLUE - Full Snowboarding Movie",
       "channel": "Johan Rosen",
@@ -687,18 +735,6 @@
       "url": "https://www.youtube.com/watch?v=smpFnhtj9ws"
     },
     {
-      "id": "6bcr7hxroW0",
-      "title": "SLINGSHOT | Salomon Snowboards ft. Blake Moller &amp; Nils Mindnich",
-      "channel": "Salomon Snowboards",
-      "published": "2026-11-17T15:30:34Z",
-      "thumbnail": "https://i.ytimg.com/vi/6bcr7hxroW0/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "film"
-      ],
-      "url": "https://www.youtube.com/watch?v=6bcr7hxroW0"
-    },
-    {
       "id": "jr510ak9EjA",
       "title": "Mammoth Nov 16 SNOWSTORM DEEP POWDER RUNS! #mammoth #snow #snowboarding",
       "channel": "Rotems Adventures",
@@ -733,18 +769,6 @@
         "powder"
       ],
       "url": "https://www.youtube.com/watch?v=Mr6kDRKWedE"
-    },
-    {
-      "id": "J5AiYsX19Zg",
-      "title": "Nick Fox went heavy in “On the Way” 🔨 Watch the full film! 📹 @UppercutVideo #deeluxeboots",
-      "channel": "DEELUXEboots",
-      "published": "2026-11-16T14:13:48Z",
-      "thumbnail": "https://i.ytimg.com/vi/J5AiYsX19Zg/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "film"
-      ],
-      "url": "https://www.youtube.com/watch?v=J5AiYsX19Zg"
     },
     {
       "id": "lNYCcdvcpjA",
@@ -1011,18 +1035,6 @@
       "url": "https://www.youtube.com/watch?v=Bc4RtS2r-eY"
     },
     {
-      "id": "qTq10U0LJ5Q",
-      "title": "SLS Paris 2026 Men&#39;s Knockout Round - Group 3 | FULL COMPETITION",
-      "channel": "SLS",
-      "published": "2026-10-27T13:00:16Z",
-      "thumbnail": "https://i.ytimg.com/vi/qTq10U0LJ5Q/hqdefault.jpg",
-      "sport": "skate",
-      "styles": [
-        "competition"
-      ],
-      "url": "https://www.youtube.com/watch?v=qTq10U0LJ5Q"
-    },
-    {
       "id": "cIflmJP47SE",
       "title": "2001 Winter X Games Women Snowboarder X Finals ",
       "channel": "Vladimir Noel",
@@ -1045,18 +1057,6 @@
         "film"
       ],
       "url": "https://www.youtube.com/watch?v=E1Umfl6yyjI"
-    },
-    {
-      "id": "ob0kYlnKBo4",
-      "title": "Did we just find Tony Hawk&#39;s long lost brother? #funny #skateboarding @tryramp",
-      "channel": "ClipTheBeat",
-      "published": "2026-10-20T15:00:24Z",
-      "thumbnail": "https://i.ytimg.com/vi/ob0kYlnKBo4/hqdefault.jpg",
-      "sport": "skate",
-      "styles": [
-        "film"
-      ],
-      "url": "https://www.youtube.com/watch?v=ob0kYlnKBo4"
     }
   ]
 }
