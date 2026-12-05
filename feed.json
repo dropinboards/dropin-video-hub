@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-05T01:45:22.157139+00:00",
+  "updatedAt": "2026-12-05T07:31:18.745765+00:00",
   "videos": [
+    {
+      "id": "IcAjand8Ezg",
+      "title": "Rayssa Leal garante segunda melhor nota e vai à final do STU Rio",
+      "channel": "Lance!",
+      "published": "2026-12-05T02:39:32Z",
+      "thumbnail": "https://i.ytimg.com/vi/IcAjand8Ezg/hqdefault.jpg",
+      "sport": "skate",
+      "styles": [
+        "competition"
+      ],
+      "url": "https://www.youtube.com/watch?v=IcAjand8Ezg"
+    },
     {
       "id": "tiQnye8s7qU",
       "title": "Sunset Park at 7th Heaven | HOME  | Whistler Blackcomb",
@@ -205,6 +217,18 @@
         "street"
       ],
       "url": "https://www.youtube.com/watch?v=JcXQ4jm4_kQ"
+    },
+    {
+      "id": "mMMf7g_rxwc",
+      "title": "Watch my full part in the @MountainInMyMind  movie, out now on YouTube! #skiing #skimovie",
+      "channel": "Jenna Henry",
+      "published": "2026-11-30T07:00:14Z",
+      "thumbnail": "https://i.ytimg.com/vi/mMMf7g_rxwc/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "film"
+      ],
+      "url": "https://www.youtube.com/watch?v=mMMf7g_rxwc"
     },
     {
       "id": "M7cfzOvKqmw",
@@ -483,18 +507,6 @@
       "url": "https://www.youtube.com/watch?v=Iktcw_7Hjh4"
     },
     {
-      "id": "jtkC-wcRvjA",
-      "title": "Powder Spin: Pressure, Throw, Look Back",
-      "channel": "Sarka Pancochova",
-      "published": "2026-11-23T15:00:28Z",
-      "thumbnail": "https://i.ytimg.com/vi/jtkC-wcRvjA/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "powder"
-      ],
-      "url": "https://www.youtube.com/watch?v=jtkC-wcRvjA"
-    },
-    {
       "id": "jn_8CXW6FmY",
       "title": "RAYSSA LEAL É CAMPEÃ DA COPA DO MUNDO DE SKATE",
       "channel": "zebunarede",
@@ -663,18 +675,6 @@
       "url": "https://www.youtube.com/watch?v=QKwuqUsqVdE"
     },
     {
-      "id": "RJUHRuQFhUg",
-      "title": "Snowboard Big Air — Jump, Trick, Perfect Landing! 🏂🔥",
-      "channel": "Meeteo Me",
-      "published": "2026-11-18T13:08:23Z",
-      "thumbnail": "https://i.ytimg.com/vi/RJUHRuQFhUg/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "competition"
-      ],
-      "url": "https://www.youtube.com/watch?v=RJUHRuQFhUg"
-    },
-    {
       "id": "kuiwOdo_y8c",
       "title": "THE ARCTIC CLIMB – Full film out Thursday 19.11, 6 PM 🏔️ #snowboard #splitboard #lyngenalps",
       "channel": "Mattia Sandri",
@@ -757,18 +757,6 @@
         "film"
       ],
       "url": "https://www.youtube.com/watch?v=J5AiYsX19Zg"
-    },
-    {
-      "id": "hAmEBwqbz5Q",
-      "title": "Grace",
-      "channel": "Entourage",
-      "published": "2026-11-16T07:00:05Z",
-      "thumbnail": "https://i.ytimg.com/vi/hAmEBwqbz5Q/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "film"
-      ],
-      "url": "https://www.youtube.com/watch?v=hAmEBwqbz5Q"
     },
     {
       "id": "lNYCcdvcpjA",
@@ -865,6 +853,18 @@
         "street"
       ],
       "url": "https://www.youtube.com/watch?v=9mrqRYBp_Qk"
+    },
+    {
+      "id": "yXFYeAwB-3c",
+      "title": "Biggest snowboard big air jumps. Which one wins?",
+      "channel": "Blizzard Boards Daily",
+      "published": "2026-11-11T02:39:43Z",
+      "thumbnail": "https://i.ytimg.com/vi/yXFYeAwB-3c/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "competition"
+      ],
+      "url": "https://www.youtube.com/watch?v=yXFYeAwB-3c"
     },
     {
       "id": "EkEP9477WJM",
@@ -999,6 +999,18 @@
       "url": "https://www.youtube.com/watch?v=SpxCrM0vC4U"
     },
     {
+      "id": "jqau1jOEsqM",
+      "title": "Big air at Cardrona #snowboarding #snowboard #ski #skiing",
+      "channel": "Eli Hughes ",
+      "published": "2026-10-31T21:56:15Z",
+      "thumbnail": "https://i.ytimg.com/vi/jqau1jOEsqM/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "competition"
+      ],
+      "url": "https://www.youtube.com/watch?v=jqau1jOEsqM"
+    },
+    {
       "id": "krBYlnJQum4",
       "title": "Deep in Japan on my favorite powder board, the Lib-Tech SweetFish 🐟",
       "channel": "Austen Sweetin",
@@ -1033,6 +1045,18 @@
         "film"
       ],
       "url": "https://www.youtube.com/watch?v=Bc4RtS2r-eY"
+    },
+    {
+      "id": "qTq10U0LJ5Q",
+      "title": "SLS Paris 2026 Men&#39;s Knockout Round - Group 3 | FULL COMPETITION",
+      "channel": "SLS",
+      "published": "2026-10-27T13:00:16Z",
+      "thumbnail": "https://i.ytimg.com/vi/qTq10U0LJ5Q/hqdefault.jpg",
+      "sport": "skate",
+      "styles": [
+        "competition"
+      ],
+      "url": "https://www.youtube.com/watch?v=qTq10U0LJ5Q"
     },
     {
       "id": "cIflmJP47SE",
