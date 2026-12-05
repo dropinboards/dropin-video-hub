@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-05T13:24:44.847905+00:00",
+  "updatedAt": "2026-12-05T19:13:09.332656+00:00",
   "videos": [
+    {
+      "id": "0sCYvvNNBUQ",
+      "title": "DIÁRIO DO SKATE | FINAIS HOJE NO RIO | 05/12",
+      "channel": "AllSports Brasil",
+      "published": "2026-12-05T14:06:41Z",
+      "thumbnail": "https://i.ytimg.com/vi/0sCYvvNNBUQ/hqdefault.jpg",
+      "sport": "skate",
+      "styles": [
+        "competition"
+      ],
+      "url": "https://www.youtube.com/watch?v=0sCYvvNNBUQ"
+    },
     {
       "id": "5ACQ1GTfDSs",
       "title": "🏂 Snowboarding With A Friendly Yeti",
@@ -110,18 +122,6 @@
       "url": "https://www.youtube.com/watch?v=Qehgf8ZMiDY"
     },
     {
-      "id": "rqbOK4mgpYk",
-      "title": "DIÁRIO DO SKATE | STREET OU PARK? | 02/12",
-      "channel": "AllSports Brasil",
-      "published": "2026-12-02T14:08:53Z",
-      "thumbnail": "https://i.ytimg.com/vi/rqbOK4mgpYk/hqdefault.jpg",
-      "sport": "skate",
-      "styles": [
-        "competition"
-      ],
-      "url": "https://www.youtube.com/watch?v=rqbOK4mgpYk"
-    },
-    {
       "id": "52bA_QZR_pQ",
       "title": "SLS Tokyo 2026 Men&#39;s Final | FULL COMPETITION",
       "channel": "SLS",
@@ -132,18 +132,6 @@
         "competition"
       ],
       "url": "https://www.youtube.com/watch?v=52bA_QZR_pQ"
-    },
-    {
-      "id": "07EUxHy7SVw",
-      "title": "YIN - Daria Fuchs (Official Trailer)",
-      "channel": "Fjällräven",
-      "published": "2026-12-01T12:06:06Z",
-      "thumbnail": "https://i.ytimg.com/vi/07EUxHy7SVw/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "film"
-      ],
-      "url": "https://www.youtube.com/watch?v=07EUxHy7SVw"
     },
     {
       "id": "PONUI1NtSEE",
@@ -253,18 +241,6 @@
         "film"
       ],
       "url": "https://www.youtube.com/watch?v=mMMf7g_rxwc"
-    },
-    {
-      "id": "mNE9_Q9WmA4",
-      "title": "He Outran an Avalanche on a Snowboard 😱 #snowboarding #avalanche #freeride #backcountry #shorts",
-      "channel": "Gravity Rewritten",
-      "published": "2026-11-29T16:45:04Z",
-      "thumbnail": "https://i.ytimg.com/vi/mNE9_Q9WmA4/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "backcountry"
-      ],
-      "url": "https://www.youtube.com/watch?v=mNE9_Q9WmA4"
     },
     {
       "id": "M7cfzOvKqmw",
@@ -507,18 +483,6 @@
       "url": "https://www.youtube.com/watch?v=jFd8xwPRJWU"
     },
     {
-      "id": "rW_lypUsbBg",
-      "title": "Lowtide | A Zero G Winter Production 25/26",
-      "channel": "Zero G Films",
-      "published": "2026-11-25T00:30:28Z",
-      "thumbnail": "https://i.ytimg.com/vi/rW_lypUsbBg/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "film"
-      ],
-      "url": "https://www.youtube.com/watch?v=rW_lypUsbBg"
-    },
-    {
       "id": "DSe4DduM-uo",
       "title": "Rome Snowboards Presents &quot;Bedlam&quot;",
       "channel": "Torment Magazine",
@@ -553,6 +517,18 @@
         "street"
       ],
       "url": "https://www.youtube.com/watch?v=Iktcw_7Hjh4"
+    },
+    {
+      "id": "jtkC-wcRvjA",
+      "title": "Powder Spin: Pressure, Throw, Look Back",
+      "channel": "Sarka Pancochova",
+      "published": "2026-11-23T15:00:28Z",
+      "thumbnail": "https://i.ytimg.com/vi/jtkC-wcRvjA/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "powder"
+      ],
+      "url": "https://www.youtube.com/watch?v=jtkC-wcRvjA"
     },
     {
       "id": "jn_8CXW6FmY",
@@ -613,6 +589,18 @@
         "competition"
       ],
       "url": "https://www.youtube.com/watch?v=ydiyKbrmuWc"
+    },
+    {
+      "id": "6v2HwdHroIM",
+      "title": "2027 K2 Alchemist Snowboard TEST | TETON Tested Jackson Hole",
+      "channel": "Mountain Weekly News",
+      "published": "2026-11-21T19:55:40Z",
+      "thumbnail": "https://i.ytimg.com/vi/6v2HwdHroIM/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "powder"
+      ],
+      "url": "https://www.youtube.com/watch?v=6v2HwdHroIM"
     },
     {
       "id": "94VAhki4S-0",
@@ -793,6 +781,30 @@
         "powder"
       ],
       "url": "https://www.youtube.com/watch?v=Mr6kDRKWedE"
+    },
+    {
+      "id": "J5AiYsX19Zg",
+      "title": "Nick Fox went heavy in “On the Way” 🔨 Watch the full film! 📹 @UppercutVideo #deeluxeboots",
+      "channel": "DEELUXEboots",
+      "published": "2026-11-16T14:13:48Z",
+      "thumbnail": "https://i.ytimg.com/vi/J5AiYsX19Zg/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "film"
+      ],
+      "url": "https://www.youtube.com/watch?v=J5AiYsX19Zg"
+    },
+    {
+      "id": "hAmEBwqbz5Q",
+      "title": "Grace",
+      "channel": "Entourage",
+      "published": "2026-11-16T07:00:05Z",
+      "thumbnail": "https://i.ytimg.com/vi/hAmEBwqbz5Q/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "film"
+      ],
+      "url": "https://www.youtube.com/watch?v=hAmEBwqbz5Q"
     },
     {
       "id": "lNYCcdvcpjA",
@@ -1105,6 +1117,18 @@
         "film"
       ],
       "url": "https://www.youtube.com/watch?v=E1Umfl6yyjI"
+    },
+    {
+      "id": "nStj62vKXQM",
+      "title": "Snowboarding Deep Powder at Big Sky Resort Montana",
+      "channel": "Luke Vaughan",
+      "published": "2026-10-21T20:31:18Z",
+      "thumbnail": "https://i.ytimg.com/vi/nStj62vKXQM/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "powder"
+      ],
+      "url": "https://www.youtube.com/watch?v=nStj62vKXQM"
     }
   ]
 }
