@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T19:25:59.323504+00:00",
+  "updatedAt": "2026-12-05T01:45:22.157139+00:00",
   "videos": [
     {
       "id": "tiQnye8s7qU",
@@ -50,18 +50,6 @@
       "url": "https://www.youtube.com/watch?v=p36mTpzMNSI"
     },
     {
-      "id": "Jz_pwbdX0jg",
-      "title": "Big Mountain Street",
-      "channel": "MethodTV",
-      "published": "2026-12-03T16:50:41Z",
-      "thumbnail": "https://i.ytimg.com/vi/Jz_pwbdX0jg/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "film"
-      ],
-      "url": "https://www.youtube.com/watch?v=Jz_pwbdX0jg"
-    },
-    {
       "id": "-t-yYrPChrw",
       "title": "Room#101.3",
       "channel": "Kanato Iwai",
@@ -108,18 +96,6 @@
         "competition"
       ],
       "url": "https://www.youtube.com/watch?v=rqbOK4mgpYk"
-    },
-    {
-      "id": "hbUYDA2Xi5g",
-      "title": "YIN - Daria Fuchs (Full Film)",
-      "channel": "Fjällräven",
-      "published": "2026-12-01T14:41:58Z",
-      "thumbnail": "https://i.ytimg.com/vi/hbUYDA2Xi5g/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "film"
-      ],
-      "url": "https://www.youtube.com/watch?v=hbUYDA2Xi5g"
     },
     {
       "id": "07EUxHy7SVw",
@@ -229,18 +205,6 @@
         "street"
       ],
       "url": "https://www.youtube.com/watch?v=JcXQ4jm4_kQ"
-    },
-    {
-      "id": "l-iX1jQyT1o",
-      "title": "We Spent a Month Snowboarding Across Japan in a Van | Full Film",
-      "channel": "Japan Snow",
-      "published": "2026-11-30T02:05:11Z",
-      "thumbnail": "https://i.ytimg.com/vi/l-iX1jQyT1o/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "film"
-      ],
-      "url": "https://www.youtube.com/watch?v=l-iX1jQyT1o"
     },
     {
       "id": "M7cfzOvKqmw",
@@ -471,18 +435,6 @@
       "url": "https://www.youtube.com/watch?v=t3FRvsoVUOE"
     },
     {
-      "id": "Og2jmRcxmWQ",
-      "title": "Starlight Rink on Miracle Lake | Will you skate toward hope? | Full Movie",
-      "channel": "Full Blast Movies",
-      "published": "2026-11-25T21:15:40Z",
-      "thumbnail": "https://i.ytimg.com/vi/Og2jmRcxmWQ/hqdefault.jpg",
-      "sport": "skate",
-      "styles": [
-        "film"
-      ],
-      "url": "https://www.youtube.com/watch?v=Og2jmRcxmWQ"
-    },
-    {
       "id": "jFd8xwPRJWU",
       "title": "Shades of Snow - Arctic Lines | Full Film",
       "channel": "Antti Autti",
@@ -579,16 +531,16 @@
       "url": "https://www.youtube.com/watch?v=C8c1oEG8TUI"
     },
     {
-      "id": "GwDG0_YlPeg",
-      "title": "Slackers - A Snowboarding Video #2",
-      "channel": "Slackers",
-      "published": "2026-11-22T16:00:11Z",
-      "thumbnail": "https://i.ytimg.com/vi/GwDG0_YlPeg/hqdefault.jpg",
+      "id": "af0xTQu6lws",
+      "title": "Accumulation | A Ski Film by Bobby Brown",
+      "channel": "Bobby Brown Ski",
+      "published": "2026-11-22T17:11:06Z",
+      "thumbnail": "https://i.ytimg.com/vi/af0xTQu6lws/hqdefault.jpg",
       "sport": "snow",
       "styles": [
-        "film"
+        "powder"
       ],
-      "url": "https://www.youtube.com/watch?v=GwDG0_YlPeg"
+      "url": "https://www.youtube.com/watch?v=af0xTQu6lws"
     },
     {
       "id": "ydiyKbrmuWc",
@@ -637,6 +589,18 @@
         "street"
       ],
       "url": "https://www.youtube.com/watch?v=ZQ2fCMnF_p8"
+    },
+    {
+      "id": "euVlFEjaADQ",
+      "title": "Why This Simple Trick Became My Favorite Movie Shot #snowboard | Coaching: link in bio",
+      "channel": "Cyrus Corbet",
+      "published": "2026-11-19T20:00:03Z",
+      "thumbnail": "https://i.ytimg.com/vi/euVlFEjaADQ/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "film"
+      ],
+      "url": "https://www.youtube.com/watch?v=euVlFEjaADQ"
     },
     {
       "id": "NkBSpDb3haY",
@@ -735,6 +699,18 @@
       "url": "https://www.youtube.com/watch?v=smpFnhtj9ws"
     },
     {
+      "id": "6bcr7hxroW0",
+      "title": "SLINGSHOT | Salomon Snowboards ft. Blake Moller &amp; Nils Mindnich",
+      "channel": "Salomon Snowboards",
+      "published": "2026-11-17T15:30:34Z",
+      "thumbnail": "https://i.ytimg.com/vi/6bcr7hxroW0/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "film"
+      ],
+      "url": "https://www.youtube.com/watch?v=6bcr7hxroW0"
+    },
+    {
       "id": "jr510ak9EjA",
       "title": "Mammoth Nov 16 SNOWSTORM DEEP POWDER RUNS! #mammoth #snow #snowboarding",
       "channel": "Rotems Adventures",
@@ -769,6 +745,30 @@
         "powder"
       ],
       "url": "https://www.youtube.com/watch?v=Mr6kDRKWedE"
+    },
+    {
+      "id": "J5AiYsX19Zg",
+      "title": "Nick Fox went heavy in “On the Way” 🔨 Watch the full film! 📹 @UppercutVideo #deeluxeboots",
+      "channel": "DEELUXEboots",
+      "published": "2026-11-16T14:13:48Z",
+      "thumbnail": "https://i.ytimg.com/vi/J5AiYsX19Zg/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "film"
+      ],
+      "url": "https://www.youtube.com/watch?v=J5AiYsX19Zg"
+    },
+    {
+      "id": "hAmEBwqbz5Q",
+      "title": "Grace",
+      "channel": "Entourage",
+      "published": "2026-11-16T07:00:05Z",
+      "thumbnail": "https://i.ytimg.com/vi/hAmEBwqbz5Q/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "film"
+      ],
+      "url": "https://www.youtube.com/watch?v=hAmEBwqbz5Q"
     },
     {
       "id": "lNYCcdvcpjA",
