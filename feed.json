@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-05T07:31:18.745765+00:00",
+  "updatedAt": "2026-12-05T13:24:44.847905+00:00",
   "videos": [
+    {
+      "id": "5ACQ1GTfDSs",
+      "title": "🏂 Snowboarding With A Friendly Yeti",
+      "channel": "Amresh Mishra",
+      "published": "2026-12-05T11:36:31Z",
+      "thumbnail": "https://i.ytimg.com/vi/5ACQ1GTfDSs/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "powder"
+      ],
+      "url": "https://www.youtube.com/watch?v=5ACQ1GTfDSs"
+    },
     {
       "id": "IcAjand8Ezg",
       "title": "Rayssa Leal garante segunda melhor nota e vai à final do STU Rio",
@@ -108,6 +120,18 @@
         "competition"
       ],
       "url": "https://www.youtube.com/watch?v=rqbOK4mgpYk"
+    },
+    {
+      "id": "52bA_QZR_pQ",
+      "title": "SLS Tokyo 2026 Men&#39;s Final | FULL COMPETITION",
+      "channel": "SLS",
+      "published": "2026-12-02T14:00:34Z",
+      "thumbnail": "https://i.ytimg.com/vi/52bA_QZR_pQ/hqdefault.jpg",
+      "sport": "skate",
+      "styles": [
+        "competition"
+      ],
+      "url": "https://www.youtube.com/watch?v=52bA_QZR_pQ"
     },
     {
       "id": "07EUxHy7SVw",
@@ -229,6 +253,18 @@
         "film"
       ],
       "url": "https://www.youtube.com/watch?v=mMMf7g_rxwc"
+    },
+    {
+      "id": "mNE9_Q9WmA4",
+      "title": "He Outran an Avalanche on a Snowboard 😱 #snowboarding #avalanche #freeride #backcountry #shorts",
+      "channel": "Gravity Rewritten",
+      "published": "2026-11-29T16:45:04Z",
+      "thumbnail": "https://i.ytimg.com/vi/mNE9_Q9WmA4/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "backcountry"
+      ],
+      "url": "https://www.youtube.com/watch?v=mNE9_Q9WmA4"
     },
     {
       "id": "M7cfzOvKqmw",
@@ -469,6 +505,18 @@
         "film"
       ],
       "url": "https://www.youtube.com/watch?v=jFd8xwPRJWU"
+    },
+    {
+      "id": "rW_lypUsbBg",
+      "title": "Lowtide | A Zero G Winter Production 25/26",
+      "channel": "Zero G Films",
+      "published": "2026-11-25T00:30:28Z",
+      "thumbnail": "https://i.ytimg.com/vi/rW_lypUsbBg/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "film"
+      ],
+      "url": "https://www.youtube.com/watch?v=rW_lypUsbBg"
     },
     {
       "id": "DSe4DduM-uo",
@@ -747,18 +795,6 @@
       "url": "https://www.youtube.com/watch?v=Mr6kDRKWedE"
     },
     {
-      "id": "J5AiYsX19Zg",
-      "title": "Nick Fox went heavy in “On the Way” 🔨 Watch the full film! 📹 @UppercutVideo #deeluxeboots",
-      "channel": "DEELUXEboots",
-      "published": "2026-11-16T14:13:48Z",
-      "thumbnail": "https://i.ytimg.com/vi/J5AiYsX19Zg/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "film"
-      ],
-      "url": "https://www.youtube.com/watch?v=J5AiYsX19Zg"
-    },
-    {
       "id": "lNYCcdvcpjA",
       "title": "Chaplin Learned to Skate Long Before Hollywood",
       "channel": "Footage Atlas",
@@ -853,18 +889,6 @@
         "street"
       ],
       "url": "https://www.youtube.com/watch?v=9mrqRYBp_Qk"
-    },
-    {
-      "id": "yXFYeAwB-3c",
-      "title": "Biggest snowboard big air jumps. Which one wins?",
-      "channel": "Blizzard Boards Daily",
-      "published": "2026-11-11T02:39:43Z",
-      "thumbnail": "https://i.ytimg.com/vi/yXFYeAwB-3c/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "competition"
-      ],
-      "url": "https://www.youtube.com/watch?v=yXFYeAwB-3c"
     },
     {
       "id": "EkEP9477WJM",
@@ -999,18 +1023,6 @@
       "url": "https://www.youtube.com/watch?v=SpxCrM0vC4U"
     },
     {
-      "id": "jqau1jOEsqM",
-      "title": "Big air at Cardrona #snowboarding #snowboard #ski #skiing",
-      "channel": "Eli Hughes ",
-      "published": "2026-10-31T21:56:15Z",
-      "thumbnail": "https://i.ytimg.com/vi/jqau1jOEsqM/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "competition"
-      ],
-      "url": "https://www.youtube.com/watch?v=jqau1jOEsqM"
-    },
-    {
       "id": "krBYlnJQum4",
       "title": "Deep in Japan on my favorite powder board, the Lib-Tech SweetFish 🐟",
       "channel": "Austen Sweetin",
@@ -1021,6 +1033,18 @@
         "powder"
       ],
       "url": "https://www.youtube.com/watch?v=krBYlnJQum4"
+    },
+    {
+      "id": "z4RQcnC9beI",
+      "title": "Give Dashawn Jordan a gap..",
+      "channel": "SLS",
+      "published": "2026-10-29T22:55:54Z",
+      "thumbnail": "https://i.ytimg.com/vi/z4RQcnC9beI/hqdefault.jpg",
+      "sport": "skate",
+      "styles": [
+        "competition"
+      ],
+      "url": "https://www.youtube.com/watch?v=z4RQcnC9beI"
     },
     {
       "id": "Q9aZKt1FV_8",
