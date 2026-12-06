@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-05T19:13:09.332656+00:00",
+  "updatedAt": "2026-12-06T01:30:37.894496+00:00",
   "videos": [
+    {
+      "id": "d3D_xDz2k8M",
+      "title": "Mind The Mountain - A Snowboard Film",
+      "channel": "Search of Snowboarding",
+      "published": "2026-12-05T22:31:11Z",
+      "thumbnail": "https://i.ytimg.com/vi/d3D_xDz2k8M/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "film"
+      ],
+      "url": "https://www.youtube.com/watch?v=d3D_xDz2k8M"
+    },
+    {
+      "id": "V2itU9GlTUs",
+      "title": "SECOND HAND SMOKE | A Film by RONIN Gold Media",
+      "channel": "RONIN gold",
+      "published": "2026-12-05T20:21:24Z",
+      "thumbnail": "https://i.ytimg.com/vi/V2itU9GlTUs/hqdefault.jpg",
+      "sport": "skate",
+      "styles": [
+        "film"
+      ],
+      "url": "https://www.youtube.com/watch?v=V2itU9GlTUs"
+    },
     {
       "id": "0sCYvvNNBUQ",
       "title": "DIÁRIO DO SKATE | FINAIS HOJE NO RIO | 05/12",
@@ -12,6 +36,18 @@
         "competition"
       ],
       "url": "https://www.youtube.com/watch?v=0sCYvvNNBUQ"
+    },
+    {
+      "id": "L3iXmq1U30s",
+      "title": "Grandpa Gone Wild | COMEDY | Full Movie in English",
+      "channel": "Boxoffice | COMEDIES | Full Movies",
+      "published": "2026-12-05T13:00:02Z",
+      "thumbnail": "https://i.ytimg.com/vi/L3iXmq1U30s/hqdefault.jpg",
+      "sport": "skate",
+      "styles": [
+        "film"
+      ],
+      "url": "https://www.youtube.com/watch?v=L3iXmq1U30s"
     },
     {
       "id": "5ACQ1GTfDSs",
@@ -144,18 +180,6 @@
         "street"
       ],
       "url": "https://www.youtube.com/watch?v=PONUI1NtSEE"
-    },
-    {
-      "id": "yCCqtLEhVRk",
-      "title": "Second Hand Smoke | Full Skate, Surf &amp; Cult Film Mixtape (52-Min Pirate Broadcast)",
-      "channel": "RONIN gold",
-      "published": "2026-11-30T22:41:42Z",
-      "thumbnail": "https://i.ytimg.com/vi/yCCqtLEhVRk/hqdefault.jpg",
-      "sport": "skate",
-      "styles": [
-        "film"
-      ],
-      "url": "https://www.youtube.com/watch?v=yCCqtLEhVRk"
     },
     {
       "id": "3q-9mtYO1Q0",
@@ -519,18 +543,6 @@
       "url": "https://www.youtube.com/watch?v=Iktcw_7Hjh4"
     },
     {
-      "id": "jtkC-wcRvjA",
-      "title": "Powder Spin: Pressure, Throw, Look Back",
-      "channel": "Sarka Pancochova",
-      "published": "2026-11-23T15:00:28Z",
-      "thumbnail": "https://i.ytimg.com/vi/jtkC-wcRvjA/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "powder"
-      ],
-      "url": "https://www.youtube.com/watch?v=jtkC-wcRvjA"
-    },
-    {
       "id": "jn_8CXW6FmY",
       "title": "RAYSSA LEAL É CAMPEÃ DA COPA DO MUNDO DE SKATE",
       "channel": "zebunarede",
@@ -613,18 +625,6 @@
         "competition"
       ],
       "url": "https://www.youtube.com/watch?v=94VAhki4S-0"
-    },
-    {
-      "id": "fMBPewIAZto",
-      "title": "INVITATION LOCKED: Sam Kuch | Ski | Natural Selection Tour",
-      "channel": "Natural Selection Tour",
-      "published": "2026-11-20T17:27:27Z",
-      "thumbnail": "https://i.ytimg.com/vi/fMBPewIAZto/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "powder"
-      ],
-      "url": "https://www.youtube.com/watch?v=fMBPewIAZto"
     },
     {
       "id": "ZQ2fCMnF_p8",
@@ -793,18 +793,6 @@
         "film"
       ],
       "url": "https://www.youtube.com/watch?v=J5AiYsX19Zg"
-    },
-    {
-      "id": "hAmEBwqbz5Q",
-      "title": "Grace",
-      "channel": "Entourage",
-      "published": "2026-11-16T07:00:05Z",
-      "thumbnail": "https://i.ytimg.com/vi/hAmEBwqbz5Q/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "film"
-      ],
-      "url": "https://www.youtube.com/watch?v=hAmEBwqbz5Q"
     },
     {
       "id": "lNYCcdvcpjA",
@@ -1117,18 +1105,6 @@
         "film"
       ],
       "url": "https://www.youtube.com/watch?v=E1Umfl6yyjI"
-    },
-    {
-      "id": "nStj62vKXQM",
-      "title": "Snowboarding Deep Powder at Big Sky Resort Montana",
-      "channel": "Luke Vaughan",
-      "published": "2026-10-21T20:31:18Z",
-      "thumbnail": "https://i.ytimg.com/vi/nStj62vKXQM/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "powder"
-      ],
-      "url": "https://www.youtube.com/watch?v=nStj62vKXQM"
     }
   ]
 }
