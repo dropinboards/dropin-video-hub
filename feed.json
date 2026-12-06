@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-06T01:30:37.894496+00:00",
+  "updatedAt": "2026-12-06T07:31:33.320277+00:00",
   "videos": [
+    {
+      "id": "ZL4EpRXyqQs",
+      "title": "Beijing (CHN), Men&#39;s &amp; Women&#39;s Big Air Finals | FIS Snowboard World Cup",
+      "channel": "Ski & Snowboard World Cup",
+      "published": "2026-12-06T00:32:10Z",
+      "thumbnail": "https://i.ytimg.com/vi/ZL4EpRXyqQs/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "competition"
+      ],
+      "url": "https://www.youtube.com/watch?v=ZL4EpRXyqQs"
+    },
     {
       "id": "d3D_xDz2k8M",
       "title": "Mind The Mountain - A Snowboard Film",
@@ -699,6 +711,18 @@
       "url": "https://www.youtube.com/watch?v=jqL6epeOYAY"
     },
     {
+      "id": "pFDQZbhf-2o",
+      "title": "+20 Years of Filming with Mark Abma #skiing",
+      "channel": "Matchstick Productions",
+      "published": "2026-11-18T21:53:54Z",
+      "thumbnail": "https://i.ytimg.com/vi/pFDQZbhf-2o/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "powder"
+      ],
+      "url": "https://www.youtube.com/watch?v=pFDQZbhf-2o"
+    },
+    {
       "id": "QKwuqUsqVdE",
       "title": "&quot;The Redneck&quot; A Potato Boys Backcountry Ski Film",
       "channel": "Potato Boys",
@@ -1069,18 +1093,6 @@
         "film"
       ],
       "url": "https://www.youtube.com/watch?v=Bc4RtS2r-eY"
-    },
-    {
-      "id": "qTq10U0LJ5Q",
-      "title": "SLS Paris 2026 Men&#39;s Knockout Round - Group 3 | FULL COMPETITION",
-      "channel": "SLS",
-      "published": "2026-10-27T13:00:16Z",
-      "thumbnail": "https://i.ytimg.com/vi/qTq10U0LJ5Q/hqdefault.jpg",
-      "sport": "skate",
-      "styles": [
-        "competition"
-      ],
-      "url": "https://www.youtube.com/watch?v=qTq10U0LJ5Q"
     },
     {
       "id": "cIflmJP47SE",
