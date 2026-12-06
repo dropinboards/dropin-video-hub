@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-06T13:18:18.748296+00:00",
+  "updatedAt": "2026-12-06T19:12:47.651132+00:00",
   "videos": [
+    {
+      "id": "HbAlPJMmh8A",
+      "title": "How We Rebuilt the First Snowboard Boot: Behind-The-Scenes With Nidecker x SOREL",
+      "channel": "Nidecker Snowboards",
+      "published": "2026-12-06T15:14:36Z",
+      "thumbnail": "https://i.ytimg.com/vi/HbAlPJMmh8A/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "film"
+      ],
+      "url": "https://www.youtube.com/watch?v=HbAlPJMmh8A"
+    },
+    {
+      "id": "hhoA9eOOGjw",
+      "title": "PRO TOUR STU RIO DE JANEIRO 26 // DIA 3",
+      "channel": "STU Channel",
+      "published": "2026-12-06T13:08:33Z",
+      "thumbnail": "https://i.ytimg.com/vi/hhoA9eOOGjw/hqdefault.jpg",
+      "sport": "skate",
+      "styles": [
+        "competition"
+      ],
+      "url": "https://www.youtube.com/watch?v=hhoA9eOOGjw"
+    },
     {
       "id": "77bfazMx6zk",
       "title": "First Fall of the Season. Doesn&#39;t Work Without It",
@@ -26,6 +50,18 @@
       "url": "https://www.youtube.com/watch?v=ZL4EpRXyqQs"
     },
     {
+      "id": "vmnbVvsXt9Y",
+      "title": "HOME Trailer | Whistler Blackcomb | TELUS",
+      "channel": "Whistler Blackcomb",
+      "published": "2026-12-05T21:30:24Z",
+      "thumbnail": "https://i.ytimg.com/vi/vmnbVvsXt9Y/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "film"
+      ],
+      "url": "https://www.youtube.com/watch?v=vmnbVvsXt9Y"
+    },
+    {
       "id": "V2itU9GlTUs",
       "title": "SECOND HAND SMOKE | A Film by RONIN Gold Media",
       "channel": "RONIN gold",
@@ -36,6 +72,18 @@
         "film"
       ],
       "url": "https://www.youtube.com/watch?v=V2itU9GlTUs"
+    },
+    {
+      "id": "7IVOjqVXCgE",
+      "title": "Beijing (CHN), Men&#39;s &amp; Women&#39;s Big Air Finals | FIS Freeski World Cup",
+      "channel": "Ski & Snowboard World Cup",
+      "published": "2026-12-05T19:32:04Z",
+      "thumbnail": "https://i.ytimg.com/vi/7IVOjqVXCgE/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "competition"
+      ],
+      "url": "https://www.youtube.com/watch?v=7IVOjqVXCgE"
     },
     {
       "id": "0sCYvvNNBUQ",
@@ -507,6 +555,18 @@
       "url": "https://www.youtube.com/watch?v=t3FRvsoVUOE"
     },
     {
+      "id": "LPkcI5toy6M",
+      "title": "【25-26】急斜面をフルカービング特集 🏂19名✨｜Steep Slopes | SNOWBOARDING",
+      "channel": "ToyFilms SnowboardMovie",
+      "published": "2026-11-26T11:00:21Z",
+      "thumbnail": "https://i.ytimg.com/vi/LPkcI5toy6M/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "film"
+      ],
+      "url": "https://www.youtube.com/watch?v=LPkcI5toy6M"
+    },
+    {
       "id": "jFd8xwPRJWU",
       "title": "Shades of Snow - Arctic Lines | Full Film",
       "channel": "Antti Autti",
@@ -615,18 +675,6 @@
       "url": "https://www.youtube.com/watch?v=ydiyKbrmuWc"
     },
     {
-      "id": "6v2HwdHroIM",
-      "title": "2027 K2 Alchemist Snowboard TEST | TETON Tested Jackson Hole",
-      "channel": "Mountain Weekly News",
-      "published": "2026-11-21T19:55:40Z",
-      "thumbnail": "https://i.ytimg.com/vi/6v2HwdHroIM/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "powder"
-      ],
-      "url": "https://www.youtube.com/watch?v=6v2HwdHroIM"
-    },
-    {
       "id": "94VAhki4S-0",
       "title": "Men&#39;s Quarterfinal | WST World Cup Utsunomiya Street 2026",
       "channel": "World Skate SB",
@@ -733,42 +781,6 @@
         "film"
       ],
       "url": "https://www.youtube.com/watch?v=QKwuqUsqVdE"
-    },
-    {
-      "id": "kuiwOdo_y8c",
-      "title": "THE ARCTIC CLIMB – Full film out Thursday 19.11, 6 PM 🏔️ #snowboard #splitboard #lyngenalps",
-      "channel": "Mattia Sandri",
-      "published": "2026-11-18T09:14:10Z",
-      "thumbnail": "https://i.ytimg.com/vi/kuiwOdo_y8c/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "film"
-      ],
-      "url": "https://www.youtube.com/watch?v=kuiwOdo_y8c"
-    },
-    {
-      "id": "smpFnhtj9ws",
-      "title": "My 3 Biggest Drops of Last Season. What&#39;s Yours? #snowboarding #palisades",
-      "channel": "Rotems Adventures",
-      "published": "2026-11-17T18:00:34Z",
-      "thumbnail": "https://i.ytimg.com/vi/smpFnhtj9ws/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "film"
-      ],
-      "url": "https://www.youtube.com/watch?v=smpFnhtj9ws"
-    },
-    {
-      "id": "6bcr7hxroW0",
-      "title": "SLINGSHOT | Salomon Snowboards ft. Blake Moller &amp; Nils Mindnich",
-      "channel": "Salomon Snowboards",
-      "published": "2026-11-17T15:30:34Z",
-      "thumbnail": "https://i.ytimg.com/vi/6bcr7hxroW0/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "film"
-      ],
-      "url": "https://www.youtube.com/watch?v=6bcr7hxroW0"
     },
     {
       "id": "jr510ak9EjA",
@@ -939,6 +951,18 @@
       "url": "https://www.youtube.com/watch?v=H8hET3XbuJw"
     },
     {
+      "id": "Rg-1S4U2op0",
+      "title": "Exposure Skate 2026: Day 2 Livestream | X Games",
+      "channel": "X Games",
+      "published": "2026-11-09T00:49:12Z",
+      "thumbnail": "https://i.ytimg.com/vi/Rg-1S4U2op0/hqdefault.jpg",
+      "sport": "skate",
+      "styles": [
+        "competition"
+      ],
+      "url": "https://www.youtube.com/watch?v=Rg-1S4U2op0"
+    },
+    {
       "id": "Rb7-8cYlJRA",
       "title": "Travis Rice POV: deep powder pillow line ❄️. One line. No cuts.” #snowboarding #boafitsystem",
       "channel": "BOA Fit System",
@@ -1105,6 +1129,18 @@
         "film"
       ],
       "url": "https://www.youtube.com/watch?v=E1Umfl6yyjI"
+    },
+    {
+      "id": "Z2_X6CXi7WA",
+      "title": "Heelflip 😍",
+      "channel": "SLS",
+      "published": "2026-10-22T21:00:09Z",
+      "thumbnail": "https://i.ytimg.com/vi/Z2_X6CXi7WA/hqdefault.jpg",
+      "sport": "skate",
+      "styles": [
+        "competition"
+      ],
+      "url": "https://www.youtube.com/watch?v=Z2_X6CXi7WA"
     }
   ]
 }
