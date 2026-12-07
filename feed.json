@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-07T13:40:07.500800+00:00",
+  "updatedAt": "2026-12-07T19:42:58.414157+00:00",
   "videos": [
+    {
+      "id": "t9iqdyP0zJ8",
+      "title": "Tom Tramnitz from MILK by Nitro Snowboards",
+      "channel": "OXBOW",
+      "published": "2026-12-07T17:00:35Z",
+      "thumbnail": "https://i.ytimg.com/vi/t9iqdyP0zJ8/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "film"
+      ],
+      "url": "https://www.youtube.com/watch?v=t9iqdyP0zJ8"
+    },
+    {
+      "id": "X0lf3wwahAo",
+      "title": "DIÁRIO DO SKATE | RANKING FECHADO PRO SUPER CROWN | 07/12",
+      "channel": "AllSports Brasil",
+      "published": "2026-12-07T14:07:42Z",
+      "thumbnail": "https://i.ytimg.com/vi/X0lf3wwahAo/hqdefault.jpg",
+      "sport": "skate",
+      "styles": [
+        "competition"
+      ],
+      "url": "https://www.youtube.com/watch?v=X0lf3wwahAo"
+    },
     {
       "id": "JInoZ8ONW9o",
       "title": "Lads went off at the 2026 FIS World Cup Big Air Finals in #Beijing at Shougang #fisfreestyle #ski",
@@ -144,18 +168,6 @@
         "competition"
       ],
       "url": "https://www.youtube.com/watch?v=0sCYvvNNBUQ"
-    },
-    {
-      "id": "L3iXmq1U30s",
-      "title": "Grandpa Gone Wild | COMEDY | Full Movie in English",
-      "channel": "Boxoffice | COMEDIES | Full Movies",
-      "published": "2026-12-05T13:00:02Z",
-      "thumbnail": "https://i.ytimg.com/vi/L3iXmq1U30s/hqdefault.jpg",
-      "sport": "skate",
-      "styles": [
-        "film"
-      ],
-      "url": "https://www.youtube.com/watch?v=L3iXmq1U30s"
     },
     {
       "id": "5ACQ1GTfDSs",
@@ -471,18 +483,6 @@
       "url": "https://www.youtube.com/watch?v=-S_ymINU5U8"
     },
     {
-      "id": "GizsknzZb6g",
-      "title": "MILK with Werni Stock — the full film at RideON Shredfest Hochfügen | Friday 4 December, from 17:00",
-      "channel": "RideON - Shredfest Hochfügen",
-      "published": "2026-11-28T11:06:08Z",
-      "thumbnail": "https://i.ytimg.com/vi/GizsknzZb6g/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "film"
-      ],
-      "url": "https://www.youtube.com/watch?v=GizsknzZb6g"
-    },
-    {
       "id": "QD3j8nB5p3k",
       "title": "How Do You Film at Full Speed Without Falling? 🤯 #skiing  #filmmaking #shorts",
       "channel": "Mirko Paoloni",
@@ -783,16 +783,16 @@
       "url": "https://www.youtube.com/watch?v=ZQ2fCMnF_p8"
     },
     {
-      "id": "2uEpFRx2Bg0",
-      "title": "Men&#39;s Qualifier Part 2 | WST World Cup Utsunomiya Street 2026",
-      "channel": "World Skate SB",
-      "published": "2026-11-20T10:09:51Z",
-      "thumbnail": "https://i.ytimg.com/vi/2uEpFRx2Bg0/hqdefault.jpg",
-      "sport": "skate",
+      "id": "EFfGi8wOmu4",
+      "title": "Window Shopping – A Film by Truancy",
+      "channel": "Teton Gravity Research",
+      "published": "2026-11-19T22:29:30Z",
+      "thumbnail": "https://i.ytimg.com/vi/EFfGi8wOmu4/hqdefault.jpg",
+      "sport": "snow",
       "styles": [
-        "street"
+        "film"
       ],
-      "url": "https://www.youtube.com/watch?v=2uEpFRx2Bg0"
+      "url": "https://www.youtube.com/watch?v=EFfGi8wOmu4"
     },
     {
       "id": "euVlFEjaADQ",
@@ -865,18 +865,6 @@
         "powder"
       ],
       "url": "https://www.youtube.com/watch?v=pFDQZbhf-2o"
-    },
-    {
-      "id": "QKwuqUsqVdE",
-      "title": "&quot;The Redneck&quot; A Potato Boys Backcountry Ski Film",
-      "channel": "Potato Boys",
-      "published": "2026-11-18T14:33:44Z",
-      "thumbnail": "https://i.ytimg.com/vi/QKwuqUsqVdE/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "film"
-      ],
-      "url": "https://www.youtube.com/watch?v=QKwuqUsqVdE"
     },
     {
       "id": "jr510ak9EjA",
