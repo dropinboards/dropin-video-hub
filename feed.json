@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-06T19:12:47.651132+00:00",
+  "updatedAt": "2026-12-07T01:37:08.692416+00:00",
   "videos": [
+    {
+      "id": "cSFiymQCOuE",
+      "title": "Runaway | a skate. film at Parry Point Park",
+      "channel": "alt zee",
+      "published": "2026-12-06T19:19:01Z",
+      "thumbnail": "https://i.ytimg.com/vi/cSFiymQCOuE/hqdefault.jpg",
+      "sport": "skate",
+      "styles": [
+        "film"
+      ],
+      "url": "https://www.youtube.com/watch?v=cSFiymQCOuE"
+    },
     {
       "id": "HbAlPJMmh8A",
       "title": "How We Rebuilt the First Snowboard Boot: Behind-The-Scenes With Nidecker x SOREL",
@@ -12,6 +24,18 @@
         "film"
       ],
       "url": "https://www.youtube.com/watch?v=HbAlPJMmh8A"
+    },
+    {
+      "id": "tub5DckcpzA",
+      "title": "DIÁRIO DO SKATE | COVELL QUEBRA A SEQUÊNCIA DE RAYSSA NO RIO | 06/12",
+      "channel": "AllSports Brasil",
+      "published": "2026-12-06T14:07:42Z",
+      "thumbnail": "https://i.ytimg.com/vi/tub5DckcpzA/hqdefault.jpg",
+      "sport": "skate",
+      "styles": [
+        "competition"
+      ],
+      "url": "https://www.youtube.com/watch?v=tub5DckcpzA"
     },
     {
       "id": "hhoA9eOOGjw",
@@ -651,6 +675,18 @@
       "url": "https://www.youtube.com/watch?v=C8c1oEG8TUI"
     },
     {
+      "id": "gjRp8IFgWSQ",
+      "title": "You Don&#39;t Understand How Gnarly This Is",
+      "channel": "Dan Corrigan",
+      "published": "2026-11-22T20:15:31Z",
+      "thumbnail": "https://i.ytimg.com/vi/gjRp8IFgWSQ/hqdefault.jpg",
+      "sport": "skate",
+      "styles": [
+        "technical"
+      ],
+      "url": "https://www.youtube.com/watch?v=gjRp8IFgWSQ"
+    },
+    {
       "id": "af0xTQu6lws",
       "title": "Accumulation | A Ski Film by Bobby Brown",
       "channel": "Bobby Brown Ski",
@@ -1129,18 +1165,6 @@
         "film"
       ],
       "url": "https://www.youtube.com/watch?v=E1Umfl6yyjI"
-    },
-    {
-      "id": "Z2_X6CXi7WA",
-      "title": "Heelflip 😍",
-      "channel": "SLS",
-      "published": "2026-10-22T21:00:09Z",
-      "thumbnail": "https://i.ytimg.com/vi/Z2_X6CXi7WA/hqdefault.jpg",
-      "sport": "skate",
-      "styles": [
-        "competition"
-      ],
-      "url": "https://www.youtube.com/watch?v=Z2_X6CXi7WA"
     }
   ]
 }
