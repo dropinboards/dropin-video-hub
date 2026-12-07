@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T01:37:08.692416+00:00",
+  "updatedAt": "2026-12-07T07:55:07.663070+00:00",
   "videos": [
     {
       "id": "cSFiymQCOuE",
@@ -36,6 +36,18 @@
         "competition"
       ],
       "url": "https://www.youtube.com/watch?v=tub5DckcpzA"
+    },
+    {
+      "id": "3miIqXAyp7s",
+      "title": "DIÁRIO DO SKATE | COVELL QUEBRA A SEQUÊNCIA DE RAYSSA NO RIO | 06/12",
+      "channel": "AllSports Brasil",
+      "published": "2026-12-06T14:06:02Z",
+      "thumbnail": "https://i.ytimg.com/vi/3miIqXAyp7s/hqdefault.jpg",
+      "sport": "skate",
+      "styles": [
+        "competition"
+      ],
+      "url": "https://www.youtube.com/watch?v=3miIqXAyp7s"
     },
     {
       "id": "hhoA9eOOGjw",
@@ -158,6 +170,18 @@
       "url": "https://www.youtube.com/watch?v=IcAjand8Ezg"
     },
     {
+      "id": "6eUiS-S-N9g",
+      "title": "PRO TOUR STU RIO DE JANEIRO 26 // DIA 1",
+      "channel": "STU Channel",
+      "published": "2026-12-05T01:12:09Z",
+      "thumbnail": "https://i.ytimg.com/vi/6eUiS-S-N9g/hqdefault.jpg",
+      "sport": "skate",
+      "styles": [
+        "competition"
+      ],
+      "url": "https://www.youtube.com/watch?v=6eUiS-S-N9g"
+    },
+    {
       "id": "tiQnye8s7qU",
       "title": "Sunset Park at 7th Heaven | HOME  | Whistler Blackcomb",
       "channel": "Whistler Blackcomb",
@@ -180,18 +204,6 @@
         "film"
       ],
       "url": "https://www.youtube.com/watch?v=YPBYFNldF34"
-    },
-    {
-      "id": "fS85zEog_Vg",
-      "title": "RYUJI GUSHIKEN - PARTICLE MIND2",
-      "channel": "pm2.5",
-      "published": "2026-12-04T09:00:20Z",
-      "thumbnail": "https://i.ytimg.com/vi/fS85zEog_Vg/hqdefault.jpg",
-      "sport": "skate",
-      "styles": [
-        "film"
-      ],
-      "url": "https://www.youtube.com/watch?v=fS85zEog_Vg"
     },
     {
       "id": "p36mTpzMNSI",
@@ -435,18 +447,6 @@
       "url": "https://www.youtube.com/watch?v=-S_ymINU5U8"
     },
     {
-      "id": "izeukiCNl8E",
-      "title": "Ski Film About Resilience [4K FULL FILM OUT NOW]",
-      "channel": "Mountain in My Mind",
-      "published": "2026-11-28T15:00:28Z",
-      "thumbnail": "https://i.ytimg.com/vi/izeukiCNl8E/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "film"
-      ],
-      "url": "https://www.youtube.com/watch?v=izeukiCNl8E"
-    },
-    {
       "id": "GizsknzZb6g",
       "title": "MILK with Werni Stock — the full film at RideON Shredfest Hochfügen | Friday 4 December, from 17:00",
       "channel": "RideON - Shredfest Hochfügen",
@@ -615,6 +615,18 @@
       "url": "https://www.youtube.com/watch?v=DSe4DduM-uo"
     },
     {
+      "id": "vkO1TPSiWW4",
+      "title": "DIÁRIO DO SKATE | KANG É CAMPEÃO NO JAPÃO | 24/11",
+      "channel": "AllSports Brasil",
+      "published": "2026-11-24T14:03:59Z",
+      "thumbnail": "https://i.ytimg.com/vi/vkO1TPSiWW4/hqdefault.jpg",
+      "sport": "skate",
+      "styles": [
+        "competition"
+      ],
+      "url": "https://www.youtube.com/watch?v=vkO1TPSiWW4"
+    },
+    {
       "id": "Fya-Ok5WOLA",
       "title": "Street style in Sac #jogabonito guesting playing in a pro street league final tournament",
       "channel": "Sterling Watring",
@@ -735,6 +747,18 @@
       "url": "https://www.youtube.com/watch?v=ZQ2fCMnF_p8"
     },
     {
+      "id": "2uEpFRx2Bg0",
+      "title": "Men&#39;s Qualifier Part 2 | WST World Cup Utsunomiya Street 2026",
+      "channel": "World Skate SB",
+      "published": "2026-11-20T10:09:51Z",
+      "thumbnail": "https://i.ytimg.com/vi/2uEpFRx2Bg0/hqdefault.jpg",
+      "sport": "skate",
+      "styles": [
+        "street"
+      ],
+      "url": "https://www.youtube.com/watch?v=2uEpFRx2Bg0"
+    },
+    {
       "id": "euVlFEjaADQ",
       "title": "Why This Simple Trick Became My Favorite Movie Shot #snowboard | Coaching: link in bio",
       "channel": "Cyrus Corbet",
@@ -817,6 +841,18 @@
         "film"
       ],
       "url": "https://www.youtube.com/watch?v=QKwuqUsqVdE"
+    },
+    {
+      "id": "kuiwOdo_y8c",
+      "title": "THE ARCTIC CLIMB – Full film out Thursday 19.11, 6 PM 🏔️ #snowboard #splitboard #lyngenalps",
+      "channel": "Mattia Sandri",
+      "published": "2026-11-18T09:14:10Z",
+      "thumbnail": "https://i.ytimg.com/vi/kuiwOdo_y8c/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "film"
+      ],
+      "url": "https://www.youtube.com/watch?v=kuiwOdo_y8c"
     },
     {
       "id": "jr510ak9EjA",
@@ -951,6 +987,18 @@
       "url": "https://www.youtube.com/watch?v=9mrqRYBp_Qk"
     },
     {
+      "id": "yXFYeAwB-3c",
+      "title": "Biggest snowboard big air jumps. Which one wins?",
+      "channel": "Blizzard Boards Daily",
+      "published": "2026-11-11T02:39:43Z",
+      "thumbnail": "https://i.ytimg.com/vi/yXFYeAwB-3c/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "competition"
+      ],
+      "url": "https://www.youtube.com/watch?v=yXFYeAwB-3c"
+    },
+    {
       "id": "EkEP9477WJM",
       "title": "WAYWARD | How Women Changed Snowboarding - Official Trailer 2026",
       "channel": "TOMBOY MEDIA",
@@ -1069,6 +1117,18 @@
         "film"
       ],
       "url": "https://www.youtube.com/watch?v=fMeL0Uk7JZo"
+    },
+    {
+      "id": "TvQP5zfcmSM",
+      "title": "Taihou Tokura&#39;s “T4” Part",
+      "channel": "ThrasherMagazine",
+      "published": "2026-11-02T17:00:20Z",
+      "thumbnail": "https://i.ytimg.com/vi/TvQP5zfcmSM/hqdefault.jpg",
+      "sport": "skate",
+      "styles": [
+        "street"
+      ],
+      "url": "https://www.youtube.com/watch?v=TvQP5zfcmSM"
     },
     {
       "id": "mz9rJeLJV5w",
