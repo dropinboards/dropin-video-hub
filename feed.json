@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T19:42:58.414157+00:00",
+  "updatedAt": "2026-12-08T01:37:01.262072+00:00",
   "videos": [
     {
       "id": "t9iqdyP0zJ8",
@@ -12,6 +12,18 @@
         "film"
       ],
       "url": "https://www.youtube.com/watch?v=t9iqdyP0zJ8"
+    },
+    {
+      "id": "XDkj0a7zfA4",
+      "title": "MiLK",
+      "channel": "SHREDBOTS OFFICIAL",
+      "published": "2026-12-07T16:00:06Z",
+      "thumbnail": "https://i.ytimg.com/vi/XDkj0a7zfA4/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "film"
+      ],
+      "url": "https://www.youtube.com/watch?v=XDkj0a7zfA4"
     },
     {
       "id": "X0lf3wwahAo",
@@ -483,6 +495,18 @@
       "url": "https://www.youtube.com/watch?v=-S_ymINU5U8"
     },
     {
+      "id": "izeukiCNl8E",
+      "title": "Ski Film About Resilience [4K FULL FILM OUT NOW]",
+      "channel": "Mountain in My Mind",
+      "published": "2026-11-28T15:00:28Z",
+      "thumbnail": "https://i.ytimg.com/vi/izeukiCNl8E/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "film"
+      ],
+      "url": "https://www.youtube.com/watch?v=izeukiCNl8E"
+    },
+    {
       "id": "QD3j8nB5p3k",
       "title": "How Do You Film at Full Speed Without Falling? 🤯 #skiing  #filmmaking #shorts",
       "channel": "Mirko Paoloni",
@@ -627,6 +651,18 @@
       "url": "https://www.youtube.com/watch?v=jFd8xwPRJWU"
     },
     {
+      "id": "rW_lypUsbBg",
+      "title": "Lowtide | A Zero G Winter Production 25/26",
+      "channel": "Zero G Films",
+      "published": "2026-11-25T00:30:28Z",
+      "thumbnail": "https://i.ytimg.com/vi/rW_lypUsbBg/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "film"
+      ],
+      "url": "https://www.youtube.com/watch?v=rW_lypUsbBg"
+    },
+    {
       "id": "DSe4DduM-uo",
       "title": "Rome Snowboards Presents &quot;Bedlam&quot;",
       "channel": "Torment Magazine",
@@ -634,6 +670,7 @@
       "thumbnail": "https://i.ytimg.com/vi/DSe4DduM-uo/hqdefault.jpg",
       "sport": "snow",
       "styles": [
+        "street",
         "film"
       ],
       "url": "https://www.youtube.com/watch?v=DSe4DduM-uo"
@@ -783,6 +820,18 @@
       "url": "https://www.youtube.com/watch?v=ZQ2fCMnF_p8"
     },
     {
+      "id": "wGMQq6g1XHQ",
+      "title": "My Freeride Backpack Setup (Full Packing Walkthrough)",
+      "channel": "Antti Autti",
+      "published": "2026-11-20T17:00:05Z",
+      "thumbnail": "https://i.ytimg.com/vi/wGMQq6g1XHQ/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "backcountry"
+      ],
+      "url": "https://www.youtube.com/watch?v=wGMQq6g1XHQ"
+    },
+    {
       "id": "EFfGi8wOmu4",
       "title": "Window Shopping – A Film by Truancy",
       "channel": "Teton Gravity Research",
@@ -795,30 +844,6 @@
       "url": "https://www.youtube.com/watch?v=EFfGi8wOmu4"
     },
     {
-      "id": "euVlFEjaADQ",
-      "title": "Why This Simple Trick Became My Favorite Movie Shot #snowboard | Coaching: link in bio",
-      "channel": "Cyrus Corbet",
-      "published": "2026-11-19T20:00:03Z",
-      "thumbnail": "https://i.ytimg.com/vi/euVlFEjaADQ/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "film"
-      ],
-      "url": "https://www.youtube.com/watch?v=euVlFEjaADQ"
-    },
-    {
-      "id": "NkBSpDb3haY",
-      "title": "1st run, 1st thoughts on the Capita Matriarch snowboard. Full vid on our channel!",
-      "channel": "Sun & Ski Sports",
-      "published": "2026-11-19T16:57:29Z",
-      "thumbnail": "https://i.ytimg.com/vi/NkBSpDb3haY/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "film"
-      ],
-      "url": "https://www.youtube.com/watch?v=NkBSpDb3haY"
-    },
-    {
       "id": "yX_AlmCZaZ0",
       "title": "Shaun White&#39;s last-run gold was inevitable",
       "channel": "Frostfire Athletics",
@@ -829,18 +854,6 @@
         "competition"
       ],
       "url": "https://www.youtube.com/watch?v=yX_AlmCZaZ0"
-    },
-    {
-      "id": "waZBDPNFcDg",
-      "title": "He Sold Everything to Snowboard FULL TIME! 🚐 Keystone Laps with Chris Nabell 🏂 This Week&#39;s Adventure",
-      "channel": "trailertom",
-      "published": "2026-11-19T14:30:26Z",
-      "thumbnail": "https://i.ytimg.com/vi/waZBDPNFcDg/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "film"
-      ],
-      "url": "https://www.youtube.com/watch?v=waZBDPNFcDg"
     },
     {
       "id": "jqL6epeOYAY",
@@ -1201,6 +1214,18 @@
         "film"
       ],
       "url": "https://www.youtube.com/watch?v=Bc4RtS2r-eY"
+    },
+    {
+      "id": "qTq10U0LJ5Q",
+      "title": "SLS Paris 2026 Men&#39;s Knockout Round - Group 3 | FULL COMPETITION",
+      "channel": "SLS",
+      "published": "2026-10-27T13:00:16Z",
+      "thumbnail": "https://i.ytimg.com/vi/qTq10U0LJ5Q/hqdefault.jpg",
+      "sport": "skate",
+      "styles": [
+        "competition"
+      ],
+      "url": "https://www.youtube.com/watch?v=qTq10U0LJ5Q"
     },
     {
       "id": "cIflmJP47SE",
