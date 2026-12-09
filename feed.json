@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T19:20:46.550726+00:00",
+  "updatedAt": "2026-12-09T01:38:05.038995+00:00",
   "videos": [
     {
       "id": "mavwisEMLFg",
@@ -24,18 +24,6 @@
         "film"
       ],
       "url": "https://www.youtube.com/watch?v=t9iqdyP0zJ8"
-    },
-    {
-      "id": "XDkj0a7zfA4",
-      "title": "MiLK",
-      "channel": "SHREDBOTS OFFICIAL",
-      "published": "2026-12-07T16:00:06Z",
-      "thumbnail": "https://i.ytimg.com/vi/XDkj0a7zfA4/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "film"
-      ],
-      "url": "https://www.youtube.com/watch?v=XDkj0a7zfA4"
     },
     {
       "id": "X0lf3wwahAo",
@@ -856,6 +844,18 @@
       "url": "https://www.youtube.com/watch?v=af0xTQu6lws"
     },
     {
+      "id": "GwDG0_YlPeg",
+      "title": "Slackers - A Snowboarding Video #2",
+      "channel": "Slackers",
+      "published": "2026-11-22T16:00:11Z",
+      "thumbnail": "https://i.ytimg.com/vi/GwDG0_YlPeg/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "film"
+      ],
+      "url": "https://www.youtube.com/watch?v=GwDG0_YlPeg"
+    },
+    {
       "id": "ydiyKbrmuWc",
       "title": "Men&#39;s Semifinal | WST World Cup Utsunomiya Street 2026",
       "channel": "World Skate SB",
@@ -868,6 +868,30 @@
       "url": "https://www.youtube.com/watch?v=ydiyKbrmuWc"
     },
     {
+      "id": "6-OoO_-HGZU",
+      "title": "Shaun White&#39;s final run was unreal",
+      "channel": "Frozen Air Adventures",
+      "published": "2026-11-21T21:01:19Z",
+      "thumbnail": "https://i.ytimg.com/vi/6-OoO_-HGZU/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "competition"
+      ],
+      "url": "https://www.youtube.com/watch?v=6-OoO_-HGZU"
+    },
+    {
+      "id": "6v2HwdHroIM",
+      "title": "2027 K2 Alchemist Snowboard TEST | TETON Tested Jackson Hole",
+      "channel": "Mountain Weekly News",
+      "published": "2026-11-21T19:55:40Z",
+      "thumbnail": "https://i.ytimg.com/vi/6v2HwdHroIM/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "powder"
+      ],
+      "url": "https://www.youtube.com/watch?v=6v2HwdHroIM"
+    },
+    {
       "id": "94VAhki4S-0",
       "title": "Men&#39;s Quarterfinal | WST World Cup Utsunomiya Street 2026",
       "channel": "World Skate SB",
@@ -878,6 +902,18 @@
         "competition"
       ],
       "url": "https://www.youtube.com/watch?v=94VAhki4S-0"
+    },
+    {
+      "id": "fMBPewIAZto",
+      "title": "INVITATION LOCKED: Sam Kuch | Ski | Natural Selection Tour",
+      "channel": "Natural Selection Tour",
+      "published": "2026-11-20T17:27:27Z",
+      "thumbnail": "https://i.ytimg.com/vi/fMBPewIAZto/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "powder"
+      ],
+      "url": "https://www.youtube.com/watch?v=fMBPewIAZto"
     },
     {
       "id": "ZQ2fCMnF_p8",
