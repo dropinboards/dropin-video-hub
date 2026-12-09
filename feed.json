@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T01:38:05.038995+00:00",
+  "updatedAt": "2026-12-09T08:09:20.632743+00:00",
   "videos": [
     {
       "id": "mavwisEMLFg",
@@ -24,6 +24,18 @@
         "film"
       ],
       "url": "https://www.youtube.com/watch?v=t9iqdyP0zJ8"
+    },
+    {
+      "id": "XDkj0a7zfA4",
+      "title": "MiLK",
+      "channel": "SHREDBOTS OFFICIAL",
+      "published": "2026-12-07T16:00:06Z",
+      "thumbnail": "https://i.ytimg.com/vi/XDkj0a7zfA4/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "film"
+      ],
+      "url": "https://www.youtube.com/watch?v=XDkj0a7zfA4"
     },
     {
       "id": "X0lf3wwahAo",
@@ -844,18 +856,6 @@
       "url": "https://www.youtube.com/watch?v=af0xTQu6lws"
     },
     {
-      "id": "GwDG0_YlPeg",
-      "title": "Slackers - A Snowboarding Video #2",
-      "channel": "Slackers",
-      "published": "2026-11-22T16:00:11Z",
-      "thumbnail": "https://i.ytimg.com/vi/GwDG0_YlPeg/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "film"
-      ],
-      "url": "https://www.youtube.com/watch?v=GwDG0_YlPeg"
-    },
-    {
       "id": "ydiyKbrmuWc",
       "title": "Men&#39;s Semifinal | WST World Cup Utsunomiya Street 2026",
       "channel": "World Skate SB",
@@ -1334,18 +1334,6 @@
         "film"
       ],
       "url": "https://www.youtube.com/watch?v=Bc4RtS2r-eY"
-    },
-    {
-      "id": "qTq10U0LJ5Q",
-      "title": "SLS Paris 2026 Men&#39;s Knockout Round - Group 3 | FULL COMPETITION",
-      "channel": "SLS",
-      "published": "2026-10-27T13:00:16Z",
-      "thumbnail": "https://i.ytimg.com/vi/qTq10U0LJ5Q/hqdefault.jpg",
-      "sport": "skate",
-      "styles": [
-        "competition"
-      ],
-      "url": "https://www.youtube.com/watch?v=qTq10U0LJ5Q"
     },
     {
       "id": "cIflmJP47SE",
