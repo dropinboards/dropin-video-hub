@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T14:07:23.625913+00:00",
+  "updatedAt": "2026-12-10T19:46:13.255389+00:00",
   "videos": [
     {
       "id": "h8oD_M4ZtlY",
@@ -132,18 +132,6 @@
         "competition"
       ],
       "url": "https://www.youtube.com/watch?v=tub5DckcpzA"
-    },
-    {
-      "id": "3miIqXAyp7s",
-      "title": "DIÁRIO DO SKATE | COVELL QUEBRA A SEQUÊNCIA DE RAYSSA NO RIO | 06/12",
-      "channel": "AllSports Brasil",
-      "published": "2026-12-06T14:06:02Z",
-      "thumbnail": "https://i.ytimg.com/vi/3miIqXAyp7s/hqdefault.jpg",
-      "sport": "skate",
-      "styles": [
-        "competition"
-      ],
-      "url": "https://www.youtube.com/watch?v=3miIqXAyp7s"
     },
     {
       "id": "hhoA9eOOGjw",
@@ -312,6 +300,18 @@
         "competition"
       ],
       "url": "https://www.youtube.com/watch?v=p36mTpzMNSI"
+    },
+    {
+      "id": "8B9DmtIMmmw",
+      "title": "“Setsuna” is online now! Watch the full film on our YouTube Channel, or online at koruashapes.com",
+      "channel": "KORUA Shapes",
+      "published": "2026-12-03T18:51:38Z",
+      "thumbnail": "https://i.ytimg.com/vi/8B9DmtIMmmw/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "film"
+      ],
+      "url": "https://www.youtube.com/watch?v=8B9DmtIMmmw"
     },
     {
       "id": "Jz_pwbdX0jg",
@@ -951,6 +951,18 @@
       "url": "https://www.youtube.com/watch?v=yX_AlmCZaZ0"
     },
     {
+      "id": "ykSvH5rULQM",
+      "title": "Ginwoo Onodera just made history",
+      "channel": "Gravity Defiers Hub",
+      "published": "2026-11-19T09:29:46Z",
+      "thumbnail": "https://i.ytimg.com/vi/ykSvH5rULQM/hqdefault.jpg",
+      "sport": "skate",
+      "styles": [
+        "competition"
+      ],
+      "url": "https://www.youtube.com/watch?v=ykSvH5rULQM"
+    },
+    {
       "id": "jqL6epeOYAY",
       "title": "Women&#39;s Qualifier | WST World Cup Utsunomiya Street 2026",
       "channel": "World Skate SB",
@@ -1129,18 +1141,6 @@
         "competition"
       ],
       "url": "https://www.youtube.com/watch?v=yXFYeAwB-3c"
-    },
-    {
-      "id": "EkEP9477WJM",
-      "title": "WAYWARD | How Women Changed Snowboarding - Official Trailer 2026",
-      "channel": "TOMBOY MEDIA",
-      "published": "2026-11-10T02:49:03Z",
-      "thumbnail": "https://i.ytimg.com/vi/EkEP9477WJM/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "film"
-      ],
-      "url": "https://www.youtube.com/watch?v=EkEP9477WJM"
     },
     {
       "id": "eSRWXLyk6Ss",
