@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T08:21:20.784349+00:00",
+  "updatedAt": "2026-12-10T14:07:23.625913+00:00",
   "videos": [
     {
       "id": "h8oD_M4ZtlY",
@@ -38,6 +38,18 @@
       "url": "https://www.youtube.com/watch?v=mavwisEMLFg"
     },
     {
+      "id": "-ljd0AxMo_o",
+      "title": "DYLAN JAEB VIDEO",
+      "channel": "ThrasherMagazine",
+      "published": "2026-12-07T18:15:45Z",
+      "thumbnail": "https://i.ytimg.com/vi/-ljd0AxMo_o/hqdefault.jpg",
+      "sport": "skate",
+      "styles": [
+        "street"
+      ],
+      "url": "https://www.youtube.com/watch?v=-ljd0AxMo_o"
+    },
+    {
       "id": "t9iqdyP0zJ8",
       "title": "Tom Tramnitz from MILK by Nitro Snowboards",
       "channel": "OXBOW",
@@ -60,18 +72,6 @@
         "film"
       ],
       "url": "https://www.youtube.com/watch?v=XDkj0a7zfA4"
-    },
-    {
-      "id": "X0lf3wwahAo",
-      "title": "DIÁRIO DO SKATE | RANKING FECHADO PRO SUPER CROWN | 07/12",
-      "channel": "AllSports Brasil",
-      "published": "2026-12-07T14:07:42Z",
-      "thumbnail": "https://i.ytimg.com/vi/X0lf3wwahAo/hqdefault.jpg",
-      "sport": "skate",
-      "styles": [
-        "competition"
-      ],
-      "url": "https://www.youtube.com/watch?v=X0lf3wwahAo"
     },
     {
       "id": "JInoZ8ONW9o",
@@ -1297,6 +1297,18 @@
         "powder"
       ],
       "url": "https://www.youtube.com/watch?v=krBYlnJQum4"
+    },
+    {
+      "id": "z4RQcnC9beI",
+      "title": "Give Dashawn Jordan a gap..",
+      "channel": "SLS",
+      "published": "2026-10-29T22:55:54Z",
+      "thumbnail": "https://i.ytimg.com/vi/z4RQcnC9beI/hqdefault.jpg",
+      "sport": "skate",
+      "styles": [
+        "competition"
+      ],
+      "url": "https://www.youtube.com/watch?v=z4RQcnC9beI"
     },
     {
       "id": "Bc4RtS2r-eY",
