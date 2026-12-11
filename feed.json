@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-10T19:46:13.255389+00:00",
+  "updatedAt": "2026-12-11T01:59:13.219162+00:00",
   "videos": [
+    {
+      "id": "5nKG9AvtC1w",
+      "title": "🛹 Pro Skater Nails Massive Rail Grind in Finals",
+      "channel": "AZI A.I VIDEO SHORTS",
+      "published": "2026-12-10T05:22:37Z",
+      "thumbnail": "https://i.ytimg.com/vi/5nKG9AvtC1w/hqdefault.jpg",
+      "sport": "skate",
+      "styles": [
+        "competition"
+      ],
+      "url": "https://www.youtube.com/watch?v=5nKG9AvtC1w"
+    },
     {
       "id": "h8oD_M4ZtlY",
       "title": "RAYSSA LEAL CONQUISTA OURO NO SKATE STREET EM FINAL EMOCIONANTE!",
@@ -170,6 +182,18 @@
       "url": "https://www.youtube.com/watch?v=77bfazMx6zk"
     },
     {
+      "id": "igtIGyjIkCQ",
+      "title": "Big Air Snowboarding: From One Jump in Innsbruck to 6½ Spins (History, Legends &amp; Records)",
+      "channel": "Rachel-Rafuls-Shop 👑",
+      "published": "2026-12-06T09:52:00Z",
+      "thumbnail": "https://i.ytimg.com/vi/igtIGyjIkCQ/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "competition"
+      ],
+      "url": "https://www.youtube.com/watch?v=igtIGyjIkCQ"
+    },
+    {
       "id": "ZL4EpRXyqQs",
       "title": "Beijing (CHN), Men&#39;s &amp; Women&#39;s Big Air Finals | FIS Snowboard World Cup",
       "channel": "Ski & Snowboard World Cup",
@@ -266,6 +290,18 @@
       "url": "https://www.youtube.com/watch?v=6eUiS-S-N9g"
     },
     {
+      "id": "gSeQffLDNbQ",
+      "title": "BUCKET CLIPS 5 🪣 35 FLINTA rippers from around the world. Full film out now",
+      "channel": "Newschoolers",
+      "published": "2026-12-04T18:19:47Z",
+      "thumbnail": "https://i.ytimg.com/vi/gSeQffLDNbQ/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "film"
+      ],
+      "url": "https://www.youtube.com/watch?v=gSeQffLDNbQ"
+    },
+    {
       "id": "tiQnye8s7qU",
       "title": "Sunset Park at 7th Heaven | HOME  | Whistler Blackcomb",
       "channel": "Whistler Blackcomb",
@@ -312,6 +348,18 @@
         "film"
       ],
       "url": "https://www.youtube.com/watch?v=8B9DmtIMmmw"
+    },
+    {
+      "id": "A2a_hMcUc5Q",
+      "title": "Glen Plake: The Backflip Film His Math Teacher Showed in 3rd Grade | Retro Ski Story #shorts",
+      "channel": "Powder Bro",
+      "published": "2026-12-03T18:00:20Z",
+      "thumbnail": "https://i.ytimg.com/vi/A2a_hMcUc5Q/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "film"
+      ],
+      "url": "https://www.youtube.com/watch?v=A2a_hMcUc5Q"
     },
     {
       "id": "Jz_pwbdX0jg",
@@ -429,7 +477,8 @@
       "thumbnail": "https://i.ytimg.com/vi/HqRqosWTQME/hqdefault.jpg",
       "sport": "snow",
       "styles": [
-        "street"
+        "street",
+        "film"
       ],
       "url": "https://www.youtube.com/watch?v=HqRqosWTQME"
     },
@@ -722,30 +771,6 @@
       "url": "https://www.youtube.com/watch?v=t3FRvsoVUOE"
     },
     {
-      "id": "LPkcI5toy6M",
-      "title": "【25-26】急斜面をフルカービング特集 🏂19名✨｜Steep Slopes | SNOWBOARDING",
-      "channel": "ToyFilms SnowboardMovie",
-      "published": "2026-11-26T11:00:21Z",
-      "thumbnail": "https://i.ytimg.com/vi/LPkcI5toy6M/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "film"
-      ],
-      "url": "https://www.youtube.com/watch?v=LPkcI5toy6M"
-    },
-    {
-      "id": "jFd8xwPRJWU",
-      "title": "Shades of Snow - Arctic Lines | Full Film",
-      "channel": "Antti Autti",
-      "published": "2026-11-25T17:00:08Z",
-      "thumbnail": "https://i.ytimg.com/vi/jFd8xwPRJWU/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "film"
-      ],
-      "url": "https://www.youtube.com/watch?v=jFd8xwPRJWU"
-    },
-    {
       "id": "3aL7UByIuCQ",
       "title": "They Tried to Break Her—Her Skating Partner Fell for Her | FULL Drama",
       "channel": "DramaBinge TV",
@@ -768,18 +793,6 @@
         "film"
       ],
       "url": "https://www.youtube.com/watch?v=2jl16x7P7Vg"
-    },
-    {
-      "id": "rW_lypUsbBg",
-      "title": "Lowtide | A Zero G Winter Production 25/26",
-      "channel": "Zero G Films",
-      "published": "2026-11-25T00:30:28Z",
-      "thumbnail": "https://i.ytimg.com/vi/rW_lypUsbBg/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "film"
-      ],
-      "url": "https://www.youtube.com/watch?v=rW_lypUsbBg"
     },
     {
       "id": "DSe4DduM-uo",
@@ -949,18 +962,6 @@
         "competition"
       ],
       "url": "https://www.youtube.com/watch?v=yX_AlmCZaZ0"
-    },
-    {
-      "id": "ykSvH5rULQM",
-      "title": "Ginwoo Onodera just made history",
-      "channel": "Gravity Defiers Hub",
-      "published": "2026-11-19T09:29:46Z",
-      "thumbnail": "https://i.ytimg.com/vi/ykSvH5rULQM/hqdefault.jpg",
-      "sport": "skate",
-      "styles": [
-        "competition"
-      ],
-      "url": "https://www.youtube.com/watch?v=ykSvH5rULQM"
     },
     {
       "id": "jqL6epeOYAY",
