@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-11T13:58:02.286090+00:00",
+  "updatedAt": "2026-12-11T19:43:44.072260+00:00",
   "videos": [
     {
       "id": "ZPldJGJRDvs",
       "title": "FERAL | full film",
       "channel": "Connections Movement",
-      "published": "2026-12-10T19:19:17Z",
+      "published": "2026-12-11T19:00:11Z",
       "thumbnail": "https://i.ytimg.com/vi/ZPldJGJRDvs/hqdefault.jpg",
       "sport": "snow",
       "styles": [
@@ -72,18 +72,6 @@
         "film"
       ],
       "url": "https://www.youtube.com/watch?v=t9iqdyP0zJ8"
-    },
-    {
-      "id": "XDkj0a7zfA4",
-      "title": "MiLK",
-      "channel": "SHREDBOTS OFFICIAL",
-      "published": "2026-12-07T16:00:06Z",
-      "thumbnail": "https://i.ytimg.com/vi/XDkj0a7zfA4/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "film"
-      ],
-      "url": "https://www.youtube.com/watch?v=XDkj0a7zfA4"
     },
     {
       "id": "JInoZ8ONW9o",
@@ -230,18 +218,6 @@
       "url": "https://www.youtube.com/watch?v=ZL4EpRXyqQs"
     },
     {
-      "id": "wAdEKIF1KMg",
-      "title": "PRO TOUR STU RIO DE JANEIRO 26 // DIA 2",
-      "channel": "STU Channel",
-      "published": "2026-12-06T00:21:08Z",
-      "thumbnail": "https://i.ytimg.com/vi/wAdEKIF1KMg/hqdefault.jpg",
-      "sport": "skate",
-      "styles": [
-        "competition"
-      ],
-      "url": "https://www.youtube.com/watch?v=wAdEKIF1KMg"
-    },
-    {
       "id": "vmnbVvsXt9Y",
       "title": "HOME Trailer | Whistler Blackcomb | TELUS",
       "channel": "Whistler Blackcomb",
@@ -266,6 +242,30 @@
       "url": "https://www.youtube.com/watch?v=7IVOjqVXCgE"
     },
     {
+      "id": "lMqaa4wyjc4",
+      "title": "Rayssa Leal cai na tentativa final e fica com o vice-campeonato no STU Rio",
+      "channel": "Lance!",
+      "published": "2026-12-05T17:23:40Z",
+      "thumbnail": "https://i.ytimg.com/vi/lMqaa4wyjc4/hqdefault.jpg",
+      "sport": "skate",
+      "styles": [
+        "competition"
+      ],
+      "url": "https://www.youtube.com/watch?v=lMqaa4wyjc4"
+    },
+    {
+      "id": "aY5hf0JlGwg",
+      "title": "Men&#39;s &amp; Women&#39;s Snowboard Big Air, Beijing (CHN) | Highlights | FIS Park &amp; Pipe",
+      "channel": "Ski & Snowboard World Cup",
+      "published": "2026-12-05T15:45:30Z",
+      "thumbnail": "https://i.ytimg.com/vi/aY5hf0JlGwg/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "competition"
+      ],
+      "url": "https://www.youtube.com/watch?v=aY5hf0JlGwg"
+    },
+    {
       "id": "40fxfekUecE",
       "title": "❤️ UM MOMENTO RARO!",
       "channel": "Olimpíada Todo Dia",
@@ -276,18 +276,6 @@
         "competition"
       ],
       "url": "https://www.youtube.com/watch?v=40fxfekUecE"
-    },
-    {
-      "id": "L3iXmq1U30s",
-      "title": "Grandpa Gone Wild | COMEDY | Full Movie in English",
-      "channel": "Boxoffice | COMEDIES | Full Movies",
-      "published": "2026-12-05T13:00:02Z",
-      "thumbnail": "https://i.ytimg.com/vi/L3iXmq1U30s/hqdefault.jpg",
-      "sport": "skate",
-      "styles": [
-        "film"
-      ],
-      "url": "https://www.youtube.com/watch?v=L3iXmq1U30s"
     },
     {
       "id": "IcAjand8Ezg",
@@ -830,6 +818,18 @@
       "url": "https://www.youtube.com/watch?v=2jl16x7P7Vg"
     },
     {
+      "id": "rW_lypUsbBg",
+      "title": "Lowtide | A Zero G Winter Production 25/26",
+      "channel": "Zero G Films",
+      "published": "2026-11-25T00:30:28Z",
+      "thumbnail": "https://i.ytimg.com/vi/rW_lypUsbBg/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "film"
+      ],
+      "url": "https://www.youtube.com/watch?v=rW_lypUsbBg"
+    },
+    {
       "id": "DSe4DduM-uo",
       "title": "Rome Snowboards Presents &quot;Bedlam&quot;",
       "channel": "Torment Magazine",
@@ -1009,18 +1009,6 @@
         "competition"
       ],
       "url": "https://www.youtube.com/watch?v=yX_AlmCZaZ0"
-    },
-    {
-      "id": "ykSvH5rULQM",
-      "title": "Ginwoo Onodera just made history",
-      "channel": "Gravity Defiers Hub",
-      "published": "2026-11-19T09:29:46Z",
-      "thumbnail": "https://i.ytimg.com/vi/ykSvH5rULQM/hqdefault.jpg",
-      "sport": "skate",
-      "styles": [
-        "competition"
-      ],
-      "url": "https://www.youtube.com/watch?v=ykSvH5rULQM"
     },
     {
       "id": "jqL6epeOYAY",
@@ -1323,16 +1311,16 @@
       "url": "https://www.youtube.com/watch?v=fMeL0Uk7JZo"
     },
     {
-      "id": "SpxCrM0vC4U",
-      "title": "Arielle Gold&#39;s last run stole the bronze",
-      "channel": "Alpine Edge TV",
-      "published": "2026-11-01T15:04:14Z",
-      "thumbnail": "https://i.ytimg.com/vi/SpxCrM0vC4U/hqdefault.jpg",
-      "sport": "snow",
+      "id": "mz9rJeLJV5w",
+      "title": "SLS Paris 2026 Men&#39;s Final | FULL COMPETITION",
+      "channel": "SLS",
+      "published": "2026-11-02T01:35:52Z",
+      "thumbnail": "https://i.ytimg.com/vi/mz9rJeLJV5w/hqdefault.jpg",
+      "sport": "skate",
       "styles": [
         "competition"
       ],
-      "url": "https://www.youtube.com/watch?v=SpxCrM0vC4U"
+      "url": "https://www.youtube.com/watch?v=mz9rJeLJV5w"
     },
     {
       "id": "krBYlnJQum4",
@@ -1345,18 +1333,6 @@
         "powder"
       ],
       "url": "https://www.youtube.com/watch?v=krBYlnJQum4"
-    },
-    {
-      "id": "Bc4RtS2r-eY",
-      "title": "I Learned To Fight Long Before I Learned To Skate.#shorts",
-      "channel": "Reel Secrets",
-      "published": "2026-10-27T17:15:11Z",
-      "thumbnail": "https://i.ytimg.com/vi/Bc4RtS2r-eY/hqdefault.jpg",
-      "sport": "skate",
-      "styles": [
-        "film"
-      ],
-      "url": "https://www.youtube.com/watch?v=Bc4RtS2r-eY"
     }
   ]
 }
