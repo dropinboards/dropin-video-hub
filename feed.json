@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-11T08:08:44.981636+00:00",
+  "updatedAt": "2026-12-11T13:58:02.286090+00:00",
   "videos": [
+    {
+      "id": "ZPldJGJRDvs",
+      "title": "FERAL | full film",
+      "channel": "Connections Movement",
+      "published": "2026-12-10T19:19:17Z",
+      "thumbnail": "https://i.ytimg.com/vi/ZPldJGJRDvs/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "film"
+      ],
+      "url": "https://www.youtube.com/watch?v=ZPldJGJRDvs"
+    },
     {
       "id": "5nKG9AvtC1w",
       "title": "🛹 Pro Skater Nails Massive Rail Grind in Finals",
@@ -24,18 +36,6 @@
         "competition"
       ],
       "url": "https://www.youtube.com/watch?v=h8oD_M4ZtlY"
-    },
-    {
-      "id": "GOCeeerooPA",
-      "title": "Keepers Of The North - Arctic Lines",
-      "channel": "Antti Autti",
-      "published": "2026-12-09T17:00:11Z",
-      "thumbnail": "https://i.ytimg.com/vi/GOCeeerooPA/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "film"
-      ],
-      "url": "https://www.youtube.com/watch?v=GOCeeerooPA"
     },
     {
       "id": "mavwisEMLFg",
@@ -501,7 +501,6 @@
       "thumbnail": "https://i.ytimg.com/vi/HqRqosWTQME/hqdefault.jpg",
       "sport": "snow",
       "styles": [
-        "street",
         "film"
       ],
       "url": "https://www.youtube.com/watch?v=HqRqosWTQME"
@@ -541,6 +540,18 @@
         "film"
       ],
       "url": "https://www.youtube.com/watch?v=mMMf7g_rxwc"
+    },
+    {
+      "id": "6OlpzkaKE4Q",
+      "title": "The Secret Final Teaser | North Lake Tahoe Snowboarding (2008)",
+      "channel": "Strive Productions",
+      "published": "2026-11-29T22:40:21Z",
+      "thumbnail": "https://i.ytimg.com/vi/6OlpzkaKE4Q/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "competition"
+      ],
+      "url": "https://www.youtube.com/watch?v=6OlpzkaKE4Q"
     },
     {
       "id": "M7cfzOvKqmw",
@@ -783,16 +794,16 @@
       "url": "https://www.youtube.com/watch?v=t3FRvsoVUOE"
     },
     {
-      "id": "LPkcI5toy6M",
-      "title": "【25-26】急斜面をフルカービング特集 🏂19名✨｜Steep Slopes | SNOWBOARDING",
-      "channel": "ToyFilms SnowboardMovie",
-      "published": "2026-11-26T11:00:21Z",
-      "thumbnail": "https://i.ytimg.com/vi/LPkcI5toy6M/hqdefault.jpg",
+      "id": "jFd8xwPRJWU",
+      "title": "Shades of Snow - Arctic Lines | Full Film",
+      "channel": "Antti Autti",
+      "published": "2026-11-25T17:00:08Z",
+      "thumbnail": "https://i.ytimg.com/vi/jFd8xwPRJWU/hqdefault.jpg",
       "sport": "snow",
       "styles": [
         "film"
       ],
-      "url": "https://www.youtube.com/watch?v=LPkcI5toy6M"
+      "url": "https://www.youtube.com/watch?v=jFd8xwPRJWU"
     },
     {
       "id": "3aL7UByIuCQ",
@@ -998,6 +1009,18 @@
         "competition"
       ],
       "url": "https://www.youtube.com/watch?v=yX_AlmCZaZ0"
+    },
+    {
+      "id": "ykSvH5rULQM",
+      "title": "Ginwoo Onodera just made history",
+      "channel": "Gravity Defiers Hub",
+      "published": "2026-11-19T09:29:46Z",
+      "thumbnail": "https://i.ytimg.com/vi/ykSvH5rULQM/hqdefault.jpg",
+      "sport": "skate",
+      "styles": [
+        "competition"
+      ],
+      "url": "https://www.youtube.com/watch?v=ykSvH5rULQM"
     },
     {
       "id": "jqL6epeOYAY",
@@ -1298,18 +1321,6 @@
         "film"
       ],
       "url": "https://www.youtube.com/watch?v=fMeL0Uk7JZo"
-    },
-    {
-      "id": "mz9rJeLJV5w",
-      "title": "SLS Paris 2026 Men&#39;s Final | FULL COMPETITION",
-      "channel": "SLS",
-      "published": "2026-11-02T01:35:52Z",
-      "thumbnail": "https://i.ytimg.com/vi/mz9rJeLJV5w/hqdefault.jpg",
-      "sport": "skate",
-      "styles": [
-        "competition"
-      ],
-      "url": "https://www.youtube.com/watch?v=mz9rJeLJV5w"
     },
     {
       "id": "SpxCrM0vC4U",
