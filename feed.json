@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-12T07:56:06.834901+00:00",
+  "updatedAt": "2026-12-12T13:39:21.895477+00:00",
   "videos": [
+    {
+      "id": "Uj8FTN3_mlY",
+      "title": "Room#101.3",
+      "channel": "Kanato Iwai",
+      "published": "2026-12-12T11:20:55Z",
+      "thumbnail": "https://i.ytimg.com/vi/Uj8FTN3_mlY/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "street"
+      ],
+      "url": "https://www.youtube.com/watch?v=Uj8FTN3_mlY"
+    },
     {
       "id": "3AMQtxlcuXo",
       "title": "🏂 Carving Through Fresh Powder on a Sunlit Peak",
@@ -48,6 +60,18 @@
         "competition"
       ],
       "url": "https://www.youtube.com/watch?v=h8oD_M4ZtlY"
+    },
+    {
+      "id": "BgSzkmN3w9w",
+      "title": "Kyle Walker for VANS",
+      "channel": "ThrasherMagazine",
+      "published": "2026-12-09T16:53:30Z",
+      "thumbnail": "https://i.ytimg.com/vi/BgSzkmN3w9w/hqdefault.jpg",
+      "sport": "skate",
+      "styles": [
+        "street"
+      ],
+      "url": "https://www.youtube.com/watch?v=BgSzkmN3w9w"
     },
     {
       "id": "mavwisEMLFg",
@@ -242,6 +266,18 @@
       "url": "https://www.youtube.com/watch?v=ZL4EpRXyqQs"
     },
     {
+      "id": "d3D_xDz2k8M",
+      "title": "Mind The Mountain - A Snowboard Film",
+      "channel": "Search of Snowboarding",
+      "published": "2026-12-05T22:31:11Z",
+      "thumbnail": "https://i.ytimg.com/vi/d3D_xDz2k8M/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "film"
+      ],
+      "url": "https://www.youtube.com/watch?v=d3D_xDz2k8M"
+    },
+    {
       "id": "vmnbVvsXt9Y",
       "title": "HOME Trailer | Whistler Blackcomb | TELUS",
       "channel": "Whistler Blackcomb",
@@ -302,6 +338,18 @@
       "url": "https://www.youtube.com/watch?v=40fxfekUecE"
     },
     {
+      "id": "5ACQ1GTfDSs",
+      "title": "🏂 Snowboarding With A Friendly Yeti",
+      "channel": "Amresh Mishra",
+      "published": "2026-12-05T11:36:31Z",
+      "thumbnail": "https://i.ytimg.com/vi/5ACQ1GTfDSs/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "powder"
+      ],
+      "url": "https://www.youtube.com/watch?v=5ACQ1GTfDSs"
+    },
+    {
       "id": "IcAjand8Ezg",
       "title": "Rayssa Leal garante segunda melhor nota e vai à final do STU Rio",
       "channel": "Lance!",
@@ -350,18 +398,6 @@
       "url": "https://www.youtube.com/watch?v=tiQnye8s7qU"
     },
     {
-      "id": "YPBYFNldF34",
-      "title": "【MID】 2026 full movie",
-      "channel": "MID",
-      "published": "2026-12-04T09:00:21Z",
-      "thumbnail": "https://i.ytimg.com/vi/YPBYFNldF34/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "film"
-      ],
-      "url": "https://www.youtube.com/watch?v=YPBYFNldF34"
-    },
-    {
       "id": "p36mTpzMNSI",
       "title": "She showboated on the last jump of the Olympic final and lost the gold 💀",
       "channel": "AFTER THE BUZZ",
@@ -408,6 +444,18 @@
         "film"
       ],
       "url": "https://www.youtube.com/watch?v=Jz_pwbdX0jg"
+    },
+    {
+      "id": "grUOhwLK6ho",
+      "title": "Men&#39;s Snowboard Big Air @ Winter X Games 1997 | X Games Throwbacks",
+      "channel": "X Games",
+      "published": "2026-12-03T16:00:21Z",
+      "thumbnail": "https://i.ytimg.com/vi/grUOhwLK6ho/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "competition"
+      ],
+      "url": "https://www.youtube.com/watch?v=grUOhwLK6ho"
     },
     {
       "id": "-t-yYrPChrw",
@@ -854,18 +902,6 @@
       "url": "https://www.youtube.com/watch?v=2jl16x7P7Vg"
     },
     {
-      "id": "rW_lypUsbBg",
-      "title": "Lowtide | A Zero G Winter Production 25/26",
-      "channel": "Zero G Films",
-      "published": "2026-11-25T00:30:28Z",
-      "thumbnail": "https://i.ytimg.com/vi/rW_lypUsbBg/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "film"
-      ],
-      "url": "https://www.youtube.com/watch?v=rW_lypUsbBg"
-    },
-    {
       "id": "DSe4DduM-uo",
       "title": "Rome Snowboards Presents &quot;Bedlam&quot;",
       "channel": "Torment Magazine",
@@ -873,7 +909,8 @@
       "thumbnail": "https://i.ytimg.com/vi/DSe4DduM-uo/hqdefault.jpg",
       "sport": "snow",
       "styles": [
-        "street"
+        "street",
+        "film"
       ],
       "url": "https://www.youtube.com/watch?v=DSe4DduM-uo"
     },
@@ -996,18 +1033,6 @@
         "powder"
       ],
       "url": "https://www.youtube.com/watch?v=Bz-1xNAZUJg"
-    },
-    {
-      "id": "fMBPewIAZto",
-      "title": "INVITATION LOCKED: Sam Kuch | Ski | Natural Selection Tour",
-      "channel": "Natural Selection Tour",
-      "published": "2026-11-20T17:27:27Z",
-      "thumbnail": "https://i.ytimg.com/vi/fMBPewIAZto/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "powder"
-      ],
-      "url": "https://www.youtube.com/watch?v=fMBPewIAZto"
     },
     {
       "id": "ZQ2fCMnF_p8",
@@ -1332,18 +1357,6 @@
         "competition"
       ],
       "url": "https://www.youtube.com/watch?v=QQm9seTq1L8"
-    },
-    {
-      "id": "ep9-BhrQDT4",
-      "title": "Eileen Gu placed fifth in qualifying, then landed a 1620 on her final run for gold",
-      "channel": "Alpine Edge TV",
-      "published": "2026-11-05T16:40:54Z",
-      "thumbnail": "https://i.ytimg.com/vi/ep9-BhrQDT4/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "competition"
-      ],
-      "url": "https://www.youtube.com/watch?v=ep9-BhrQDT4"
     },
     {
       "id": "fMeL0Uk7JZo",
