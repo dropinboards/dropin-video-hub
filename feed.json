@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T19:43:44.072260+00:00",
+  "updatedAt": "2026-12-12T01:57:45.103849+00:00",
   "videos": [
     {
       "id": "ZPldJGJRDvs",
@@ -951,6 +951,18 @@
       "url": "https://www.youtube.com/watch?v=94VAhki4S-0"
     },
     {
+      "id": "Bz-1xNAZUJg",
+      "title": "35+ Mins of POV Powder Skiing in Japan | Lo-Fi Mix",
+      "channel": "Blaize Kelly",
+      "published": "2026-11-21T08:00:28Z",
+      "thumbnail": "https://i.ytimg.com/vi/Bz-1xNAZUJg/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "powder"
+      ],
+      "url": "https://www.youtube.com/watch?v=Bz-1xNAZUJg"
+    },
+    {
       "id": "fMBPewIAZto",
       "title": "INVITATION LOCKED: Sam Kuch | Ski | Natural Selection Tour",
       "channel": "Natural Selection Tour",
@@ -1333,6 +1345,18 @@
         "powder"
       ],
       "url": "https://www.youtube.com/watch?v=krBYlnJQum4"
+    },
+    {
+      "id": "Q9aZKt1FV_8",
+      "title": "Chris Chann&#39;s &quot;Forever Unsatisfied&quot; Part",
+      "channel": "ThrasherMagazine",
+      "published": "2026-10-28T16:00:12Z",
+      "thumbnail": "https://i.ytimg.com/vi/Q9aZKt1FV_8/hqdefault.jpg",
+      "sport": "skate",
+      "styles": [
+        "street"
+      ],
+      "url": "https://www.youtube.com/watch?v=Q9aZKt1FV_8"
     }
   ]
 }
