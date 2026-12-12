@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-12T13:39:21.895477+00:00",
+  "updatedAt": "2026-12-12T19:31:37.464672+00:00",
   "videos": [
+    {
+      "id": "qe--c-TSqs4",
+      "title": "🏂 Snowboarding With A Pro Yeti On The Slopes",
+      "channel": "ARYAANS LOGISTICS",
+      "published": "2026-12-12T15:45:56Z",
+      "thumbnail": "https://i.ytimg.com/vi/qe--c-TSqs4/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "powder"
+      ],
+      "url": "https://www.youtube.com/watch?v=qe--c-TSqs4"
+    },
     {
       "id": "Uj8FTN3_mlY",
       "title": "Room#101.3",
@@ -302,6 +314,18 @@
       "url": "https://www.youtube.com/watch?v=7IVOjqVXCgE"
     },
     {
+      "id": "spnfVPL32VE",
+      "title": "Chuva interrompe finais do STU Rio na Praça do Ó após título de Chloe Covell no Street",
+      "channel": "Lance!",
+      "published": "2026-12-05T18:47:36Z",
+      "thumbnail": "https://i.ytimg.com/vi/spnfVPL32VE/hqdefault.jpg",
+      "sport": "skate",
+      "styles": [
+        "competition"
+      ],
+      "url": "https://www.youtube.com/watch?v=spnfVPL32VE"
+    },
+    {
       "id": "lMqaa4wyjc4",
       "title": "Rayssa Leal cai na tentativa final e fica com o vice-campeonato no STU Rio",
       "channel": "Lance!",
@@ -326,6 +350,18 @@
       "url": "https://www.youtube.com/watch?v=aY5hf0JlGwg"
     },
     {
+      "id": "Ww4YqEl130k",
+      "title": "DIÁRIO DO SKATE | FINAIS HOJE NO RIO | 05/12",
+      "channel": "AllSports Brasil",
+      "published": "2026-12-05T14:05:46Z",
+      "thumbnail": "https://i.ytimg.com/vi/Ww4YqEl130k/hqdefault.jpg",
+      "sport": "skate",
+      "styles": [
+        "competition"
+      ],
+      "url": "https://www.youtube.com/watch?v=Ww4YqEl130k"
+    },
+    {
       "id": "40fxfekUecE",
       "title": "❤️ UM MOMENTO RARO!",
       "channel": "Olimpíada Todo Dia",
@@ -348,6 +384,18 @@
         "powder"
       ],
       "url": "https://www.youtube.com/watch?v=5ACQ1GTfDSs"
+    },
+    {
+      "id": "m-itd6keaf8",
+      "title": "MIRO TABANELLI show a Pechino nel BIG AIR: due salti da oltre 94 e terza vittoria in Coppa del Mondo",
+      "channel": "Eurosport Italia",
+      "published": "2026-12-05T08:58:19Z",
+      "thumbnail": "https://i.ytimg.com/vi/m-itd6keaf8/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "competition"
+      ],
+      "url": "https://www.youtube.com/watch?v=m-itd6keaf8"
     },
     {
       "id": "IcAjand8Ezg",
@@ -480,6 +528,18 @@
         "film"
       ],
       "url": "https://www.youtube.com/watch?v=Vp3xNNDb_n4"
+    },
+    {
+      "id": "0_IwxIlPUeQ",
+      "title": "@johvnrosen Overshoot",
+      "channel": "Johan Rosen",
+      "published": "2026-12-02T22:48:45Z",
+      "thumbnail": "https://i.ytimg.com/vi/0_IwxIlPUeQ/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "film"
+      ],
+      "url": "https://www.youtube.com/watch?v=0_IwxIlPUeQ"
     },
     {
       "id": "Qehgf8ZMiDY",
@@ -909,8 +969,7 @@
       "thumbnail": "https://i.ytimg.com/vi/DSe4DduM-uo/hqdefault.jpg",
       "sport": "snow",
       "styles": [
-        "street",
-        "film"
+        "street"
       ],
       "url": "https://www.youtube.com/watch?v=DSe4DduM-uo"
     },
@@ -1035,6 +1094,18 @@
       "url": "https://www.youtube.com/watch?v=Bz-1xNAZUJg"
     },
     {
+      "id": "fMBPewIAZto",
+      "title": "INVITATION LOCKED: Sam Kuch | Ski | Natural Selection Tour",
+      "channel": "Natural Selection Tour",
+      "published": "2026-11-20T17:27:27Z",
+      "thumbnail": "https://i.ytimg.com/vi/fMBPewIAZto/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "powder"
+      ],
+      "url": "https://www.youtube.com/watch?v=fMBPewIAZto"
+    },
+    {
       "id": "ZQ2fCMnF_p8",
       "title": "Dashawn Jordan&#39;s &quot;Soul Food&quot; Part",
       "channel": "ThrasherMagazine",
@@ -1157,7 +1228,7 @@
     {
       "id": "lNYCcdvcpjA",
       "title": "Chaplin Learned to Skate Long Before Hollywood",
-      "channel": "Footage Atlas",
+      "channel": "The Storm Bill",
       "published": "2026-11-16T04:45:24Z",
       "thumbnail": "https://i.ytimg.com/vi/lNYCcdvcpjA/hqdefault.jpg",
       "sport": "skate",
@@ -1263,18 +1334,6 @@
       "url": "https://www.youtube.com/watch?v=9mrqRYBp_Qk"
     },
     {
-      "id": "yXFYeAwB-3c",
-      "title": "Biggest snowboard big air jumps. Which one wins?",
-      "channel": "Blizzard Boards Daily",
-      "published": "2026-11-11T02:39:43Z",
-      "thumbnail": "https://i.ytimg.com/vi/yXFYeAwB-3c/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "competition"
-      ],
-      "url": "https://www.youtube.com/watch?v=yXFYeAwB-3c"
-    },
-    {
       "id": "eSRWXLyk6Ss",
       "title": "Combo line from Roope Rautiainen&#39;s new street part",
       "channel": "The Bomb Hole Podcast",
@@ -1311,18 +1370,6 @@
       "url": "https://www.youtube.com/watch?v=H8hET3XbuJw"
     },
     {
-      "id": "Rg-1S4U2op0",
-      "title": "Exposure Skate 2026: Day 2 Livestream | X Games",
-      "channel": "X Games",
-      "published": "2026-11-09T00:49:12Z",
-      "thumbnail": "https://i.ytimg.com/vi/Rg-1S4U2op0/hqdefault.jpg",
-      "sport": "skate",
-      "styles": [
-        "competition"
-      ],
-      "url": "https://www.youtube.com/watch?v=Rg-1S4U2op0"
-    },
-    {
       "id": "Rb7-8cYlJRA",
       "title": "Travis Rice POV: deep powder pillow line ❄️. One line. No cuts.” #snowboarding #boafitsystem",
       "channel": "BOA Fit System",
@@ -1347,16 +1394,16 @@
       "url": "https://www.youtube.com/watch?v=AvCZflNIOyM"
     },
     {
-      "id": "QQm9seTq1L8",
-      "title": "RE-𝙇𝙄𝙑𝙀 Summer Youth Olympics! Women&#39;s Street Skateboarding Final | #Dakar2026",
-      "channel": "Olympic Games",
-      "published": "2026-11-05T20:31:48Z",
-      "thumbnail": "https://i.ytimg.com/vi/QQm9seTq1L8/hqdefault.jpg",
-      "sport": "skate",
+      "id": "IKj8UwiKyuc",
+      "title": "This Is Why Street Snowboarding Hits Different 🤯Eero Ettala💪 #extremesports #snowboarding #shorts",
+      "channel": "Extreme Sports Live",
+      "published": "2026-11-04T14:37:17Z",
+      "thumbnail": "https://i.ytimg.com/vi/IKj8UwiKyuc/hqdefault.jpg",
+      "sport": "snow",
       "styles": [
-        "competition"
+        "street"
       ],
-      "url": "https://www.youtube.com/watch?v=QQm9seTq1L8"
+      "url": "https://www.youtube.com/watch?v=IKj8UwiKyuc"
     },
     {
       "id": "fMeL0Uk7JZo",
@@ -1393,18 +1440,6 @@
         "powder"
       ],
       "url": "https://www.youtube.com/watch?v=krBYlnJQum4"
-    },
-    {
-      "id": "Q9aZKt1FV_8",
-      "title": "Chris Chann&#39;s &quot;Forever Unsatisfied&quot; Part",
-      "channel": "ThrasherMagazine",
-      "published": "2026-10-28T16:00:12Z",
-      "thumbnail": "https://i.ytimg.com/vi/Q9aZKt1FV_8/hqdefault.jpg",
-      "sport": "skate",
-      "styles": [
-        "street"
-      ],
-      "url": "https://www.youtube.com/watch?v=Q9aZKt1FV_8"
     }
   ]
 }
