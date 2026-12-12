@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-12T01:57:45.103849+00:00",
+  "updatedAt": "2026-12-12T07:56:06.834901+00:00",
   "videos": [
+    {
+      "id": "3AMQtxlcuXo",
+      "title": "🏂 Carving Through Fresh Powder on a Sunlit Peak",
+      "channel": "Sunil Kumar",
+      "published": "2026-12-12T05:50:22Z",
+      "thumbnail": "https://i.ytimg.com/vi/3AMQtxlcuXo/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "powder"
+      ],
+      "url": "https://www.youtube.com/watch?v=3AMQtxlcuXo"
+    },
     {
       "id": "ZPldJGJRDvs",
       "title": "FERAL | full film",
@@ -72,6 +84,18 @@
         "film"
       ],
       "url": "https://www.youtube.com/watch?v=t9iqdyP0zJ8"
+    },
+    {
+      "id": "XDkj0a7zfA4",
+      "title": "MiLK",
+      "channel": "SHREDBOTS OFFICIAL",
+      "published": "2026-12-07T16:00:06Z",
+      "thumbnail": "https://i.ytimg.com/vi/XDkj0a7zfA4/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "film"
+      ],
+      "url": "https://www.youtube.com/watch?v=XDkj0a7zfA4"
     },
     {
       "id": "JInoZ8ONW9o",
@@ -662,6 +686,18 @@
       "url": "https://www.youtube.com/watch?v=ulxE1B_MYhs"
     },
     {
+      "id": "6_fJ4_BUuEM",
+      "title": "Delusional Optimism. A Street Snowboarding Video",
+      "channel": "Sam Klein",
+      "published": "2026-11-28T03:30:07Z",
+      "thumbnail": "https://i.ytimg.com/vi/6_fJ4_BUuEM/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "street"
+      ],
+      "url": "https://www.youtube.com/watch?v=6_fJ4_BUuEM"
+    },
+    {
       "id": "5FoFRo6DRUY",
       "title": "First World Cup of the 2026/27 season | Big Air in Innsbruck! | FIS Park and Pipe",
       "channel": "Ski & Snowboard World Cup",
@@ -837,8 +873,7 @@
       "thumbnail": "https://i.ytimg.com/vi/DSe4DduM-uo/hqdefault.jpg",
       "sport": "snow",
       "styles": [
-        "street",
-        "film"
+        "street"
       ],
       "url": "https://www.youtube.com/watch?v=DSe4DduM-uo"
     },
@@ -1155,6 +1190,18 @@
       "url": "https://www.youtube.com/watch?v=1tKVw2oKWs4"
     },
     {
+      "id": "zSQKPPDObgk",
+      "title": "SLS Tokyo 2026 | Men&#39;s Final ",
+      "channel": "GypoTravels",
+      "published": "2026-11-14T12:44:31Z",
+      "thumbnail": "https://i.ytimg.com/vi/zSQKPPDObgk/hqdefault.jpg",
+      "sport": "skate",
+      "styles": [
+        "competition"
+      ],
+      "url": "https://www.youtube.com/watch?v=zSQKPPDObgk"
+    },
+    {
       "id": "j1xjt4K0g_8",
       "title": "Exposure Skate 2026: Street and Bowl Pro Final Highlights",
       "channel": "The PLATFRM",
@@ -1297,18 +1344,6 @@
         "competition"
       ],
       "url": "https://www.youtube.com/watch?v=ep9-BhrQDT4"
-    },
-    {
-      "id": "njtAdRqrba0",
-      "title": "RE-𝙇𝙄𝙑𝙀 Summer Youth Olympics! Men&#39;s Street Skateboarding Final | #Dakar2026",
-      "channel": "Olympic Games",
-      "published": "2026-11-04T20:01:32Z",
-      "thumbnail": "https://i.ytimg.com/vi/njtAdRqrba0/hqdefault.jpg",
-      "sport": "skate",
-      "styles": [
-        "competition"
-      ],
-      "url": "https://www.youtube.com/watch?v=njtAdRqrba0"
     },
     {
       "id": "fMeL0Uk7JZo",
