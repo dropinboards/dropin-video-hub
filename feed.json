@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-13T08:18:24.018564+00:00",
+  "updatedAt": "2026-12-13T13:43:26.684849+00:00",
   "videos": [
+    {
+      "id": "Yr5Pvd3kCbU",
+      "title": "The Run That Taught Me to Snowboard (Mayrhofen)",
+      "channel": "Markolf Zimmer",
+      "published": "2026-12-13T11:00:22Z",
+      "thumbnail": "https://i.ytimg.com/vi/Yr5Pvd3kCbU/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "film"
+      ],
+      "url": "https://www.youtube.com/watch?v=Yr5Pvd3kCbU"
+    },
     {
       "id": "jBCOC3vU7TI",
       "title": "Live! Snowboarding Trailer Tom Resort Report BUTTERMILK ski area CO 12/12/26",
@@ -98,18 +110,6 @@
       "url": "https://www.youtube.com/watch?v=h8oD_M4ZtlY"
     },
     {
-      "id": "CNBbsgyq6aw",
-      "title": "CAPiTA Snowboards | Celebrating 20 Years with Brandon Cocard",
-      "channel": "CAPiTAcinema",
-      "published": "2026-12-09T18:25:16Z",
-      "thumbnail": "https://i.ytimg.com/vi/CNBbsgyq6aw/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "film"
-      ],
-      "url": "https://www.youtube.com/watch?v=CNBbsgyq6aw"
-    },
-    {
       "id": "BgSzkmN3w9w",
       "title": "Kyle Walker for VANS",
       "channel": "ThrasherMagazine",
@@ -168,6 +168,18 @@
         "film"
       ],
       "url": "https://www.youtube.com/watch?v=XDkj0a7zfA4"
+    },
+    {
+      "id": "PspgUe4hZ_I",
+      "title": "Riding My Shadow on the Zugspitze",
+      "channel": "Markolf Zimmer",
+      "published": "2026-12-07T11:00:14Z",
+      "thumbnail": "https://i.ytimg.com/vi/PspgUe4hZ_I/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "film"
+      ],
+      "url": "https://www.youtube.com/watch?v=PspgUe4hZ_I"
     },
     {
       "id": "JInoZ8ONW9o",
@@ -878,18 +890,6 @@
       "url": "https://www.youtube.com/watch?v=izeukiCNl8E"
     },
     {
-      "id": "QD3j8nB5p3k",
-      "title": "How Do You Film at Full Speed Without Falling? 🤯 #skiing  #filmmaking #shorts",
-      "channel": "Mirko Paoloni",
-      "published": "2026-11-28T10:00:09Z",
-      "thumbnail": "https://i.ytimg.com/vi/QD3j8nB5p3k/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "film"
-      ],
-      "url": "https://www.youtube.com/watch?v=QD3j8nB5p3k"
-    },
-    {
       "id": "ulxE1B_MYhs",
       "title": "Innsbruck (AUT), Men&#39;s &amp; Women&#39;s FK Big Air Finals | FIS Freeski World Cup",
       "channel": "Ski & Snowboard World Cup",
@@ -912,6 +912,18 @@
         "competition"
       ],
       "url": "https://www.youtube.com/watch?v=5FoFRo6DRUY"
+    },
+    {
+      "id": "03deHqoUAbU",
+      "title": "Butters is going to try to skate for as long as he can until he needs to go get a job",
+      "channel": "Egg-Tech Productions ",
+      "published": "2026-11-28T00:14:05Z",
+      "thumbnail": "https://i.ytimg.com/vi/03deHqoUAbU/hqdefault.jpg",
+      "sport": "skate",
+      "styles": [
+        "film"
+      ],
+      "url": "https://www.youtube.com/watch?v=03deHqoUAbU"
     },
     {
       "id": "xJPX6gccRRM",
@@ -948,18 +960,6 @@
         "competition"
       ],
       "url": "https://www.youtube.com/watch?v=G1khJEVnbrs"
-    },
-    {
-      "id": "sdySodm378A",
-      "title": "MILK with Leon Gütl — the full film at RideON Shredfest Hochfügen | Friday 4 December, from 17:00",
-      "channel": "RideON - Shredfest Hochfügen",
-      "published": "2026-11-27T18:11:32Z",
-      "thumbnail": "https://i.ytimg.com/vi/sdySodm378A/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "film"
-      ],
-      "url": "https://www.youtube.com/watch?v=sdySodm378A"
     },
     {
       "id": "WCvN3OQeIfA",
@@ -1008,6 +1008,18 @@
         "technical"
       ],
       "url": "https://www.youtube.com/watch?v=fgdAj2XcvYg"
+    },
+    {
+      "id": "t3FRvsoVUOE",
+      "title": "VELVET BLUE - Full Snowboarding Movie",
+      "channel": "Johan Rosen",
+      "published": "2026-11-26T17:33:08Z",
+      "thumbnail": "https://i.ytimg.com/vi/t3FRvsoVUOE/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "film"
+      ],
+      "url": "https://www.youtube.com/watch?v=t3FRvsoVUOE"
     },
     {
       "id": "LdkPmp61gW8",
@@ -1140,6 +1152,18 @@
         "competition"
       ],
       "url": "https://www.youtube.com/watch?v=94VAhki4S-0"
+    },
+    {
+      "id": "fMBPewIAZto",
+      "title": "INVITATION LOCKED: Sam Kuch | Ski | Natural Selection Tour",
+      "channel": "Natural Selection Tour",
+      "published": "2026-11-20T17:27:27Z",
+      "thumbnail": "https://i.ytimg.com/vi/fMBPewIAZto/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "powder"
+      ],
+      "url": "https://www.youtube.com/watch?v=fMBPewIAZto"
     },
     {
       "id": "ZQ2fCMnF_p8",
@@ -1358,18 +1382,6 @@
       "url": "https://www.youtube.com/watch?v=AvCZflNIOyM"
     },
     {
-      "id": "QQm9seTq1L8",
-      "title": "RE-𝙇𝙄𝙑𝙀 Summer Youth Olympics! Women&#39;s Street Skateboarding Final | #Dakar2026",
-      "channel": "Olympic Games",
-      "published": "2026-11-05T20:31:48Z",
-      "thumbnail": "https://i.ytimg.com/vi/QQm9seTq1L8/hqdefault.jpg",
-      "sport": "skate",
-      "styles": [
-        "competition"
-      ],
-      "url": "https://www.youtube.com/watch?v=QQm9seTq1L8"
-    },
-    {
       "id": "IKj8UwiKyuc",
       "title": "This Is Why Street Snowboarding Hits Different 🤯Eero Ettala💪 #extremesports #snowboarding #shorts",
       "channel": "Extreme Sports Live",
@@ -1380,6 +1392,18 @@
         "street"
       ],
       "url": "https://www.youtube.com/watch?v=IKj8UwiKyuc"
+    },
+    {
+      "id": "mz9rJeLJV5w",
+      "title": "SLS Paris 2026 Men&#39;s Final | FULL COMPETITION",
+      "channel": "SLS",
+      "published": "2026-11-02T01:35:52Z",
+      "thumbnail": "https://i.ytimg.com/vi/mz9rJeLJV5w/hqdefault.jpg",
+      "sport": "skate",
+      "styles": [
+        "competition"
+      ],
+      "url": "https://www.youtube.com/watch?v=mz9rJeLJV5w"
     },
     {
       "id": "krBYlnJQum4",
