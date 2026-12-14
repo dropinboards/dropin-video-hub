@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-13T19:30:00.747000+00:00",
+  "updatedAt": "2026-12-14T01:59:50.565417+00:00",
   "videos": [
+    {
+      "id": "v7b2q4JX5Ts",
+      "title": "25 Years &#39;Til Last Call | Trailer | Premieres January 8",
+      "channel": "Loon Mountain Resort",
+      "published": "2026-12-13T22:00:25Z",
+      "thumbnail": "https://i.ytimg.com/vi/v7b2q4JX5Ts/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "film"
+      ],
+      "url": "https://www.youtube.com/watch?v=v7b2q4JX5Ts"
+    },
     {
       "id": "plNL_1ZR5xs",
       "title": "Palo Rojo - A Red Stick Skate Film",
@@ -288,18 +300,6 @@
         "competition"
       ],
       "url": "https://www.youtube.com/watch?v=hhoA9eOOGjw"
-    },
-    {
-      "id": "wnFa49KnmBs",
-      "title": "Oakley Park Day | HOME | Whistler Blackcomb",
-      "channel": "Whistler Blackcomb",
-      "published": "2026-12-06T13:00:14Z",
-      "thumbnail": "https://i.ytimg.com/vi/wnFa49KnmBs/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "film"
-      ],
-      "url": "https://www.youtube.com/watch?v=wnFa49KnmBs"
     },
     {
       "id": "O7H--oFCaYw",
@@ -602,18 +602,6 @@
       "url": "https://www.youtube.com/watch?v=8B9DmtIMmmw"
     },
     {
-      "id": "A2a_hMcUc5Q",
-      "title": "Glen Plake: The Backflip Film His Math Teacher Showed in 3rd Grade | Retro Ski Story #shorts",
-      "channel": "Powder Bro",
-      "published": "2026-12-03T18:00:20Z",
-      "thumbnail": "https://i.ytimg.com/vi/A2a_hMcUc5Q/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "film"
-      ],
-      "url": "https://www.youtube.com/watch?v=A2a_hMcUc5Q"
-    },
-    {
       "id": "Jz_pwbdX0jg",
       "title": "Big Mountain Street",
       "channel": "MethodTV",
@@ -720,6 +708,18 @@
         "powder"
       ],
       "url": "https://www.youtube.com/watch?v=reL5BJ0EQRQ"
+    },
+    {
+      "id": "4f1fSE1GOm0",
+      "title": "A Snowboard Life : 30 Years Of Colorado | Full Film",
+      "channel": "Chad Otterstrom ",
+      "published": "2026-12-01T20:36:27Z",
+      "thumbnail": "https://i.ytimg.com/vi/4f1fSE1GOm0/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "film"
+      ],
+      "url": "https://www.youtube.com/watch?v=4f1fSE1GOm0"
     },
     {
       "id": "rqjjYOYenP4",
@@ -1044,18 +1044,6 @@
         "film"
       ],
       "url": "https://www.youtube.com/watch?v=t3FRvsoVUOE"
-    },
-    {
-      "id": "LdkPmp61gW8",
-      "title": "One of the most beautiful video parts ever made...  #skateboarding",
-      "channel": "SLOPSHOP ",
-      "published": "2026-11-25T23:30:03Z",
-      "thumbnail": "https://i.ytimg.com/vi/LdkPmp61gW8/hqdefault.jpg",
-      "sport": "skate",
-      "styles": [
-        "street"
-      ],
-      "url": "https://www.youtube.com/watch?v=LdkPmp61gW8"
     },
     {
       "id": "3aL7UByIuCQ",
@@ -1406,18 +1394,6 @@
       "url": "https://www.youtube.com/watch?v=AvCZflNIOyM"
     },
     {
-      "id": "QQm9seTq1L8",
-      "title": "RE-𝙇𝙄𝙑𝙀 Summer Youth Olympics! Women&#39;s Street Skateboarding Final | #Dakar2026",
-      "channel": "Olympic Games",
-      "published": "2026-11-05T20:31:48Z",
-      "thumbnail": "https://i.ytimg.com/vi/QQm9seTq1L8/hqdefault.jpg",
-      "sport": "skate",
-      "styles": [
-        "competition"
-      ],
-      "url": "https://www.youtube.com/watch?v=QQm9seTq1L8"
-    },
-    {
       "id": "IKj8UwiKyuc",
       "title": "This Is Why Street Snowboarding Hits Different 🤯Eero Ettala💪 #extremesports #snowboarding #shorts",
       "channel": "Extreme Sports Live",
@@ -1428,6 +1404,18 @@
         "street"
       ],
       "url": "https://www.youtube.com/watch?v=IKj8UwiKyuc"
+    },
+    {
+      "id": "mz9rJeLJV5w",
+      "title": "SLS Paris 2026 Men&#39;s Final | FULL COMPETITION",
+      "channel": "SLS",
+      "published": "2026-11-02T01:35:52Z",
+      "thumbnail": "https://i.ytimg.com/vi/mz9rJeLJV5w/hqdefault.jpg",
+      "sport": "skate",
+      "styles": [
+        "competition"
+      ],
+      "url": "https://www.youtube.com/watch?v=mz9rJeLJV5w"
     },
     {
       "id": "krBYlnJQum4",
