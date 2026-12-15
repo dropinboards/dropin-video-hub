@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T19:41:59.705338+00:00",
+  "updatedAt": "2026-12-15T01:58:24.400815+00:00",
   "videos": [
     {
       "id": "6LJ6IVgFzOY",
@@ -168,6 +168,18 @@
         "competition"
       ],
       "url": "https://www.youtube.com/watch?v=uzUM6ELU-As"
+    },
+    {
+      "id": "kkf8okqCQkU",
+      "title": "🫨 Chloe Covell&#39;s part in “Cannonball” is a GAME CHANGER",
+      "channel": "ThrasherMagazine",
+      "published": "2026-12-11T17:00:07Z",
+      "thumbnail": "https://i.ytimg.com/vi/kkf8okqCQkU/hqdefault.jpg",
+      "sport": "skate",
+      "styles": [
+        "street"
+      ],
+      "url": "https://www.youtube.com/watch?v=kkf8okqCQkU"
     },
     {
       "id": "A-E9I1WMkO0",
@@ -554,18 +566,6 @@
       "url": "https://www.youtube.com/watch?v=40fxfekUecE"
     },
     {
-      "id": "5ACQ1GTfDSs",
-      "title": "🏂 Snowboarding With A Friendly Yeti",
-      "channel": "Amresh Mishra",
-      "published": "2026-12-05T11:36:31Z",
-      "thumbnail": "https://i.ytimg.com/vi/5ACQ1GTfDSs/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "powder"
-      ],
-      "url": "https://www.youtube.com/watch?v=5ACQ1GTfDSs"
-    },
-    {
       "id": "5wuywQUix1E",
       "title": "Miro Tabanelli takes Beijing | FIS Park and Pipe",
       "channel": "Ski & Snowboard World Cup",
@@ -600,18 +600,6 @@
         "competition"
       ],
       "url": "https://www.youtube.com/watch?v=IcAjand8Ezg"
-    },
-    {
-      "id": "6eUiS-S-N9g",
-      "title": "PRO TOUR STU RIO DE JANEIRO 26 // DIA 1",
-      "channel": "STU Channel",
-      "published": "2026-12-05T01:12:09Z",
-      "thumbnail": "https://i.ytimg.com/vi/6eUiS-S-N9g/hqdefault.jpg",
-      "sport": "skate",
-      "styles": [
-        "competition"
-      ],
-      "url": "https://www.youtube.com/watch?v=6eUiS-S-N9g"
     },
     {
       "id": "Wi31vPOH7lQ",
@@ -660,6 +648,18 @@
         "film"
       ],
       "url": "https://www.youtube.com/watch?v=8B9DmtIMmmw"
+    },
+    {
+      "id": "A2a_hMcUc5Q",
+      "title": "Glen Plake: The Backflip Film His Math Teacher Showed in 3rd Grade | Retro Ski Story #shorts",
+      "channel": "Powder Bro",
+      "published": "2026-12-03T18:00:20Z",
+      "thumbnail": "https://i.ytimg.com/vi/A2a_hMcUc5Q/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "film"
+      ],
+      "url": "https://www.youtube.com/watch?v=A2a_hMcUc5Q"
     },
     {
       "id": "Jz_pwbdX0jg",
@@ -758,18 +758,6 @@
       "url": "https://www.youtube.com/watch?v=52bA_QZR_pQ"
     },
     {
-      "id": "reL5BJ0EQRQ",
-      "title": "Premiere ▶️ 6PM PST on my page‼️ #sammycarlson #ski #backcountry #backcountryskiing",
-      "channel": "Sammy Carlson",
-      "published": "2026-12-02T00:48:12Z",
-      "thumbnail": "https://i.ytimg.com/vi/reL5BJ0EQRQ/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "powder"
-      ],
-      "url": "https://www.youtube.com/watch?v=reL5BJ0EQRQ"
-    },
-    {
       "id": "hbUYDA2Xi5g",
       "title": "YIN - Daria Fuchs (Full Film)",
       "channel": "Fjällräven",
@@ -854,18 +842,6 @@
       "url": "https://www.youtube.com/watch?v=JcXQ4jm4_kQ"
     },
     {
-      "id": "mMMf7g_rxwc",
-      "title": "Watch my full part in the @MountainInMyMind  movie, out now on YouTube! #skiing #skimovie",
-      "channel": "Jenna Henry",
-      "published": "2026-11-30T07:00:14Z",
-      "thumbnail": "https://i.ytimg.com/vi/mMMf7g_rxwc/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "film"
-      ],
-      "url": "https://www.youtube.com/watch?v=mMMf7g_rxwc"
-    },
-    {
       "id": "6OlpzkaKE4Q",
       "title": "The Secret Final Teaser | North Lake Tahoe Snowboarding (2008)",
       "channel": "Strive Productions",
@@ -876,6 +852,18 @@
         "competition"
       ],
       "url": "https://www.youtube.com/watch?v=6OlpzkaKE4Q"
+    },
+    {
+      "id": "iY5anvAiEuo",
+      "title": "Big Air World Cup in Innsbruck is nuts.",
+      "channel": "Darcy Sharpe",
+      "published": "2026-11-29T13:23:27Z",
+      "thumbnail": "https://i.ytimg.com/vi/iY5anvAiEuo/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "competition"
+      ],
+      "url": "https://www.youtube.com/watch?v=iY5anvAiEuo"
     },
     {
       "id": "M7cfzOvKqmw",
@@ -948,18 +936,6 @@
         "competition"
       ],
       "url": "https://www.youtube.com/watch?v=wc9HRJCts3A"
-    },
-    {
-      "id": "HM0jegVdImc",
-      "title": "Eli Bouchard is on TOP! | Winning Run | FIS Park &amp; Pipe",
-      "channel": "Ski & Snowboard World Cup",
-      "published": "2026-11-28T22:23:48Z",
-      "thumbnail": "https://i.ytimg.com/vi/HM0jegVdImc/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "competition"
-      ],
-      "url": "https://www.youtube.com/watch?v=HM0jegVdImc"
     },
     {
       "id": "eD2KXfWZ0H8",
@@ -1308,6 +1284,18 @@
         "competition"
       ],
       "url": "https://www.youtube.com/watch?v=5pJPrIljhqE"
+    },
+    {
+      "id": "siRlW377lRA",
+      "title": "1995 X Games street finals when X meant Extreme #extremesports #skateboarding #tonyhawk  #skateboard",
+      "channel": " Tony Hawk Official",
+      "published": "2026-11-14T19:00:16Z",
+      "thumbnail": "https://i.ytimg.com/vi/siRlW377lRA/hqdefault.jpg",
+      "sport": "skate",
+      "styles": [
+        "competition"
+      ],
+      "url": "https://www.youtube.com/watch?v=siRlW377lRA"
     },
     {
       "id": "j1xjt4K0g_8",
