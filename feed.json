@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T01:27:42.617342+00:00",
+  "updatedAt": "2026-12-16T07:16:53.058720+00:00",
   "videos": [
     {
       "id": "wsusEB-1M_Y",
@@ -98,18 +98,6 @@
       "url": "https://www.youtube.com/watch?v=NbDhQJCnD2o"
     },
     {
-      "id": "udhiueqPsVA",
-      "title": "Pick Your Poison (2026) Janky Corp",
-      "channel": "Janky Corp.",
-      "published": "2026-12-13T15:02:52Z",
-      "thumbnail": "https://i.ytimg.com/vi/udhiueqPsVA/hqdefault.jpg",
-      "sport": "skate",
-      "styles": [
-        "film"
-      ],
-      "url": "https://www.youtube.com/watch?v=udhiueqPsVA"
-    },
-    {
       "id": "Yr5Pvd3kCbU",
       "title": "The Run That Taught Me to Snowboard (Mayrhofen)",
       "channel": "Markolf Zimmer",
@@ -132,18 +120,6 @@
         "competition"
       ],
       "url": "https://www.youtube.com/watch?v=JnLdD6TGEUI"
-    },
-    {
-      "id": "jBCOC3vU7TI",
-      "title": "Live! Snowboarding Trailer Tom Resort Report BUTTERMILK ski area CO 12/12/26",
-      "channel": "trailertom",
-      "published": "2026-12-13T04:44:23Z",
-      "thumbnail": "https://i.ytimg.com/vi/jBCOC3vU7TI/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "film"
-      ],
-      "url": "https://www.youtube.com/watch?v=jBCOC3vU7TI"
     },
     {
       "id": "qe--c-TSqs4",
@@ -204,18 +180,6 @@
         "competition"
       ],
       "url": "https://www.youtube.com/watch?v=uzUM6ELU-As"
-    },
-    {
-      "id": "kkf8okqCQkU",
-      "title": "🫨 Chloe Covell&#39;s part in “Cannonball” is a GAME CHANGER",
-      "channel": "ThrasherMagazine",
-      "published": "2026-12-11T17:00:07Z",
-      "thumbnail": "https://i.ytimg.com/vi/kkf8okqCQkU/hqdefault.jpg",
-      "sport": "skate",
-      "styles": [
-        "street"
-      ],
-      "url": "https://www.youtube.com/watch?v=kkf8okqCQkU"
     },
     {
       "id": "0sfMaR89k4Y",
@@ -1068,6 +1032,18 @@
         "technical"
       ],
       "url": "https://www.youtube.com/watch?v=fgdAj2XcvYg"
+    },
+    {
+      "id": "t3FRvsoVUOE",
+      "title": "VELVET BLUE - Full Snowboarding Movie",
+      "channel": "Johan Rosen",
+      "published": "2026-11-26T17:33:08Z",
+      "thumbnail": "https://i.ytimg.com/vi/t3FRvsoVUOE/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "film"
+      ],
+      "url": "https://www.youtube.com/watch?v=t3FRvsoVUOE"
     },
     {
       "id": "3aL7UByIuCQ",
