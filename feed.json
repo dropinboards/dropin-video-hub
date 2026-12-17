@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T01:17:32.923186+00:00",
+  "updatedAt": "2026-12-17T07:17:07.781156+00:00",
   "videos": [
     {
       "id": "4GHiQz9f_zI",
@@ -230,6 +230,18 @@
       "url": "https://www.youtube.com/watch?v=JnLdD6TGEUI"
     },
     {
+      "id": "DV9XQWibHlM",
+      "title": "Men&#39;s &amp; Women&#39;s Knockout Rounds 👑 | SLS Super Crown 2026",
+      "channel": "SLS",
+      "published": "2026-12-12T18:41:35Z",
+      "thumbnail": "https://i.ytimg.com/vi/DV9XQWibHlM/hqdefault.jpg",
+      "sport": "skate",
+      "styles": [
+        "competition"
+      ],
+      "url": "https://www.youtube.com/watch?v=DV9XQWibHlM"
+    },
+    {
       "id": "qe--c-TSqs4",
       "title": "🏂 Snowboarding With A Pro Yeti On The Slopes",
       "channel": "ARYAANS LOGISTICS",
@@ -264,6 +276,18 @@
         "powder"
       ],
       "url": "https://www.youtube.com/watch?v=3AMQtxlcuXo"
+    },
+    {
+      "id": "qlW-FYufjQ8",
+      "title": "NOT A CHICK FLICK is live now! Give the full film a watch! These ladies rip!",
+      "channel": "Jim & Mads Show",
+      "published": "2026-12-11T22:33:13Z",
+      "thumbnail": "https://i.ytimg.com/vi/qlW-FYufjQ8/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "film"
+      ],
+      "url": "https://www.youtube.com/watch?v=qlW-FYufjQ8"
     },
     {
       "id": "ZPldJGJRDvs",
@@ -444,18 +468,6 @@
         "street"
       ],
       "url": "https://www.youtube.com/watch?v=-ljd0AxMo_o"
-    },
-    {
-      "id": "t9iqdyP0zJ8",
-      "title": "Tom Tramnitz from MILK by Nitro Snowboards",
-      "channel": "OXBOW",
-      "published": "2026-12-07T17:00:35Z",
-      "thumbnail": "https://i.ytimg.com/vi/t9iqdyP0zJ8/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "film"
-      ],
-      "url": "https://www.youtube.com/watch?v=t9iqdyP0zJ8"
     },
     {
       "id": "XDkj0a7zfA4",
@@ -1094,6 +1106,18 @@
       "url": "https://www.youtube.com/watch?v=4WkIDFCz4JQ"
     },
     {
+      "id": "6_fJ4_BUuEM",
+      "title": "Delusional Optimism. A Street Snowboarding Video",
+      "channel": "Sam Klein",
+      "published": "2026-11-28T03:30:07Z",
+      "thumbnail": "https://i.ytimg.com/vi/6_fJ4_BUuEM/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "street"
+      ],
+      "url": "https://www.youtube.com/watch?v=6_fJ4_BUuEM"
+    },
+    {
       "id": "03deHqoUAbU",
       "title": "Butters is going to try to skate for as long as he can until he needs to go get a job",
       "channel": "Egg-Tech Productions ",
@@ -1248,18 +1272,6 @@
         "competition"
       ],
       "url": "https://www.youtube.com/watch?v=Fya-Ok5WOLA"
-    },
-    {
-      "id": "Iktcw_7Hjh4",
-      "title": "Vincent Milou&#39;s &quot;Peace of Mind&quot; Part",
-      "channel": "ThrasherMagazine",
-      "published": "2026-11-23T17:00:22Z",
-      "thumbnail": "https://i.ytimg.com/vi/Iktcw_7Hjh4/hqdefault.jpg",
-      "sport": "skate",
-      "styles": [
-        "street"
-      ],
-      "url": "https://www.youtube.com/watch?v=Iktcw_7Hjh4"
     },
     {
       "id": "jn_8CXW6FmY",
@@ -1536,18 +1548,6 @@
         "film"
       ],
       "url": "https://www.youtube.com/watch?v=fMeL0Uk7JZo"
-    },
-    {
-      "id": "mz9rJeLJV5w",
-      "title": "SLS Paris 2026 Men&#39;s Final | FULL COMPETITION",
-      "channel": "SLS",
-      "published": "2026-11-02T01:35:52Z",
-      "thumbnail": "https://i.ytimg.com/vi/mz9rJeLJV5w/hqdefault.jpg",
-      "sport": "skate",
-      "styles": [
-        "competition"
-      ],
-      "url": "https://www.youtube.com/watch?v=mz9rJeLJV5w"
     }
   ]
 }
