@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-18T07:21:41.934314+00:00",
+  "updatedAt": "2026-12-18T13:10:29.465261+00:00",
   "videos": [
+    {
+      "id": "uw8_2OSaUoU",
+      "title": "A snowboard film where every transition is real ❄️ (ski website) #shorts",
+      "channel": "LAMBDAR",
+      "published": "2026-12-18T08:32:02Z",
+      "thumbnail": "https://i.ytimg.com/vi/uw8_2OSaUoU/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "film"
+      ],
+      "url": "https://www.youtube.com/watch?v=uw8_2OSaUoU"
+    },
     {
       "id": "0vt2zvuFP-s",
       "title": "New Handheld Camera Feature Coming To Skate.",
@@ -60,6 +72,18 @@
         "film"
       ],
       "url": "https://www.youtube.com/watch?v=QpHySOyP59g"
+    },
+    {
+      "id": "KFZIU4inlMs",
+      "title": "Tom Tramnitz went off filming for MILK 🥛 Full movie is now playing on @ShredbotsOFFICIAL  🗣️",
+      "channel": "DEELUXEboots",
+      "published": "2026-12-17T15:13:24Z",
+      "thumbnail": "https://i.ytimg.com/vi/KFZIU4inlMs/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "film"
+      ],
+      "url": "https://www.youtube.com/watch?v=KFZIU4inlMs"
     },
     {
       "id": "iCmVhITExQw",
@@ -530,18 +554,6 @@
       "url": "https://www.youtube.com/watch?v=D3c1fn-3oFI"
     },
     {
-      "id": "Vh8UHvNW8Yw",
-      "title": "HIGHLIGHTS | FINAL | PRO TOUR STU RIO DE JANEIRO",
-      "channel": "STU Channel",
-      "published": "2026-12-08T18:23:59Z",
-      "thumbnail": "https://i.ytimg.com/vi/Vh8UHvNW8Yw/hqdefault.jpg",
-      "sport": "skate",
-      "styles": [
-        "competition"
-      ],
-      "url": "https://www.youtube.com/watch?v=Vh8UHvNW8Yw"
-    },
-    {
       "id": "Z67SsxPjQsQ",
       "title": "The Final Big Air Runs Are Absolutely Insane #skier #skiing #skigear #ski #skiingstunts #snow",
       "channel": "THESKIBUDDY",
@@ -926,18 +938,6 @@
       "url": "https://www.youtube.com/watch?v=p36mTpzMNSI"
     },
     {
-      "id": "A2a_hMcUc5Q",
-      "title": "Glen Plake: The Backflip Film His Math Teacher Showed in 3rd Grade | Retro Ski Story #shorts",
-      "channel": "Powder Bro",
-      "published": "2026-12-03T18:00:20Z",
-      "thumbnail": "https://i.ytimg.com/vi/A2a_hMcUc5Q/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "film"
-      ],
-      "url": "https://www.youtube.com/watch?v=A2a_hMcUc5Q"
-    },
-    {
       "id": "Jz_pwbdX0jg",
       "title": "Big Mountain Street",
       "channel": "MethodTV",
@@ -1032,18 +1032,6 @@
         "powder"
       ],
       "url": "https://www.youtube.com/watch?v=HJKNvm2vkxA"
-    },
-    {
-      "id": "4f1fSE1GOm0",
-      "title": "A Snowboard Life : 30 Years Of Colorado | Full Film",
-      "channel": "Chad Otterstrom ",
-      "published": "2026-12-01T20:36:27Z",
-      "thumbnail": "https://i.ytimg.com/vi/4f1fSE1GOm0/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "film"
-      ],
-      "url": "https://www.youtube.com/watch?v=4f1fSE1GOm0"
     },
     {
       "id": "cQmodOSAhS0",
@@ -1358,6 +1346,18 @@
       "url": "https://www.youtube.com/watch?v=TXVy75Rnhm8"
     },
     {
+      "id": "ydiyKbrmuWc",
+      "title": "Men&#39;s Semifinal | WST World Cup Utsunomiya Street 2026",
+      "channel": "World Skate SB",
+      "published": "2026-11-22T10:27:05Z",
+      "thumbnail": "https://i.ytimg.com/vi/ydiyKbrmuWc/hqdefault.jpg",
+      "sport": "skate",
+      "styles": [
+        "competition"
+      ],
+      "url": "https://www.youtube.com/watch?v=ydiyKbrmuWc"
+    },
+    {
       "id": "6v2HwdHroIM",
       "title": "2027 K2 Alchemist Snowboard TEST | TETON Tested Jackson Hole",
       "channel": "Mountain Weekly News",
@@ -1476,6 +1476,18 @@
         "film"
       ],
       "url": "https://www.youtube.com/watch?v=lNYCcdvcpjA"
+    },
+    {
+      "id": "j1xjt4K0g_8",
+      "title": "Exposure Skate 2026: Street and Bowl Pro Final Highlights",
+      "channel": "The PLATFRM",
+      "published": "2026-11-12T21:09:04Z",
+      "thumbnail": "https://i.ytimg.com/vi/j1xjt4K0g_8/hqdefault.jpg",
+      "sport": "skate",
+      "styles": [
+        "street"
+      ],
+      "url": "https://www.youtube.com/watch?v=j1xjt4K0g_8"
     },
     {
       "id": "9mrqRYBp_Qk",
