@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T13:10:29.465261+00:00",
+  "updatedAt": "2026-12-18T19:01:44.761680+00:00",
   "videos": [
     {
       "id": "uw8_2OSaUoU",
@@ -50,16 +50,16 @@
       "url": "https://www.youtube.com/watch?v=_ql2NMymAR4"
     },
     {
-      "id": "uVJaLnhAzNk",
-      "title": "The Most Romantic Christmas Movie Ever! | Romance | Full Movie | Christmas Ice Skating",
-      "channel": "Honeywood Pictures",
-      "published": "2026-12-17T19:00:22Z",
-      "thumbnail": "https://i.ytimg.com/vi/uVJaLnhAzNk/hqdefault.jpg",
-      "sport": "skate",
+      "id": "u5m7kgSEkRM",
+      "title": "The final stop of Season Two: LAAX",
+      "channel": "The Snow League",
+      "published": "2026-12-17T18:24:20Z",
+      "thumbnail": "https://i.ytimg.com/vi/u5m7kgSEkRM/hqdefault.jpg",
+      "sport": "snow",
       "styles": [
-        "film"
+        "competition"
       ],
-      "url": "https://www.youtube.com/watch?v=uVJaLnhAzNk"
+      "url": "https://www.youtube.com/watch?v=u5m7kgSEkRM"
     },
     {
       "id": "QpHySOyP59g",
@@ -1034,6 +1034,18 @@
       "url": "https://www.youtube.com/watch?v=HJKNvm2vkxA"
     },
     {
+      "id": "4f1fSE1GOm0",
+      "title": "A Snowboard Life : 30 Years Of Colorado | Full Film",
+      "channel": "Chad Otterstrom ",
+      "published": "2026-12-01T20:36:27Z",
+      "thumbnail": "https://i.ytimg.com/vi/4f1fSE1GOm0/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "film"
+      ],
+      "url": "https://www.youtube.com/watch?v=4f1fSE1GOm0"
+    },
+    {
       "id": "cQmodOSAhS0",
       "title": "Sammy Carlson – Chapter 3",
       "channel": "Teton Gravity Research",
@@ -1224,18 +1236,6 @@
         "technical"
       ],
       "url": "https://www.youtube.com/watch?v=fgdAj2XcvYg"
-    },
-    {
-      "id": "t3FRvsoVUOE",
-      "title": "VELVET BLUE - Full Snowboarding Movie",
-      "channel": "Johan Rosen",
-      "published": "2026-11-26T17:33:08Z",
-      "thumbnail": "https://i.ytimg.com/vi/t3FRvsoVUOE/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "film"
-      ],
-      "url": "https://www.youtube.com/watch?v=t3FRvsoVUOE"
     },
     {
       "id": "LdkPmp61gW8",
@@ -1478,18 +1478,6 @@
       "url": "https://www.youtube.com/watch?v=lNYCcdvcpjA"
     },
     {
-      "id": "j1xjt4K0g_8",
-      "title": "Exposure Skate 2026: Street and Bowl Pro Final Highlights",
-      "channel": "The PLATFRM",
-      "published": "2026-11-12T21:09:04Z",
-      "thumbnail": "https://i.ytimg.com/vi/j1xjt4K0g_8/hqdefault.jpg",
-      "sport": "skate",
-      "styles": [
-        "street"
-      ],
-      "url": "https://www.youtube.com/watch?v=j1xjt4K0g_8"
-    },
-    {
       "id": "9mrqRYBp_Qk",
       "title": "John Dilo&#39;s &quot;Ultra Violence&quot; Jacuzzi Unlimited Part",
       "channel": "ThrasherMagazine",
@@ -1560,18 +1548,6 @@
         "street"
       ],
       "url": "https://www.youtube.com/watch?v=IKj8UwiKyuc"
-    },
-    {
-      "id": "fMeL0Uk7JZo",
-      "title": "Sooner or Later Skate Video",
-      "channel": "Jett Eaton",
-      "published": "2026-11-03T18:18:12Z",
-      "thumbnail": "https://i.ytimg.com/vi/fMeL0Uk7JZo/hqdefault.jpg",
-      "sport": "skate",
-      "styles": [
-        "film"
-      ],
-      "url": "https://www.youtube.com/watch?v=fMeL0Uk7JZo"
     }
   ]
 }
