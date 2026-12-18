@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-18T01:16:49.237315+00:00",
+  "updatedAt": "2026-12-18T07:21:41.934314+00:00",
   "videos": [
+    {
+      "id": "0vt2zvuFP-s",
+      "title": "New Handheld Camera Feature Coming To Skate.",
+      "channel": "Sneakerdogg",
+      "published": "2026-12-18T01:05:15Z",
+      "thumbnail": "https://i.ytimg.com/vi/0vt2zvuFP-s/hqdefault.jpg",
+      "sport": "skate",
+      "styles": [
+        "film"
+      ],
+      "url": "https://www.youtube.com/watch?v=0vt2zvuFP-s"
+    },
     {
       "id": "0ppxDmM6Ik8",
       "title": "Ivika is wired different",
@@ -24,6 +36,18 @@
         "film"
       ],
       "url": "https://www.youtube.com/watch?v=_ql2NMymAR4"
+    },
+    {
+      "id": "uVJaLnhAzNk",
+      "title": "The Most Romantic Christmas Movie Ever! | Romance | Full Movie | Christmas Ice Skating",
+      "channel": "Honeywood Pictures",
+      "published": "2026-12-17T19:00:22Z",
+      "thumbnail": "https://i.ytimg.com/vi/uVJaLnhAzNk/hqdefault.jpg",
+      "sport": "skate",
+      "styles": [
+        "film"
+      ],
+      "url": "https://www.youtube.com/watch?v=uVJaLnhAzNk"
     },
     {
       "id": "QpHySOyP59g",
@@ -74,16 +98,16 @@
       "url": "https://www.youtube.com/watch?v=X6uWtACV7i8"
     },
     {
-      "id": "tdX0lnUdtIA",
-      "title": "GHOSTFACE (2022)",
-      "channel": "theterriblecompany",
-      "published": "2026-12-16T16:12:30Z",
-      "thumbnail": "https://i.ytimg.com/vi/tdX0lnUdtIA/hqdefault.jpg",
-      "sport": "skate",
+      "id": "cWbOxnwl-s0",
+      "title": "Green Lap Park Day — Big Air, Rail and Spin | Would You Ride Here?",
+      "channel": "Alpine Air Timer",
+      "published": "2026-12-16T17:00:08Z",
+      "thumbnail": "https://i.ytimg.com/vi/cWbOxnwl-s0/hqdefault.jpg",
+      "sport": "snow",
       "styles": [
-        "film"
+        "competition"
       ],
-      "url": "https://www.youtube.com/watch?v=tdX0lnUdtIA"
+      "url": "https://www.youtube.com/watch?v=cWbOxnwl-s0"
     },
     {
       "id": "Myw8mSfoTII",
@@ -99,7 +123,7 @@
     },
     {
       "id": "TRkXnijDmbY",
-      "title": "Drop Everything | Full Ski Movie (Free) | Matchstick Productions",
+      "title": "Drop Everything (Full Movie) | Ski Movie of the Year, Free",
       "channel": "Matchstick Productions",
       "published": "2026-12-15T18:07:46Z",
       "thumbnail": "https://i.ytimg.com/vi/TRkXnijDmbY/hqdefault.jpg",
@@ -266,6 +290,18 @@
       "url": "https://www.youtube.com/watch?v=Yr5Pvd3kCbU"
     },
     {
+      "id": "p2meA9fRO44",
+      "title": "🛹 Pro Skater Nails Massive Rail Trick at Finals",
+      "channel": "AZI A.I VIDEO SHORTS",
+      "published": "2026-12-13T08:57:31Z",
+      "thumbnail": "https://i.ytimg.com/vi/p2meA9fRO44/hqdefault.jpg",
+      "sport": "skate",
+      "styles": [
+        "competition"
+      ],
+      "url": "https://www.youtube.com/watch?v=p2meA9fRO44"
+    },
+    {
       "id": "JnLdD6TGEUI",
       "title": "Breckenridge (USA), Men&#39;s &amp; Women&#39;s FK Slopestyle Finals | FIS Freeski World Cup",
       "channel": "Ski & Snowboard World Cup",
@@ -312,6 +348,18 @@
         "powder"
       ],
       "url": "https://www.youtube.com/watch?v=qe--c-TSqs4"
+    },
+    {
+      "id": "zGXGYTW1dVA",
+      "title": "Onodera&#39;s final run scores 92.33, taking first from Nyjah",
+      "channel": "Adrenaline Realm",
+      "published": "2026-12-12T11:33:23Z",
+      "thumbnail": "https://i.ytimg.com/vi/zGXGYTW1dVA/hqdefault.jpg",
+      "sport": "skate",
+      "styles": [
+        "competition"
+      ],
+      "url": "https://www.youtube.com/watch?v=zGXGYTW1dVA"
     },
     {
       "id": "Uj8FTN3_mlY",
@@ -878,18 +926,6 @@
       "url": "https://www.youtube.com/watch?v=p36mTpzMNSI"
     },
     {
-      "id": "8B9DmtIMmmw",
-      "title": "“Setsuna” is online now! Watch the full film on our YouTube Channel, or online at koruashapes.com",
-      "channel": "KORUA Shapes",
-      "published": "2026-12-03T18:51:38Z",
-      "thumbnail": "https://i.ytimg.com/vi/8B9DmtIMmmw/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "film"
-      ],
-      "url": "https://www.youtube.com/watch?v=8B9DmtIMmmw"
-    },
-    {
       "id": "A2a_hMcUc5Q",
       "title": "Glen Plake: The Backflip Film His Math Teacher Showed in 3rd Grade | Retro Ski Story #shorts",
       "channel": "Powder Bro",
@@ -998,6 +1034,18 @@
       "url": "https://www.youtube.com/watch?v=HJKNvm2vkxA"
     },
     {
+      "id": "4f1fSE1GOm0",
+      "title": "A Snowboard Life : 30 Years Of Colorado | Full Film",
+      "channel": "Chad Otterstrom ",
+      "published": "2026-12-01T20:36:27Z",
+      "thumbnail": "https://i.ytimg.com/vi/4f1fSE1GOm0/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "film"
+      ],
+      "url": "https://www.youtube.com/watch?v=4f1fSE1GOm0"
+    },
+    {
       "id": "cQmodOSAhS0",
       "title": "Sammy Carlson – Chapter 3",
       "channel": "Teton Gravity Research",
@@ -1092,18 +1140,6 @@
         "competition"
       ],
       "url": "https://www.youtube.com/watch?v=iY5anvAiEuo"
-    },
-    {
-      "id": "M7cfzOvKqmw",
-      "title": "First ever World Cup start and straight into finals 🔥",
-      "channel": "Ski & Snowboard World Cup",
-      "published": "2026-11-29T09:12:20Z",
-      "thumbnail": "https://i.ytimg.com/vi/M7cfzOvKqmw/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "competition"
-      ],
-      "url": "https://www.youtube.com/watch?v=M7cfzOvKqmw"
     },
     {
       "id": "4vPQQc_oq7I",
@@ -1286,6 +1322,18 @@
       "url": "https://www.youtube.com/watch?v=Fya-Ok5WOLA"
     },
     {
+      "id": "Iktcw_7Hjh4",
+      "title": "Vincent Milou&#39;s &quot;Peace of Mind&quot; Part",
+      "channel": "ThrasherMagazine",
+      "published": "2026-11-23T17:00:22Z",
+      "thumbnail": "https://i.ytimg.com/vi/Iktcw_7Hjh4/hqdefault.jpg",
+      "sport": "skate",
+      "styles": [
+        "street"
+      ],
+      "url": "https://www.youtube.com/watch?v=Iktcw_7Hjh4"
+    },
+    {
       "id": "jn_8CXW6FmY",
       "title": "RAYSSA LEAL É CAMPEÃ DA COPA DO MUNDO DE SKATE",
       "channel": "zebunarede",
@@ -1310,18 +1358,6 @@
       "url": "https://www.youtube.com/watch?v=TXVy75Rnhm8"
     },
     {
-      "id": "ydiyKbrmuWc",
-      "title": "Men&#39;s Semifinal | WST World Cup Utsunomiya Street 2026",
-      "channel": "World Skate SB",
-      "published": "2026-11-22T10:27:05Z",
-      "thumbnail": "https://i.ytimg.com/vi/ydiyKbrmuWc/hqdefault.jpg",
-      "sport": "skate",
-      "styles": [
-        "competition"
-      ],
-      "url": "https://www.youtube.com/watch?v=ydiyKbrmuWc"
-    },
-    {
       "id": "6v2HwdHroIM",
       "title": "2027 K2 Alchemist Snowboard TEST | TETON Tested Jackson Hole",
       "channel": "Mountain Weekly News",
@@ -1334,16 +1370,16 @@
       "url": "https://www.youtube.com/watch?v=6v2HwdHroIM"
     },
     {
-      "id": "94VAhki4S-0",
-      "title": "Men&#39;s Quarterfinal | WST World Cup Utsunomiya Street 2026",
-      "channel": "World Skate SB",
-      "published": "2026-11-21T11:57:23Z",
-      "thumbnail": "https://i.ytimg.com/vi/94VAhki4S-0/hqdefault.jpg",
-      "sport": "skate",
+      "id": "fMBPewIAZto",
+      "title": "INVITATION LOCKED: Sam Kuch | Ski | Natural Selection Tour",
+      "channel": "Natural Selection Tour",
+      "published": "2026-11-20T17:27:27Z",
+      "thumbnail": "https://i.ytimg.com/vi/fMBPewIAZto/hqdefault.jpg",
+      "sport": "snow",
       "styles": [
-        "competition"
+        "powder"
       ],
-      "url": "https://www.youtube.com/watch?v=94VAhki4S-0"
+      "url": "https://www.youtube.com/watch?v=fMBPewIAZto"
     },
     {
       "id": "ZQ2fCMnF_p8",
@@ -1442,18 +1478,6 @@
       "url": "https://www.youtube.com/watch?v=lNYCcdvcpjA"
     },
     {
-      "id": "j1xjt4K0g_8",
-      "title": "Exposure Skate 2026: Street and Bowl Pro Final Highlights",
-      "channel": "The PLATFRM",
-      "published": "2026-11-12T21:09:04Z",
-      "thumbnail": "https://i.ytimg.com/vi/j1xjt4K0g_8/hqdefault.jpg",
-      "sport": "skate",
-      "styles": [
-        "street"
-      ],
-      "url": "https://www.youtube.com/watch?v=j1xjt4K0g_8"
-    },
-    {
       "id": "9mrqRYBp_Qk",
       "title": "John Dilo&#39;s &quot;Ultra Violence&quot; Jacuzzi Unlimited Part",
       "channel": "ThrasherMagazine",
@@ -1524,6 +1548,18 @@
         "street"
       ],
       "url": "https://www.youtube.com/watch?v=IKj8UwiKyuc"
+    },
+    {
+      "id": "fMeL0Uk7JZo",
+      "title": "Sooner or Later Skate Video",
+      "channel": "Jett Eaton",
+      "published": "2026-11-03T18:18:12Z",
+      "thumbnail": "https://i.ytimg.com/vi/fMeL0Uk7JZo/hqdefault.jpg",
+      "sport": "skate",
+      "styles": [
+        "film"
+      ],
+      "url": "https://www.youtube.com/watch?v=fMeL0Uk7JZo"
     }
   ]
 }
