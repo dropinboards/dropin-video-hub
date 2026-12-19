@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T12:18:42.575516+00:00",
+  "updatedAt": "2026-12-19T21:24:27.713057+00:00",
   "videos": [
     {
       "id": "l9CkyLlBvYc",
@@ -122,6 +122,30 @@
       "url": "https://www.youtube.com/watch?v=iCmVhITExQw"
     },
     {
+      "id": "DrIlQ0hEOkA",
+      "title": "Alaska Backcountry: Why Do We Risk It?",
+      "channel": "Full Tilt AK",
+      "published": "2026-12-17T09:30:46Z",
+      "thumbnail": "https://i.ytimg.com/vi/DrIlQ0hEOkA/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "film"
+      ],
+      "url": "https://www.youtube.com/watch?v=DrIlQ0hEOkA"
+    },
+    {
+      "id": "UTXa4xtYzkM",
+      "title": "Tanner on the US vs Japan halfpipe gap",
+      "channel": "BRICKS SLC",
+      "published": "2026-12-16T23:00:21Z",
+      "thumbnail": "https://i.ytimg.com/vi/UTXa4xtYzkM/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "film"
+      ],
+      "url": "https://www.youtube.com/watch?v=UTXa4xtYzkM"
+    },
+    {
       "id": "4GHiQz9f_zI",
       "title": "🏂 Snowboarding With A Pro Yeti!",
       "channel": "@Abdul wahaab Nuuree",
@@ -158,6 +182,18 @@
       "url": "https://www.youtube.com/watch?v=cWbOxnwl-s0"
     },
     {
+      "id": "zttSRZZpSbc",
+      "title": "Мамай 2026. Как ведет себя Сноуборд Jones hovercraft в пухляке. Скитур на Мамае",
+      "channel": "Экстрим Реактор. Дмитрий Дроздов",
+      "published": "2026-12-16T16:48:29Z",
+      "thumbnail": "https://i.ytimg.com/vi/zttSRZZpSbc/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "backcountry"
+      ],
+      "url": "https://www.youtube.com/watch?v=zttSRZZpSbc"
+    },
+    {
       "id": "uz1Mv-wHKZw",
       "title": "🏂 My New Best Friend Is A Snowboarding Yeti",
       "channel": "Sk arifulla Arifulla",
@@ -180,6 +216,18 @@
         "competition"
       ],
       "url": "https://www.youtube.com/watch?v=yNRVbrxBXTY"
+    },
+    {
+      "id": "1AXhXarGfjk",
+      "title": "@Sam_Klein raising the bar once more in DELUSIONAL OPTIMISM 🔥 Full movie on his channel!",
+      "channel": "DEELUXEboots",
+      "published": "2026-12-15T19:09:03Z",
+      "thumbnail": "https://i.ytimg.com/vi/1AXhXarGfjk/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "film"
+      ],
+      "url": "https://www.youtube.com/watch?v=1AXhXarGfjk"
     },
     {
       "id": "TRkXnijDmbY",
@@ -350,18 +398,6 @@
       "url": "https://www.youtube.com/watch?v=Yr5Pvd3kCbU"
     },
     {
-      "id": "p2meA9fRO44",
-      "title": "🛹 Pro Skater Nails Massive Rail Trick at Finals",
-      "channel": "AZI A.I VIDEO SHORTS",
-      "published": "2026-12-13T08:57:31Z",
-      "thumbnail": "https://i.ytimg.com/vi/p2meA9fRO44/hqdefault.jpg",
-      "sport": "skate",
-      "styles": [
-        "competition"
-      ],
-      "url": "https://www.youtube.com/watch?v=p2meA9fRO44"
-    },
-    {
       "id": "JnLdD6TGEUI",
       "title": "Breckenridge (USA), Men&#39;s &amp; Women&#39;s FK Slopestyle Finals | FIS Freeski World Cup",
       "channel": "Ski & Snowboard World Cup",
@@ -408,6 +444,18 @@
         "powder"
       ],
       "url": "https://www.youtube.com/watch?v=qe--c-TSqs4"
+    },
+    {
+      "id": "zGXGYTW1dVA",
+      "title": "Onodera&#39;s final run scores 92.33, taking first from Nyjah",
+      "channel": "Adrenaline Realm",
+      "published": "2026-12-12T11:33:23Z",
+      "thumbnail": "https://i.ytimg.com/vi/zGXGYTW1dVA/hqdefault.jpg",
+      "sport": "skate",
+      "styles": [
+        "competition"
+      ],
+      "url": "https://www.youtube.com/watch?v=zGXGYTW1dVA"
     },
     {
       "id": "Uj8FTN3_mlY",
@@ -914,18 +962,6 @@
       "url": "https://www.youtube.com/watch?v=Wi31vPOH7lQ"
     },
     {
-      "id": "gSeQffLDNbQ",
-      "title": "BUCKET CLIPS 5 🪣 35 FLINTA rippers from around the world. Full film out now",
-      "channel": "Newschoolers",
-      "published": "2026-12-04T18:19:47Z",
-      "thumbnail": "https://i.ytimg.com/vi/gSeQffLDNbQ/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "film"
-      ],
-      "url": "https://www.youtube.com/watch?v=gSeQffLDNbQ"
-    },
-    {
       "id": "p36mTpzMNSI",
       "title": "She showboated on the last jump of the Olympic final and lost the gold 💀",
       "channel": "AFTER THE BUZZ",
@@ -936,18 +972,6 @@
         "competition"
       ],
       "url": "https://www.youtube.com/watch?v=p36mTpzMNSI"
-    },
-    {
-      "id": "Jz_pwbdX0jg",
-      "title": "Big Mountain Street",
-      "channel": "MethodTV",
-      "published": "2026-12-03T16:50:41Z",
-      "thumbnail": "https://i.ytimg.com/vi/Jz_pwbdX0jg/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "film"
-      ],
-      "url": "https://www.youtube.com/watch?v=Jz_pwbdX0jg"
     },
     {
       "id": "lWLFoYqzw54",
@@ -984,18 +1008,6 @@
         "street"
       ],
       "url": "https://www.youtube.com/watch?v=-t-yYrPChrw"
-    },
-    {
-      "id": "Vp3xNNDb_n4",
-      "title": "WING SW67 | Riding Film Teaser | Makoto Iguchi | MOSS SNOWSTICK",
-      "channel": "moss snowstick",
-      "published": "2026-12-03T11:00:29Z",
-      "thumbnail": "https://i.ytimg.com/vi/Vp3xNNDb_n4/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "film"
-      ],
-      "url": "https://www.youtube.com/watch?v=Vp3xNNDb_n4"
     },
     {
       "id": "Qehgf8ZMiDY",
@@ -1094,16 +1106,16 @@
       "url": "https://www.youtube.com/watch?v=JcXQ4jm4_kQ"
     },
     {
-      "id": "6OlpzkaKE4Q",
-      "title": "The Secret Final Teaser | North Lake Tahoe Snowboarding (2008)",
-      "channel": "Strive Productions",
-      "published": "2026-11-29T22:40:21Z",
-      "thumbnail": "https://i.ytimg.com/vi/6OlpzkaKE4Q/hqdefault.jpg",
+      "id": "4vPQQc_oq7I",
+      "title": "Innsbruck (AUT), Men&#39;s &amp; Women&#39;s SB Big Air Finals | FIS Snowboard World Cup",
+      "channel": "Ski & Snowboard World Cup",
+      "published": "2026-11-29T07:53:00Z",
+      "thumbnail": "https://i.ytimg.com/vi/4vPQQc_oq7I/hqdefault.jpg",
       "sport": "snow",
       "styles": [
         "competition"
       ],
-      "url": "https://www.youtube.com/watch?v=6OlpzkaKE4Q"
+      "url": "https://www.youtube.com/watch?v=4vPQQc_oq7I"
     },
     {
       "id": "4WkIDFCz4JQ",
@@ -1200,18 +1212,6 @@
         "film"
       ],
       "url": "https://www.youtube.com/watch?v=t3FRvsoVUOE"
-    },
-    {
-      "id": "LdkPmp61gW8",
-      "title": "One of the most beautiful video parts ever made...  #skateboarding",
-      "channel": "SLOPSHOP ",
-      "published": "2026-11-25T23:30:03Z",
-      "thumbnail": "https://i.ytimg.com/vi/LdkPmp61gW8/hqdefault.jpg",
-      "sport": "skate",
-      "styles": [
-        "street"
-      ],
-      "url": "https://www.youtube.com/watch?v=LdkPmp61gW8"
     },
     {
       "id": "3aL7UByIuCQ",
@@ -1344,18 +1344,6 @@
         "competition"
       ],
       "url": "https://www.youtube.com/watch?v=94VAhki4S-0"
-    },
-    {
-      "id": "fMBPewIAZto",
-      "title": "INVITATION LOCKED: Sam Kuch | Ski | Natural Selection Tour",
-      "channel": "Natural Selection Tour",
-      "published": "2026-11-20T17:27:27Z",
-      "thumbnail": "https://i.ytimg.com/vi/fMBPewIAZto/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "powder"
-      ],
-      "url": "https://www.youtube.com/watch?v=fMBPewIAZto"
     },
     {
       "id": "ZQ2fCMnF_p8",
@@ -1524,18 +1512,6 @@
         "film"
       ],
       "url": "https://www.youtube.com/watch?v=AvCZflNIOyM"
-    },
-    {
-      "id": "IKj8UwiKyuc",
-      "title": "This Is Why Street Snowboarding Hits Different 🤯Eero Ettala💪 #extremesports #snowboarding #shorts",
-      "channel": "Extreme Sports Live",
-      "published": "2026-11-04T14:37:17Z",
-      "thumbnail": "https://i.ytimg.com/vi/IKj8UwiKyuc/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "street"
-      ],
-      "url": "https://www.youtube.com/watch?v=IKj8UwiKyuc"
     }
   ]
 }
