@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-20T05:09:03.787407+00:00",
+  "updatedAt": "2026-12-20T12:26:21.136477+00:00",
   "videos": [
+    {
+      "id": "MIChHFs9eFM",
+      "title": "the essence of snowboarding",
+      "channel": "GimbalGod",
+      "published": "2026-12-19T15:09:19Z",
+      "thumbnail": "https://i.ytimg.com/vi/MIChHFs9eFM/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "film"
+      ],
+      "url": "https://www.youtube.com/watch?v=MIChHFs9eFM"
+    },
     {
       "id": "l9CkyLlBvYc",
       "title": "5TAYCATION the full film is out now!",
@@ -120,6 +132,18 @@
         "film"
       ],
       "url": "https://www.youtube.com/watch?v=iCmVhITExQw"
+    },
+    {
+      "id": "3VPSGKL0NJg",
+      "title": "IN GOOD COMPANY (FULL MOVIE) - Oxbow snowboards",
+      "channel": "OXBOW",
+      "published": "2026-12-17T10:45:48Z",
+      "thumbnail": "https://i.ytimg.com/vi/3VPSGKL0NJg/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "film"
+      ],
+      "url": "https://www.youtube.com/watch?v=3VPSGKL0NJg"
     },
     {
       "id": "DrIlQ0hEOkA",
@@ -264,18 +288,6 @@
         "backcountry"
       ],
       "url": "https://www.youtube.com/watch?v=8PFmC0X0FZ4"
-    },
-    {
-      "id": "LZ3FEHQrZis",
-      "title": "Jeff DeChesare “Cruel and Unusual” Footprint Insoles Part ",
-      "channel": "JeffwonSong",
-      "published": "2026-12-14T17:00:21Z",
-      "thumbnail": "https://i.ytimg.com/vi/LZ3FEHQrZis/hqdefault.jpg",
-      "sport": "skate",
-      "styles": [
-        "street"
-      ],
-      "url": "https://www.youtube.com/watch?v=LZ3FEHQrZis"
     },
     {
       "id": "F4W8YbmpnmI",
@@ -518,18 +530,6 @@
       "url": "https://www.youtube.com/watch?v=uzUM6ELU-As"
     },
     {
-      "id": "kkf8okqCQkU",
-      "title": "🫨 Chloe Covell&#39;s part in “Cannonball” is a GAME CHANGER",
-      "channel": "ThrasherMagazine",
-      "published": "2026-12-11T17:00:07Z",
-      "thumbnail": "https://i.ytimg.com/vi/kkf8okqCQkU/hqdefault.jpg",
-      "sport": "skate",
-      "styles": [
-        "street"
-      ],
-      "url": "https://www.youtube.com/watch?v=kkf8okqCQkU"
-    },
-    {
       "id": "0sfMaR89k4Y",
       "title": "Enzo Nilo POV back at the 2025 Baqueira Pro",
       "channel": "FIS Freeride World Tour by Peak Performance",
@@ -540,18 +540,6 @@
         "backcountry"
       ],
       "url": "https://www.youtube.com/watch?v=0sfMaR89k4Y"
-    },
-    {
-      "id": "6Bvt78K7_P8",
-      "title": "Kaede Terauchi - “REASONABLE” Part",
-      "channel": "Pocket Skate Mag",
-      "published": "2026-12-10T17:00:26Z",
-      "thumbnail": "https://i.ytimg.com/vi/6Bvt78K7_P8/hqdefault.jpg",
-      "sport": "skate",
-      "styles": [
-        "street"
-      ],
-      "url": "https://www.youtube.com/watch?v=6Bvt78K7_P8"
     },
     {
       "id": "A-E9I1WMkO0",
@@ -710,6 +698,18 @@
       "url": "https://www.youtube.com/watch?v=tub5DckcpzA"
     },
     {
+      "id": "3miIqXAyp7s",
+      "title": "DIÁRIO DO SKATE | COVELL QUEBRA A SEQUÊNCIA DE RAYSSA NO RIO | 06/12",
+      "channel": "AllSports Brasil",
+      "published": "2026-12-06T14:06:02Z",
+      "thumbnail": "https://i.ytimg.com/vi/3miIqXAyp7s/hqdefault.jpg",
+      "sport": "skate",
+      "styles": [
+        "competition"
+      ],
+      "url": "https://www.youtube.com/watch?v=3miIqXAyp7s"
+    },
+    {
       "id": "hhoA9eOOGjw",
       "title": "PRO TOUR STU RIO DE JANEIRO 26 // DIA 3",
       "channel": "STU Channel",
@@ -720,18 +720,6 @@
         "competition"
       ],
       "url": "https://www.youtube.com/watch?v=hhoA9eOOGjw"
-    },
-    {
-      "id": "wnFa49KnmBs",
-      "title": "Oakley Park Day | HOME | Whistler Blackcomb",
-      "channel": "Whistler Blackcomb",
-      "published": "2026-12-06T13:00:14Z",
-      "thumbnail": "https://i.ytimg.com/vi/wnFa49KnmBs/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "film"
-      ],
-      "url": "https://www.youtube.com/watch?v=wnFa49KnmBs"
     },
     {
       "id": "O7H--oFCaYw",
@@ -792,18 +780,6 @@
         "competition"
       ],
       "url": "https://www.youtube.com/watch?v=wAdEKIF1KMg"
-    },
-    {
-      "id": "d3D_xDz2k8M",
-      "title": "Mind The Mountain - A Snowboard Film",
-      "channel": "Search of Snowboarding",
-      "published": "2026-12-05T22:31:11Z",
-      "thumbnail": "https://i.ytimg.com/vi/d3D_xDz2k8M/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "film"
-      ],
-      "url": "https://www.youtube.com/watch?v=d3D_xDz2k8M"
     },
     {
       "id": "7IVOjqVXCgE",
@@ -1032,6 +1008,18 @@
         "powder"
       ],
       "url": "https://www.youtube.com/watch?v=HJKNvm2vkxA"
+    },
+    {
+      "id": "52bA_QZR_pQ",
+      "title": "SLS Tokyo 2026 Men&#39;s Final | FULL COMPETITION",
+      "channel": "SLS",
+      "published": "2026-12-02T14:00:34Z",
+      "thumbnail": "https://i.ytimg.com/vi/52bA_QZR_pQ/hqdefault.jpg",
+      "sport": "skate",
+      "styles": [
+        "competition"
+      ],
+      "url": "https://www.youtube.com/watch?v=52bA_QZR_pQ"
     },
     {
       "id": "reL5BJ0EQRQ",
@@ -1334,18 +1322,6 @@
       "url": "https://www.youtube.com/watch?v=ydiyKbrmuWc"
     },
     {
-      "id": "94VAhki4S-0",
-      "title": "Men&#39;s Quarterfinal | WST World Cup Utsunomiya Street 2026",
-      "channel": "World Skate SB",
-      "published": "2026-11-21T11:57:23Z",
-      "thumbnail": "https://i.ytimg.com/vi/94VAhki4S-0/hqdefault.jpg",
-      "sport": "skate",
-      "styles": [
-        "competition"
-      ],
-      "url": "https://www.youtube.com/watch?v=94VAhki4S-0"
-    },
-    {
       "id": "Bz-1xNAZUJg",
       "title": "35+ Mins of POV Powder Skiing in Japan | Lo-Fi Mix",
       "channel": "Blaize Kelly",
@@ -1392,18 +1368,6 @@
         "backcountry"
       ],
       "url": "https://www.youtube.com/watch?v=wGMQq6g1XHQ"
-    },
-    {
-      "id": "ykSvH5rULQM",
-      "title": "Ginwoo Onodera just made history",
-      "channel": "Gravity Defiers Hub",
-      "published": "2026-11-19T09:29:46Z",
-      "thumbnail": "https://i.ytimg.com/vi/ykSvH5rULQM/hqdefault.jpg",
-      "sport": "skate",
-      "styles": [
-        "competition"
-      ],
-      "url": "https://www.youtube.com/watch?v=ykSvH5rULQM"
     },
     {
       "id": "pFDQZbhf-2o",
