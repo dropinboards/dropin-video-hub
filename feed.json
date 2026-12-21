@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T21:40:10.797510+00:00",
+  "updatedAt": "2026-12-21T05:46:55.477932+00:00",
   "videos": [
     {
       "id": "b_i6TBg85JE",
@@ -302,6 +302,18 @@
       "url": "https://www.youtube.com/watch?v=uz1Mv-wHKZw"
     },
     {
+      "id": "ftdmzvfe7u4",
+      "title": "SKATE HOLLOW VIDEO 2 PART 1!",
+      "channel": "METALJIMMY666",
+      "published": "2026-12-16T08:08:05Z",
+      "thumbnail": "https://i.ytimg.com/vi/ftdmzvfe7u4/hqdefault.jpg",
+      "sport": "skate",
+      "styles": [
+        "street"
+      ],
+      "url": "https://www.youtube.com/watch?v=ftdmzvfe7u4"
+    },
+    {
       "id": "yNRVbrxBXTY",
       "title": "DNS BRECK Slopestyle World Cup Finals 2026",
       "channel": "Alex Ferreira ",
@@ -336,6 +348,18 @@
         "film"
       ],
       "url": "https://www.youtube.com/watch?v=TRkXnijDmbY"
+    },
+    {
+      "id": "yaP8-zcNsnQ",
+      "title": "Time of my Life / Dirty Dancing: Sena Spinella and Benji Toedte",
+      "channel": "Janet",
+      "published": "2026-12-15T18:01:27Z",
+      "thumbnail": "https://i.ytimg.com/vi/yaP8-zcNsnQ/hqdefault.jpg",
+      "sport": "skate",
+      "styles": [
+        "film"
+      ],
+      "url": "https://www.youtube.com/watch?v=yaP8-zcNsnQ"
     },
     {
       "id": "wsusEB-1M_Y",
@@ -554,18 +578,6 @@
       "url": "https://www.youtube.com/watch?v=3AMQtxlcuXo"
     },
     {
-      "id": "qlW-FYufjQ8",
-      "title": "NOT A CHICK FLICK is live now! Give the full film a watch! These ladies rip!",
-      "channel": "Jim & Mads Show",
-      "published": "2026-12-11T22:33:13Z",
-      "thumbnail": "https://i.ytimg.com/vi/qlW-FYufjQ8/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "film"
-      ],
-      "url": "https://www.youtube.com/watch?v=qlW-FYufjQ8"
-    },
-    {
       "id": "ZPldJGJRDvs",
       "title": "FERAL | full film",
       "channel": "Connections Movement",
@@ -648,6 +660,18 @@
         "film"
       ],
       "url": "https://www.youtube.com/watch?v=D3c1fn-3oFI"
+    },
+    {
+      "id": "YeA3G-Om_AE",
+      "title": "Near and Dear",
+      "channel": "Mountain Hardwear",
+      "published": "2026-12-08T14:00:09Z",
+      "thumbnail": "https://i.ytimg.com/vi/YeA3G-Om_AE/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "film"
+      ],
+      "url": "https://www.youtube.com/watch?v=YeA3G-Om_AE"
     },
     {
       "id": "Z67SsxPjQsQ",
