@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T06:13:29.243957+00:00",
+  "updatedAt": "2026-12-24T14:00:09.069006+00:00",
   "videos": [
     {
       "id": "4OPfBzPD1FY",
@@ -134,18 +134,6 @@
       "url": "https://www.youtube.com/watch?v=qQElpuccNqg"
     },
     {
-      "id": "JPhdcChKf3c",
-      "title": "Way She Goes... SFTL 2026 Full Film",
-      "channel": "Ski ForTheLove",
-      "published": "2026-12-21T17:00:07Z",
-      "thumbnail": "https://i.ytimg.com/vi/JPhdcChKf3c/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "film"
-      ],
-      "url": "https://www.youtube.com/watch?v=JPhdcChKf3c"
-    },
-    {
       "id": "1AdcFL8C6x8",
       "title": "FINAL STREET FEMININO // PRO TOUR STU RIO DE JANEIRO 2026",
       "channel": "STU Channel",
@@ -228,6 +216,18 @@
         "film"
       ],
       "url": "https://www.youtube.com/watch?v=B1ffcllyPGo"
+    },
+    {
+      "id": "Aem-7p_ykro",
+      "title": "O Mundo é dela! Rayssa Campeã Copa do Mundo Skate Street Japão Utsunomiya 26",
+      "channel": "Embaixada Feminina",
+      "published": "2026-12-20T16:13:40Z",
+      "thumbnail": "https://i.ytimg.com/vi/Aem-7p_ykro/hqdefault.jpg",
+      "sport": "skate",
+      "styles": [
+        "competition"
+      ],
+      "url": "https://www.youtube.com/watch?v=Aem-7p_ykro"
     },
     {
       "id": "qIao-sEVCIg",
@@ -348,6 +348,18 @@
         "competition"
       ],
       "url": "https://www.youtube.com/watch?v=USqWGXsRqXQ"
+    },
+    {
+      "id": "361PjW5RE94",
+      "title": "ROWDY - A Krooked Skateboarding Video",
+      "channel": "Krooked Skateboarding",
+      "published": "2026-12-18T16:49:33Z",
+      "thumbnail": "https://i.ytimg.com/vi/361PjW5RE94/hqdefault.jpg",
+      "sport": "skate",
+      "styles": [
+        "street"
+      ],
+      "url": "https://www.youtube.com/watch?v=361PjW5RE94"
     },
     {
       "id": "uw8_2OSaUoU",
@@ -494,6 +506,18 @@
       "url": "https://www.youtube.com/watch?v=DrIlQ0hEOkA"
     },
     {
+      "id": "2bPTGYavwa4",
+      "title": "POV: la cima en silencio absoluto 🏔️",
+      "channel": "samacast.de.784",
+      "published": "2026-12-17T08:50:59Z",
+      "thumbnail": "https://i.ytimg.com/vi/2bPTGYavwa4/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "powder"
+      ],
+      "url": "https://www.youtube.com/watch?v=2bPTGYavwa4"
+    },
+    {
       "id": "UTXa4xtYzkM",
       "title": "Tanner on the US vs Japan halfpipe gap",
       "channel": "BRICKS SLC",
@@ -590,6 +614,18 @@
       "url": "https://www.youtube.com/watch?v=1AXhXarGfjk"
     },
     {
+      "id": "TRkXnijDmbY",
+      "title": "Drop Everything (Full Movie) | Ski Movie of the Year, Free",
+      "channel": "Matchstick Productions",
+      "published": "2026-12-15T18:07:46Z",
+      "thumbnail": "https://i.ytimg.com/vi/TRkXnijDmbY/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "film"
+      ],
+      "url": "https://www.youtube.com/watch?v=TRkXnijDmbY"
+    },
+    {
       "id": "8PFmC0X0FZ4",
       "title": "Mark Abma Pro Freeride week.",
       "channel": "Phantom Heli-Skiing",
@@ -638,6 +674,18 @@
       "url": "https://www.youtube.com/watch?v=KhG5mk8KQOs"
     },
     {
+      "id": "zgVucl3tVAk",
+      "title": "Rodriguez&#39;s Munich run set up Cole&#39;s final-run Street League win",
+      "channel": "Gravity Defiers Hub",
+      "published": "2026-12-13T20:18:01Z",
+      "thumbnail": "https://i.ytimg.com/vi/zgVucl3tVAk/hqdefault.jpg",
+      "sport": "skate",
+      "styles": [
+        "competition"
+      ],
+      "url": "https://www.youtube.com/watch?v=zgVucl3tVAk"
+    },
+    {
       "id": "roMBDBGPm-8",
       "title": "Men&#39;s &amp; Women&#39;s Final 👑 | SLS Super Crown 2026",
       "channel": "SLS",
@@ -672,6 +720,18 @@
         "backcountry"
       ],
       "url": "https://www.youtube.com/watch?v=DsqyKqDiGJc"
+    },
+    {
+      "id": "KoQT8ZbaX1c",
+      "title": "RAYSSA LEAL FICA EM 4º NA FINAL DO SLS SUPER CROWN | MELHORES MOMENTOS | ge tv",
+      "channel": "ge tv",
+      "published": "2026-12-13T15:55:56Z",
+      "thumbnail": "https://i.ytimg.com/vi/KoQT8ZbaX1c/hqdefault.jpg",
+      "sport": "skate",
+      "styles": [
+        "competition"
+      ],
+      "url": "https://www.youtube.com/watch?v=KoQT8ZbaX1c"
     },
     {
       "id": "NbDhQJCnD2o",
@@ -720,30 +780,6 @@
         "powder"
       ],
       "url": "https://www.youtube.com/watch?v=qe--c-TSqs4"
-    },
-    {
-      "id": "zGXGYTW1dVA",
-      "title": "Onodera&#39;s final run scores 92.33, taking first from Nyjah",
-      "channel": "Adrenaline Realm",
-      "published": "2026-12-12T11:33:23Z",
-      "thumbnail": "https://i.ytimg.com/vi/zGXGYTW1dVA/hqdefault.jpg",
-      "sport": "skate",
-      "styles": [
-        "competition"
-      ],
-      "url": "https://www.youtube.com/watch?v=zGXGYTW1dVA"
-    },
-    {
-      "id": "Uj8FTN3_mlY",
-      "title": "Room#101.3",
-      "channel": "Kanato Iwai",
-      "published": "2026-12-12T11:20:55Z",
-      "thumbnail": "https://i.ytimg.com/vi/Uj8FTN3_mlY/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "street"
-      ],
-      "url": "https://www.youtube.com/watch?v=Uj8FTN3_mlY"
     },
     {
       "id": "3AMQtxlcuXo",
@@ -818,18 +854,6 @@
       "url": "https://www.youtube.com/watch?v=5nKG9AvtC1w"
     },
     {
-      "id": "h8oD_M4ZtlY",
-      "title": "RAYSSA LEAL CONQUISTA OURO NO SKATE STREET EM FINAL EMOCIONANTE!",
-      "channel": "Panorama 24 HORAS",
-      "published": "2026-12-10T00:15:43Z",
-      "thumbnail": "https://i.ytimg.com/vi/h8oD_M4ZtlY/hqdefault.jpg",
-      "sport": "skate",
-      "styles": [
-        "competition"
-      ],
-      "url": "https://www.youtube.com/watch?v=h8oD_M4ZtlY"
-    },
-    {
       "id": "sc4p3a8qcR0",
       "title": "Julian Agliardi veio pesado na final do Street Masculino! ❤️‍🔥",
       "channel": "STU Channel",
@@ -876,30 +900,6 @@
         "street"
       ],
       "url": "https://www.youtube.com/watch?v=-ljd0AxMo_o"
-    },
-    {
-      "id": "X0lf3wwahAo",
-      "title": "DIÁRIO DO SKATE | RANKING FECHADO PRO SUPER CROWN | 07/12",
-      "channel": "AllSports Brasil",
-      "published": "2026-12-07T14:07:42Z",
-      "thumbnail": "https://i.ytimg.com/vi/X0lf3wwahAo/hqdefault.jpg",
-      "sport": "skate",
-      "styles": [
-        "competition"
-      ],
-      "url": "https://www.youtube.com/watch?v=X0lf3wwahAo"
-    },
-    {
-      "id": "c-d_f2N4PKg",
-      "title": "STU RIO 2026: BRASILEIROS BRILHAM NAS FINAIS DO SKATE STREET E SKATE PARK!",
-      "channel": "Olimpíada Todo Dia",
-      "published": "2026-12-06T21:00:28Z",
-      "thumbnail": "https://i.ytimg.com/vi/c-d_f2N4PKg/hqdefault.jpg",
-      "sport": "skate",
-      "styles": [
-        "competition"
-      ],
-      "url": "https://www.youtube.com/watch?v=c-d_f2N4PKg"
     },
     {
       "id": "MSZUPV6uBw0",
@@ -950,16 +950,16 @@
       "url": "https://www.youtube.com/watch?v=tub5DckcpzA"
     },
     {
-      "id": "3miIqXAyp7s",
-      "title": "DIÁRIO DO SKATE | COVELL QUEBRA A SEQUÊNCIA DE RAYSSA NO RIO | 06/12",
-      "channel": "AllSports Brasil",
-      "published": "2026-12-06T14:06:02Z",
-      "thumbnail": "https://i.ytimg.com/vi/3miIqXAyp7s/hqdefault.jpg",
+      "id": "hhoA9eOOGjw",
+      "title": "PRO TOUR STU RIO DE JANEIRO 26 // DIA 3",
+      "channel": "STU Channel",
+      "published": "2026-12-06T13:08:33Z",
+      "thumbnail": "https://i.ytimg.com/vi/hhoA9eOOGjw/hqdefault.jpg",
       "sport": "skate",
       "styles": [
         "competition"
       ],
-      "url": "https://www.youtube.com/watch?v=3miIqXAyp7s"
+      "url": "https://www.youtube.com/watch?v=hhoA9eOOGjw"
     },
     {
       "id": "O7H--oFCaYw",
@@ -998,6 +998,18 @@
       "url": "https://www.youtube.com/watch?v=ZL4EpRXyqQs"
     },
     {
+      "id": "wAdEKIF1KMg",
+      "title": "PRO TOUR STU RIO DE JANEIRO 26 // DIA 2",
+      "channel": "STU Channel",
+      "published": "2026-12-06T00:21:08Z",
+      "thumbnail": "https://i.ytimg.com/vi/wAdEKIF1KMg/hqdefault.jpg",
+      "sport": "skate",
+      "styles": [
+        "competition"
+      ],
+      "url": "https://www.youtube.com/watch?v=wAdEKIF1KMg"
+    },
+    {
       "id": "7IVOjqVXCgE",
       "title": "Beijing (CHN), Men&#39;s &amp; Women&#39;s Big Air Finals | FIS Freeski World Cup",
       "channel": "Ski & Snowboard World Cup",
@@ -1008,6 +1020,18 @@
         "competition"
       ],
       "url": "https://www.youtube.com/watch?v=7IVOjqVXCgE"
+    },
+    {
+      "id": "spnfVPL32VE",
+      "title": "Chuva interrompe finais do STU Rio na Praça do Ó após título de Chloe Covell no Street",
+      "channel": "Lance!",
+      "published": "2026-12-05T18:47:36Z",
+      "thumbnail": "https://i.ytimg.com/vi/spnfVPL32VE/hqdefault.jpg",
+      "sport": "skate",
+      "styles": [
+        "competition"
+      ],
+      "url": "https://www.youtube.com/watch?v=spnfVPL32VE"
     },
     {
       "id": "lMqaa4wyjc4",
@@ -1058,18 +1082,6 @@
       "url": "https://www.youtube.com/watch?v=sFE1xyT2E8A"
     },
     {
-      "id": "0sCYvvNNBUQ",
-      "title": "DIÁRIO DO SKATE | FINAIS HOJE NO RIO | 05/12",
-      "channel": "AllSports Brasil",
-      "published": "2026-12-05T14:06:41Z",
-      "thumbnail": "https://i.ytimg.com/vi/0sCYvvNNBUQ/hqdefault.jpg",
-      "sport": "skate",
-      "styles": [
-        "competition"
-      ],
-      "url": "https://www.youtube.com/watch?v=0sCYvvNNBUQ"
-    },
-    {
       "id": "Ww4YqEl130k",
       "title": "DIÁRIO DO SKATE | FINAIS HOJE NO RIO | 05/12",
       "channel": "AllSports Brasil",
@@ -1104,6 +1116,18 @@
         "competition"
       ],
       "url": "https://www.youtube.com/watch?v=IcAjand8Ezg"
+    },
+    {
+      "id": "6eUiS-S-N9g",
+      "title": "PRO TOUR STU RIO DE JANEIRO 26 // DIA 1",
+      "channel": "STU Channel",
+      "published": "2026-12-05T01:12:09Z",
+      "thumbnail": "https://i.ytimg.com/vi/6eUiS-S-N9g/hqdefault.jpg",
+      "sport": "skate",
+      "styles": [
+        "competition"
+      ],
+      "url": "https://www.youtube.com/watch?v=6eUiS-S-N9g"
     },
     {
       "id": "Wi31vPOH7lQ",
@@ -1190,40 +1214,28 @@
       "url": "https://www.youtube.com/watch?v=HJKNvm2vkxA"
     },
     {
-      "id": "rqbOK4mgpYk",
-      "title": "DIÁRIO DO SKATE | STREET OU PARK? | 02/12",
-      "channel": "AllSports Brasil",
-      "published": "2026-12-02T14:08:53Z",
-      "thumbnail": "https://i.ytimg.com/vi/rqbOK4mgpYk/hqdefault.jpg",
-      "sport": "skate",
-      "styles": [
-        "competition"
-      ],
-      "url": "https://www.youtube.com/watch?v=rqbOK4mgpYk"
-    },
-    {
-      "id": "52bA_QZR_pQ",
-      "title": "SLS Tokyo 2026 Men&#39;s Final | FULL COMPETITION",
-      "channel": "SLS",
-      "published": "2026-12-02T14:00:34Z",
-      "thumbnail": "https://i.ytimg.com/vi/52bA_QZR_pQ/hqdefault.jpg",
-      "sport": "skate",
-      "styles": [
-        "competition"
-      ],
-      "url": "https://www.youtube.com/watch?v=52bA_QZR_pQ"
-    },
-    {
-      "id": "cQmodOSAhS0",
-      "title": "Sammy Carlson – Chapter 3",
-      "channel": "Teton Gravity Research",
-      "published": "2026-12-01T19:49:52Z",
-      "thumbnail": "https://i.ytimg.com/vi/cQmodOSAhS0/hqdefault.jpg",
+      "id": "reL5BJ0EQRQ",
+      "title": "Premiere ▶️ 6PM PST on my page‼️ #sammycarlson #ski #backcountry #backcountryskiing",
+      "channel": "Sammy Carlson",
+      "published": "2026-12-02T00:48:12Z",
+      "thumbnail": "https://i.ytimg.com/vi/reL5BJ0EQRQ/hqdefault.jpg",
       "sport": "snow",
       "styles": [
         "powder"
       ],
-      "url": "https://www.youtube.com/watch?v=cQmodOSAhS0"
+      "url": "https://www.youtube.com/watch?v=reL5BJ0EQRQ"
+    },
+    {
+      "id": "8wuOSjBk6WQ",
+      "title": "SLS Tokyo 2026 Women&#39;s Final | FULL COMPETITION",
+      "channel": "SLS",
+      "published": "2026-12-01T19:30:14Z",
+      "thumbnail": "https://i.ytimg.com/vi/8wuOSjBk6WQ/hqdefault.jpg",
+      "sport": "skate",
+      "styles": [
+        "competition"
+      ],
+      "url": "https://www.youtube.com/watch?v=8wuOSjBk6WQ"
     },
     {
       "id": "3q-9mtYO1Q0",
@@ -1416,6 +1428,18 @@
         "powder"
       ],
       "url": "https://www.youtube.com/watch?v=af0xTQu6lws"
+    },
+    {
+      "id": "fMBPewIAZto",
+      "title": "INVITATION LOCKED: Sam Kuch | Ski | Natural Selection Tour",
+      "channel": "Natural Selection Tour",
+      "published": "2026-11-20T17:27:27Z",
+      "thumbnail": "https://i.ytimg.com/vi/fMBPewIAZto/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "powder"
+      ],
+      "url": "https://www.youtube.com/watch?v=fMBPewIAZto"
     },
     {
       "id": "ZQ2fCMnF_p8",
