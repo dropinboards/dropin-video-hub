@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-25T13:55:35.704095+00:00",
+  "updatedAt": "2026-12-25T22:59:21.907352+00:00",
   "videos": [
+    {
+      "id": "wXa9ampHrN0",
+      "title": "If Grand Theft Auto had Pro Skaters - Street Part - &quot;I Need It&quot;",
+      "channel": "Palatial Slumlord",
+      "published": "2026-12-25T18:09:47Z",
+      "thumbnail": "https://i.ytimg.com/vi/wXa9ampHrN0/hqdefault.jpg",
+      "sport": "skate",
+      "styles": [
+        "street"
+      ],
+      "url": "https://www.youtube.com/watch?v=wXa9ampHrN0"
+    },
+    {
+      "id": "p324FnWFLe4",
+      "title": "Check out the full CABALLO movie on our channel 🙌🙌 #snowboarding #backcountrysnowboarding",
+      "channel": "CABALLOS",
+      "published": "2026-12-25T17:26:39Z",
+      "thumbnail": "https://i.ytimg.com/vi/p324FnWFLe4/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "film"
+      ],
+      "url": "https://www.youtube.com/watch?v=p324FnWFLe4"
+    },
     {
       "id": "64kgHA7_8pU",
       "title": "SHUTIME - FULL MOVIE 2026",
@@ -38,6 +62,18 @@
       "url": "https://www.youtube.com/watch?v=4OPfBzPD1FY"
     },
     {
+      "id": "wYppKIV2NLQ",
+      "title": "I MADE IT TO THE ROCK A RAIL FINALS! 🇳🇱 | Den Haag Vlog",
+      "channel": "Sarah Schönach",
+      "published": "2026-12-23T20:10:29Z",
+      "thumbnail": "https://i.ytimg.com/vi/wYppKIV2NLQ/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "competition"
+      ],
+      "url": "https://www.youtube.com/watch?v=wYppKIV2NLQ"
+    },
+    {
       "id": "SIGmxn4kaVo",
       "title": "ESTEEM: C-ROB &amp; STAN",
       "channel": "WolfPat Films",
@@ -60,18 +96,6 @@
         "street"
       ],
       "url": "https://www.youtube.com/watch?v=rjhV9bf46sM"
-    },
-    {
-      "id": "cx4QJlaN92A",
-      "title": "ANTWUAN DIXON  EFFORTLESS GENIUS TO PRISON AND BACK",
-      "channel": "DrewTube",
-      "published": "2026-12-23T03:49:35Z",
-      "thumbnail": "https://i.ytimg.com/vi/cx4QJlaN92A/hqdefault.jpg",
-      "sport": "skate",
-      "styles": [
-        "street"
-      ],
-      "url": "https://www.youtube.com/watch?v=cx4QJlaN92A"
     },
     {
       "id": "PTe5l0RjYTY",
@@ -326,16 +350,16 @@
       "url": "https://www.youtube.com/watch?v=wPyowj-NeaM"
     },
     {
-      "id": "FXK6faTlLeg",
-      "title": "Copper (USA), Men&#39;s &amp; Women&#39;s SB Halfpipe Finals | FIS Snowboard World Cup",
-      "channel": "Ski & Snowboard World Cup",
-      "published": "2026-12-20T09:04:29Z",
-      "thumbnail": "https://i.ytimg.com/vi/FXK6faTlLeg/hqdefault.jpg",
+      "id": "ZMyQ_BgX0Ec",
+      "title": "First Powder Day at the Arlberg",
+      "channel": "David Meier",
+      "published": "2026-12-20T11:00:39Z",
+      "thumbnail": "https://i.ytimg.com/vi/ZMyQ_BgX0Ec/hqdefault.jpg",
       "sport": "snow",
       "styles": [
-        "competition"
+        "powder"
       ],
-      "url": "https://www.youtube.com/watch?v=FXK6faTlLeg"
+      "url": "https://www.youtube.com/watch?v=ZMyQ_BgX0Ec"
     },
     {
       "id": "kFrmSchqzX0",
@@ -432,6 +456,18 @@
         "street"
       ],
       "url": "https://www.youtube.com/watch?v=361PjW5RE94"
+    },
+    {
+      "id": "lYU0PzZ1VkM",
+      "title": "What Does Snowboarding Deep Powder Feel Like? 🤯 #snowboarding #pov #shorts",
+      "channel": "Mirko Paoloni",
+      "published": "2026-12-18T15:00:16Z",
+      "thumbnail": "https://i.ytimg.com/vi/lYU0PzZ1VkM/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "powder"
+      ],
+      "url": "https://www.youtube.com/watch?v=lYU0PzZ1VkM"
     },
     {
       "id": "MWgnOtTBmdQ",
@@ -638,18 +674,6 @@
       "url": "https://www.youtube.com/watch?v=TRkXnijDmbY"
     },
     {
-      "id": "wsusEB-1M_Y",
-      "title": "Snowboard and Ski Film - WHITE LINE - Cinematic",
-      "channel": "straZzeR",
-      "published": "2026-12-15T17:00:21Z",
-      "thumbnail": "https://i.ytimg.com/vi/wsusEB-1M_Y/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "film"
-      ],
-      "url": "https://www.youtube.com/watch?v=wsusEB-1M_Y"
-    },
-    {
       "id": "8PFmC0X0FZ4",
       "title": "Mark Abma Pro Freeride week.",
       "channel": "Phantom Heli-Skiing",
@@ -818,6 +842,18 @@
       "url": "https://www.youtube.com/watch?v=3AMQtxlcuXo"
     },
     {
+      "id": "pA5pHVVxNIc",
+      "title": "Rayssa Leal disputará final do mundial de skate com fissura na mão após queda em treino",
+      "channel": "Terra Esportes",
+      "published": "2026-12-11T21:31:16Z",
+      "thumbnail": "https://i.ytimg.com/vi/pA5pHVVxNIc/hqdefault.jpg",
+      "sport": "skate",
+      "styles": [
+        "competition"
+      ],
+      "url": "https://www.youtube.com/watch?v=pA5pHVVxNIc"
+    },
+    {
       "id": "ZPldJGJRDvs",
       "title": "FERAL | full film",
       "channel": "Connections Movement",
@@ -960,6 +996,18 @@
         "competition"
       ],
       "url": "https://www.youtube.com/watch?v=c-d_f2N4PKg"
+    },
+    {
+      "id": "MSZUPV6uBw0",
+      "title": "Sorry (2002) | Classic Skate",
+      "channel": "Skate Nostalgia",
+      "published": "2026-12-06T19:44:21Z",
+      "thumbnail": "https://i.ytimg.com/vi/MSZUPV6uBw0/hqdefault.jpg",
+      "sport": "skate",
+      "styles": [
+        "film"
+      ],
+      "url": "https://www.youtube.com/watch?v=MSZUPV6uBw0"
     },
     {
       "id": "JInoZ8ONW9o",
@@ -1392,18 +1440,6 @@
         "competition"
       ],
       "url": "https://www.youtube.com/watch?v=vkO1TPSiWW4"
-    },
-    {
-      "id": "jn_8CXW6FmY",
-      "title": "RAYSSA LEAL É CAMPEÃ DA COPA DO MUNDO DE SKATE",
-      "channel": "zebunarede",
-      "published": "2026-11-23T11:41:52Z",
-      "thumbnail": "https://i.ytimg.com/vi/jn_8CXW6FmY/hqdefault.jpg",
-      "sport": "skate",
-      "styles": [
-        "competition"
-      ],
-      "url": "https://www.youtube.com/watch?v=jn_8CXW6FmY"
     },
     {
       "id": "TXVy75Rnhm8",
