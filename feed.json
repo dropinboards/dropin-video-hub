@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T05:59:37.787382+00:00",
+  "updatedAt": "2026-12-26T13:14:27.609035+00:00",
   "videos": [
     {
       "id": "j_wEoSbIMo0",
@@ -36,6 +36,18 @@
         "film"
       ],
       "url": "https://www.youtube.com/watch?v=p324FnWFLe4"
+    },
+    {
+      "id": "KIOEVnGbYlw",
+      "title": "How Santa gave up his duties to become a snowboarder #santa #snowboarding #winter #christmas",
+      "channel": "STEEM SNOWBOARDING",
+      "published": "2026-12-25T17:18:22Z",
+      "thumbnail": "https://i.ytimg.com/vi/KIOEVnGbYlw/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "film"
+      ],
+      "url": "https://www.youtube.com/watch?v=KIOEVnGbYlw"
     },
     {
       "id": "64kgHA7_8pU",
@@ -84,18 +96,6 @@
         "competition"
       ],
       "url": "https://www.youtube.com/watch?v=wYppKIV2NLQ"
-    },
-    {
-      "id": "SIGmxn4kaVo",
-      "title": "ESTEEM: C-ROB &amp; STAN",
-      "channel": "WolfPat Films",
-      "published": "2026-12-23T18:37:09Z",
-      "thumbnail": "https://i.ytimg.com/vi/SIGmxn4kaVo/hqdefault.jpg",
-      "sport": "skate",
-      "styles": [
-        "film"
-      ],
-      "url": "https://www.youtube.com/watch?v=SIGmxn4kaVo"
     },
     {
       "id": "rjhV9bf46sM",
@@ -230,6 +230,18 @@
       "url": "https://www.youtube.com/watch?v=1AdcFL8C6x8"
     },
     {
+      "id": "xKGndKiF9ew",
+      "title": "BRANDON VALJALO’S ‘SALVATION BACKPACK’ | SHORTY’S PRO PART",
+      "channel": "Shorty's Skateboards",
+      "published": "2026-12-21T10:00:49Z",
+      "thumbnail": "https://i.ytimg.com/vi/xKGndKiF9ew/hqdefault.jpg",
+      "sport": "skate",
+      "styles": [
+        "technical"
+      ],
+      "url": "https://www.youtube.com/watch?v=xKGndKiF9ew"
+    },
+    {
       "id": "bYE8cGQlcJQ",
       "title": "Three Slopestyle Final Runs, One Rule: I Grade the Big Air",
       "channel": "EpicCreator Rankings",
@@ -312,18 +324,6 @@
         "film"
       ],
       "url": "https://www.youtube.com/watch?v=8oIgdA8v0OU"
-    },
-    {
-      "id": "B1ffcllyPGo",
-      "title": "Here, Hold My Kid: The Austrian Job - FULL FILM",
-      "channel": "Cody Townsend",
-      "published": "2026-12-20T17:00:09Z",
-      "thumbnail": "https://i.ytimg.com/vi/B1ffcllyPGo/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "film"
-      ],
-      "url": "https://www.youtube.com/watch?v=B1ffcllyPGo"
     },
     {
       "id": "Aem-7p_ykro",
@@ -528,42 +528,6 @@
         "film"
       ],
       "url": "https://www.youtube.com/watch?v=0vt2zvuFP-s"
-    },
-    {
-      "id": "0ppxDmM6Ik8",
-      "title": "Ivika is wired different",
-      "channel": "The Uninvited Global",
-      "published": "2026-12-17T21:26:58Z",
-      "thumbnail": "https://i.ytimg.com/vi/0ppxDmM6Ik8/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "street"
-      ],
-      "url": "https://www.youtube.com/watch?v=0ppxDmM6Ik8"
-    },
-    {
-      "id": "_ql2NMymAR4",
-      "title": "Not a ski film 🦨",
-      "channel": "Backcountry",
-      "published": "2026-12-17T20:05:39Z",
-      "thumbnail": "https://i.ytimg.com/vi/_ql2NMymAR4/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "film"
-      ],
-      "url": "https://www.youtube.com/watch?v=_ql2NMymAR4"
-    },
-    {
-      "id": "SzDuC9yyBas",
-      "title": "A Ski Film Shot Entirely on 16mm",
-      "channel": "Teton Gravity Research",
-      "published": "2026-12-17T19:59:52Z",
-      "thumbnail": "https://i.ytimg.com/vi/SzDuC9yyBas/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "film"
-      ],
-      "url": "https://www.youtube.com/watch?v=SzDuC9yyBas"
     },
     {
       "id": "QpHySOyP59g",
@@ -818,6 +782,18 @@
       "url": "https://www.youtube.com/watch?v=NbDhQJCnD2o"
     },
     {
+      "id": "Yr5Pvd3kCbU",
+      "title": "The Run That Taught Me to Snowboard (Mayrhofen)",
+      "channel": "Markolf Zimmer",
+      "published": "2026-12-13T11:00:22Z",
+      "thumbnail": "https://i.ytimg.com/vi/Yr5Pvd3kCbU/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "film"
+      ],
+      "url": "https://www.youtube.com/watch?v=Yr5Pvd3kCbU"
+    },
+    {
       "id": "JnLdD6TGEUI",
       "title": "Breckenridge (USA), Men&#39;s &amp; Women&#39;s FK Slopestyle Finals | FIS Freeski World Cup",
       "channel": "Ski & Snowboard World Cup",
@@ -1020,6 +996,18 @@
         "street"
       ],
       "url": "https://www.youtube.com/watch?v=-ljd0AxMo_o"
+    },
+    {
+      "id": "XDkj0a7zfA4",
+      "title": "MiLK",
+      "channel": "SHREDBOTS OFFICIAL",
+      "published": "2026-12-07T16:00:06Z",
+      "thumbnail": "https://i.ytimg.com/vi/XDkj0a7zfA4/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "film"
+      ],
+      "url": "https://www.youtube.com/watch?v=XDkj0a7zfA4"
     },
     {
       "id": "X0lf3wwahAo",
