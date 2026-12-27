@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-27T05:51:50.873617+00:00",
+  "updatedAt": "2026-12-27T13:26:43.554336+00:00",
   "videos": [
+    {
+      "id": "_YDEh8H2JYQ",
+      "title": "What might happen when Santa Claus chases down new Santa?! #chrismas #santa #winter #snowboarding",
+      "channel": "STEEM SNOWBOARDING",
+      "published": "2026-12-27T08:00:36Z",
+      "thumbnail": "https://i.ytimg.com/vi/_YDEh8H2JYQ/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "film"
+      ],
+      "url": "https://www.youtube.com/watch?v=_YDEh8H2JYQ"
+    },
     {
       "id": "BxSWRsTH35Q",
       "title": "Another Day in Paradise (2010) | Full Mammoth Snowboard Movie",
@@ -410,18 +422,6 @@
       "url": "https://www.youtube.com/watch?v=wPyowj-NeaM"
     },
     {
-      "id": "ZMyQ_BgX0Ec",
-      "title": "First Powder Day at the Arlberg",
-      "channel": "David Meier",
-      "published": "2026-12-20T11:00:39Z",
-      "thumbnail": "https://i.ytimg.com/vi/ZMyQ_BgX0Ec/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "powder"
-      ],
-      "url": "https://www.youtube.com/watch?v=ZMyQ_BgX0Ec"
-    },
-    {
       "id": "kFrmSchqzX0",
       "title": "Men&#39;s Parkstyle Top 8 Semifinal Winning Runs | Rockstar Energy Open 2026",
       "channel": "The PLATFRM",
@@ -588,30 +588,6 @@
         "film"
       ],
       "url": "https://www.youtube.com/watch?v=SzDuC9yyBas"
-    },
-    {
-      "id": "QpHySOyP59g",
-      "title": "ALPI ALPES ALPEN | Full Film",
-      "channel": "The Faction Collective",
-      "published": "2026-12-17T17:00:08Z",
-      "thumbnail": "https://i.ytimg.com/vi/QpHySOyP59g/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "film"
-      ],
-      "url": "https://www.youtube.com/watch?v=QpHySOyP59g"
-    },
-    {
-      "id": "BpG_7Wx1Efw",
-      "title": "Women&#39;s Snowboard Halfpipe @ Winter X Games 1997 | X Games Throwbacks",
-      "channel": "X Games",
-      "published": "2026-12-17T16:30:22Z",
-      "thumbnail": "https://i.ytimg.com/vi/BpG_7Wx1Efw/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "competition"
-      ],
-      "url": "https://www.youtube.com/watch?v=BpG_7Wx1Efw"
     },
     {
       "id": "2bPTGYavwa4",
@@ -867,7 +843,7 @@
     },
     {
       "id": "ZPldJGJRDvs",
-      "title": "FERAL | full film",
+      "title": "FERAL | A Snowboard Film through the Alaskan Wilderness",
       "channel": "Connections Movement",
       "published": "2026-12-11T19:00:11Z",
       "thumbnail": "https://i.ytimg.com/vi/ZPldJGJRDvs/hqdefault.jpg",
@@ -1152,6 +1128,18 @@
         "competition"
       ],
       "url": "https://www.youtube.com/watch?v=aY5hf0JlGwg"
+    },
+    {
+      "id": "IFHREbQgDVk",
+      "title": "ONLY 15 AND A WORLD CUP WINNER! | Winning Run | FIS Park &amp; Pipe",
+      "channel": "Ski & Snowboard World Cup",
+      "published": "2026-12-05T15:35:35Z",
+      "thumbnail": "https://i.ytimg.com/vi/IFHREbQgDVk/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "competition"
+      ],
+      "url": "https://www.youtube.com/watch?v=IFHREbQgDVk"
     },
     {
       "id": "0sCYvvNNBUQ",
@@ -1452,18 +1440,6 @@
         "powder"
       ],
       "url": "https://www.youtube.com/watch?v=af0xTQu6lws"
-    },
-    {
-      "id": "fMBPewIAZto",
-      "title": "INVITATION LOCKED: Sam Kuch | Ski | Natural Selection Tour",
-      "channel": "Natural Selection Tour",
-      "published": "2026-11-20T17:27:27Z",
-      "thumbnail": "https://i.ytimg.com/vi/fMBPewIAZto/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "powder"
-      ],
-      "url": "https://www.youtube.com/watch?v=fMBPewIAZto"
     },
     {
       "id": "ZQ2fCMnF_p8",
