@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-28T22:33:07.583498+00:00",
+  "updatedAt": "2026-12-29T07:15:16.057647+00:00",
   "videos": [
     {
-      "id": "98NKIls5W8E",
-      "title": "ESTEEM: WILL CORTEZ",
+      "id": "ZTwa4oRhcKY",
+      "title": "ESTEEM: Half Stack",
       "channel": "WolfPat Films",
-      "published": "2026-12-28T16:04:25Z",
-      "thumbnail": "https://i.ytimg.com/vi/98NKIls5W8E/hqdefault.jpg",
+      "published": "2026-12-28T22:34:50Z",
+      "thumbnail": "https://i.ytimg.com/vi/ZTwa4oRhcKY/hqdefault.jpg",
       "sport": "skate",
       "styles": [
         "film"
       ],
-      "url": "https://www.youtube.com/watch?v=98NKIls5W8E"
+      "url": "https://www.youtube.com/watch?v=ZTwa4oRhcKY"
     },
     {
       "id": "AMM2cqo5EzU",
@@ -109,18 +109,6 @@
         "technical"
       ],
       "url": "https://www.youtube.com/watch?v=xKGndKiF9ew"
-    },
-    {
-      "id": "7IyDCdu1WNo",
-      "title": "Seth Hill Full Part 2025-2026",
-      "channel": "Snowboarder Magazine",
-      "published": "2026-12-26T14:00:15Z",
-      "thumbnail": "https://i.ytimg.com/vi/7IyDCdu1WNo/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "film"
-      ],
-      "url": "https://www.youtube.com/watch?v=7IyDCdu1WNo"
     },
     {
       "id": "otjPPZ6Dd4Y",
@@ -637,6 +625,18 @@
         "competition"
       ],
       "url": "https://www.youtube.com/watch?v=BpG_7Wx1Efw"
+    },
+    {
+      "id": "KFZIU4inlMs",
+      "title": "Tom Tramnitz went off filming for MILK 🥛 Full movie is now playing on @ShredbotsOFFICIAL  🗣️",
+      "channel": "DEELUXEboots",
+      "published": "2026-12-17T15:13:24Z",
+      "thumbnail": "https://i.ytimg.com/vi/KFZIU4inlMs/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "film"
+      ],
+      "url": "https://www.youtube.com/watch?v=KFZIU4inlMs"
     },
     {
       "id": "2bPTGYavwa4",
@@ -1489,6 +1489,18 @@
         "backcountry"
       ],
       "url": "https://www.youtube.com/watch?v=wGMQq6g1XHQ"
+    },
+    {
+      "id": "2uEpFRx2Bg0",
+      "title": "Men&#39;s Qualifier Part 2 | WST World Cup Utsunomiya Street 2026",
+      "channel": "World Skate SB",
+      "published": "2026-11-20T10:09:51Z",
+      "thumbnail": "https://i.ytimg.com/vi/2uEpFRx2Bg0/hqdefault.jpg",
+      "sport": "skate",
+      "styles": [
+        "street"
+      ],
+      "url": "https://www.youtube.com/watch?v=2uEpFRx2Bg0"
     },
     {
       "id": "pFDQZbhf-2o",
