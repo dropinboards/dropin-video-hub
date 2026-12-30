@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-29T20:01:42.271592+00:00",
+  "updatedAt": "2026-12-30T06:37:55.855928+00:00",
   "videos": [
+    {
+      "id": "7DZUSmAQrKQ",
+      "title": "John Jackson &amp; Rafael Pease Go FERAL",
+      "channel": "Connections Movement",
+      "published": "2026-12-29T23:00:08Z",
+      "thumbnail": "https://i.ytimg.com/vi/7DZUSmAQrKQ/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "film"
+      ],
+      "url": "https://www.youtube.com/watch?v=7DZUSmAQrKQ"
+    },
     {
       "id": "72vDeFs3W08",
       "title": "【どパウ】本日の高鷲スノーパーク！オープン初日から爆雪でスタック祭り",
@@ -96,18 +108,6 @@
         "film"
       ],
       "url": "https://www.youtube.com/watch?v=BxSWRsTH35Q"
-    },
-    {
-      "id": "KyRXBICKrI4",
-      "title": "I used to think being Santa was a choice #snowboarding #santa #christmas #winter",
-      "channel": "STEEM SNOWBOARDING",
-      "published": "2026-12-26T18:00:39Z",
-      "thumbnail": "https://i.ytimg.com/vi/KyRXBICKrI4/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "film"
-      ],
-      "url": "https://www.youtube.com/watch?v=KyRXBICKrI4"
     },
     {
       "id": "xKGndKiF9ew",
@@ -411,18 +411,6 @@
       "url": "https://www.youtube.com/watch?v=1vBsda0XMQM"
     },
     {
-      "id": "8oIgdA8v0OU",
-      "title": "IN GOOD COMPANY (FULL LENGHT) now available",
-      "channel": "OXBOW",
-      "published": "2026-12-20T17:00:59Z",
-      "thumbnail": "https://i.ytimg.com/vi/8oIgdA8v0OU/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "film"
-      ],
-      "url": "https://www.youtube.com/watch?v=8oIgdA8v0OU"
-    },
-    {
       "id": "3VPSGKL0NJg",
       "title": "IN GOOD COMPANY (FULL MOVIE) - Oxbow snowboards",
       "channel": "OXBOW",
@@ -651,6 +639,18 @@
       "url": "https://www.youtube.com/watch?v=BpG_7Wx1Efw"
     },
     {
+      "id": "-glig6Kexl0",
+      "title": "Men&#39;s Snowboard Halfpipe @ Winter X Games 1997 | X Games Throwbacks",
+      "channel": "X Games",
+      "published": "2026-12-17T16:00:09Z",
+      "thumbnail": "https://i.ytimg.com/vi/-glig6Kexl0/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "competition"
+      ],
+      "url": "https://www.youtube.com/watch?v=-glig6Kexl0"
+    },
+    {
       "id": "wkAePIn1-Tw",
       "title": "A New Era of Rail Riding with Louif",
       "channel": "Bomb Hole Clips",
@@ -661,18 +661,6 @@
         "street"
       ],
       "url": "https://www.youtube.com/watch?v=wkAePIn1-Tw"
-    },
-    {
-      "id": "2bPTGYavwa4",
-      "title": "POV: la cima en silencio absoluto 🏔️",
-      "channel": "samacast.de.784",
-      "published": "2026-12-17T08:50:59Z",
-      "thumbnail": "https://i.ytimg.com/vi/2bPTGYavwa4/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "powder"
-      ],
-      "url": "https://www.youtube.com/watch?v=2bPTGYavwa4"
     },
     {
       "id": "4GHiQz9f_zI",
@@ -723,6 +711,18 @@
       "url": "https://www.youtube.com/watch?v=ftdmzvfe7u4"
     },
     {
+      "id": "TRkXnijDmbY",
+      "title": "Drop Everything (Full Movie) | Ski Movie of the Year, Free",
+      "channel": "Matchstick Productions",
+      "published": "2026-12-15T18:07:46Z",
+      "thumbnail": "https://i.ytimg.com/vi/TRkXnijDmbY/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "film"
+      ],
+      "url": "https://www.youtube.com/watch?v=TRkXnijDmbY"
+    },
+    {
       "id": "8PFmC0X0FZ4",
       "title": "Mark Abma Pro Freeride week.",
       "channel": "Phantom Heli-Skiing",
@@ -769,6 +769,18 @@
         "competition"
       ],
       "url": "https://www.youtube.com/watch?v=KhG5mk8KQOs"
+    },
+    {
+      "id": "TT5VaJE_mFA",
+      "title": "SLS SUPER CROWN 👑 | Men&#39;s Final 2026 ",
+      "channel": "GypoTravels",
+      "published": "2026-12-13T18:50:40Z",
+      "thumbnail": "https://i.ytimg.com/vi/TT5VaJE_mFA/hqdefault.jpg",
+      "sport": "skate",
+      "styles": [
+        "competition"
+      ],
+      "url": "https://www.youtube.com/watch?v=TT5VaJE_mFA"
     },
     {
       "id": "roMBDBGPm-8",
@@ -853,6 +865,18 @@
         "competition"
       ],
       "url": "https://www.youtube.com/watch?v=DV9XQWibHlM"
+    },
+    {
+      "id": "6H4hVYD7G88",
+      "title": "Secret Garden (CHN), Men&#39;s &amp; Women&#39;s FK Halfpipe Finals | FIS Freeski World Cup",
+      "channel": "Ski & Snowboard World Cup",
+      "published": "2026-12-12T17:11:33Z",
+      "thumbnail": "https://i.ytimg.com/vi/6H4hVYD7G88/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "competition"
+      ],
+      "url": "https://www.youtube.com/watch?v=6H4hVYD7G88"
     },
     {
       "id": "qe--c-TSqs4",
@@ -1143,18 +1167,6 @@
       "url": "https://www.youtube.com/watch?v=ZL4EpRXyqQs"
     },
     {
-      "id": "7IVOjqVXCgE",
-      "title": "Beijing (CHN), Men&#39;s &amp; Women&#39;s Big Air Finals | FIS Freeski World Cup",
-      "channel": "Ski & Snowboard World Cup",
-      "published": "2026-12-05T19:32:04Z",
-      "thumbnail": "https://i.ytimg.com/vi/7IVOjqVXCgE/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "competition"
-      ],
-      "url": "https://www.youtube.com/watch?v=7IVOjqVXCgE"
-    },
-    {
       "id": "lMqaa4wyjc4",
       "title": "Rayssa Leal cai na tentativa final e fica com o vice-campeonato no STU Rio",
       "channel": "Lance!",
@@ -1165,18 +1177,6 @@
         "competition"
       ],
       "url": "https://www.youtube.com/watch?v=lMqaa4wyjc4"
-    },
-    {
-      "id": "aY5hf0JlGwg",
-      "title": "Men&#39;s &amp; Women&#39;s Snowboard Big Air, Beijing (CHN) | Highlights | FIS Park &amp; Pipe",
-      "channel": "Ski & Snowboard World Cup",
-      "published": "2026-12-05T15:45:30Z",
-      "thumbnail": "https://i.ytimg.com/vi/aY5hf0JlGwg/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "competition"
-      ],
-      "url": "https://www.youtube.com/watch?v=aY5hf0JlGwg"
     },
     {
       "id": "0sCYvvNNBUQ",
@@ -1251,6 +1251,18 @@
       "url": "https://www.youtube.com/watch?v=siTfGRSt8x0"
     },
     {
+      "id": "7ehX7JyF9hA",
+      "title": "GINWOO SYDNEY FINAL",
+      "channel": "ミネベアミツミ MinebeaMitsumi 公式チャンネル",
+      "published": "2026-12-03T06:11:00Z",
+      "thumbnail": "https://i.ytimg.com/vi/7ehX7JyF9hA/hqdefault.jpg",
+      "sport": "skate",
+      "styles": [
+        "competition"
+      ],
+      "url": "https://www.youtube.com/watch?v=7ehX7JyF9hA"
+    },
+    {
       "id": "Qehgf8ZMiDY",
       "title": "CANNONBALL [Full Length]",
       "channel": "ThrasherMagazine",
@@ -1285,6 +1297,18 @@
         "competition"
       ],
       "url": "https://www.youtube.com/watch?v=rqbOK4mgpYk"
+    },
+    {
+      "id": "52bA_QZR_pQ",
+      "title": "SLS Tokyo 2026 Men&#39;s Final | FULL COMPETITION",
+      "channel": "SLS",
+      "published": "2026-12-02T14:00:34Z",
+      "thumbnail": "https://i.ytimg.com/vi/52bA_QZR_pQ/hqdefault.jpg",
+      "sport": "skate",
+      "styles": [
+        "competition"
+      ],
+      "url": "https://www.youtube.com/watch?v=52bA_QZR_pQ"
     },
     {
       "id": "cQmodOSAhS0",
@@ -1419,40 +1443,16 @@
       "url": "https://www.youtube.com/watch?v=LdkPmp61gW8"
     },
     {
-      "id": "vkO1TPSiWW4",
-      "title": "DIÁRIO DO SKATE | KANG É CAMPEÃO NO JAPÃO | 24/11",
-      "channel": "AllSports Brasil",
-      "published": "2026-11-24T14:03:59Z",
-      "thumbnail": "https://i.ytimg.com/vi/vkO1TPSiWW4/hqdefault.jpg",
-      "sport": "skate",
+      "id": "DSe4DduM-uo",
+      "title": "Rome Snowboards Presents &quot;Bedlam&quot;",
+      "channel": "Torment Magazine",
+      "published": "2026-11-24T17:44:34Z",
+      "thumbnail": "https://i.ytimg.com/vi/DSe4DduM-uo/hqdefault.jpg",
+      "sport": "snow",
       "styles": [
-        "competition"
+        "street"
       ],
-      "url": "https://www.youtube.com/watch?v=vkO1TPSiWW4"
-    },
-    {
-      "id": "Fya-Ok5WOLA",
-      "title": "Street style in Sac #jogabonito guesting playing in a pro street league final tournament",
-      "channel": "Sterling Watring",
-      "published": "2026-11-23T17:58:51Z",
-      "thumbnail": "https://i.ytimg.com/vi/Fya-Ok5WOLA/hqdefault.jpg",
-      "sport": "skate",
-      "styles": [
-        "competition"
-      ],
-      "url": "https://www.youtube.com/watch?v=Fya-Ok5WOLA"
-    },
-    {
-      "id": "jn_8CXW6FmY",
-      "title": "RAYSSA LEAL É CAMPEÃ DA COPA DO MUNDO DE SKATE",
-      "channel": "zebunarede",
-      "published": "2026-11-23T11:41:52Z",
-      "thumbnail": "https://i.ytimg.com/vi/jn_8CXW6FmY/hqdefault.jpg",
-      "sport": "skate",
-      "styles": [
-        "competition"
-      ],
-      "url": "https://www.youtube.com/watch?v=jn_8CXW6FmY"
+      "url": "https://www.youtube.com/watch?v=DSe4DduM-uo"
     },
     {
       "id": "TXVy75Rnhm8",
@@ -1465,6 +1465,18 @@
         "competition"
       ],
       "url": "https://www.youtube.com/watch?v=TXVy75Rnhm8"
+    },
+    {
+      "id": "gjRp8IFgWSQ",
+      "title": "You Don&#39;t Understand How Gnarly This Is",
+      "channel": "Dan Corrigan",
+      "published": "2026-11-22T20:15:31Z",
+      "thumbnail": "https://i.ytimg.com/vi/gjRp8IFgWSQ/hqdefault.jpg",
+      "sport": "skate",
+      "styles": [
+        "technical"
+      ],
+      "url": "https://www.youtube.com/watch?v=gjRp8IFgWSQ"
     },
     {
       "id": "af0xTQu6lws",
