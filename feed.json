@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-30T06:37:55.855928+00:00",
+  "updatedAt": "2026-12-30T19:37:41.797579+00:00",
   "videos": [
+    {
+      "id": "fezfr_io4y8",
+      "title": "CONNECTED | A Wakeskate Film by Global Wakeskate Connection",
+      "channel": "Global Wakeskate Connection",
+      "published": "2026-12-30T14:00:10Z",
+      "thumbnail": "https://i.ytimg.com/vi/fezfr_io4y8/hqdefault.jpg",
+      "sport": "skate",
+      "styles": [
+        "film"
+      ],
+      "url": "https://www.youtube.com/watch?v=fezfr_io4y8"
+    },
     {
       "id": "7DZUSmAQrKQ",
       "title": "John Jackson &amp; Rafael Pease Go FERAL",
@@ -74,18 +86,6 @@
       "url": "https://www.youtube.com/watch?v=AMM2cqo5EzU"
     },
     {
-      "id": "U-UJd0AZi6M",
-      "title": "Charles Beck Street Park Flanel Lifestyles “Take Care”",
-      "channel": "Charles Beck",
-      "published": "2026-12-28T05:00:12Z",
-      "thumbnail": "https://i.ytimg.com/vi/U-UJd0AZi6M/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "street"
-      ],
-      "url": "https://www.youtube.com/watch?v=U-UJd0AZi6M"
-    },
-    {
       "id": "_YDEh8H2JYQ",
       "title": "What might happen when Santa Claus chases down new Santa?! #chrismas #santa #winter #snowboarding",
       "channel": "STEEM SNOWBOARDING",
@@ -108,6 +108,18 @@
         "film"
       ],
       "url": "https://www.youtube.com/watch?v=BxSWRsTH35Q"
+    },
+    {
+      "id": "Q4Gugvt8f60",
+      "title": "Pro Spotlight: Ginwoo Onodera Wins Street Worlds on His Last Trick 🛹",
+      "channel": "Gnar Report",
+      "published": "2026-12-26T18:22:41Z",
+      "thumbnail": "https://i.ytimg.com/vi/Q4Gugvt8f60/hqdefault.jpg",
+      "sport": "skate",
+      "styles": [
+        "competition"
+      ],
+      "url": "https://www.youtube.com/watch?v=Q4Gugvt8f60"
     },
     {
       "id": "xKGndKiF9ew",
@@ -197,7 +209,7 @@
     {
       "id": "yqY7h0n7x68",
       "title": "Crybaby Full Movie",
-      "channel": "maria thomsen",
+      "channel": "Maria Thomsen",
       "published": "2026-12-25T07:03:07Z",
       "thumbnail": "https://i.ytimg.com/vi/yqY7h0n7x68/hqdefault.jpg",
       "sport": "snow",
@@ -301,18 +313,6 @@
         "film"
       ],
       "url": "https://www.youtube.com/watch?v=4f1fSE1GOm0"
-    },
-    {
-      "id": "HBYbiXLQOIc",
-      "title": "⚖️ Kyle Walker&#39;s manuals in his VANS part are insane",
-      "channel": "ThrasherMagazine",
-      "published": "2026-12-21T20:00:19Z",
-      "thumbnail": "https://i.ytimg.com/vi/HBYbiXLQOIc/hqdefault.jpg",
-      "sport": "skate",
-      "styles": [
-        "street"
-      ],
-      "url": "https://www.youtube.com/watch?v=HBYbiXLQOIc"
     },
     {
       "id": "GKQIAEN0sKI",
@@ -481,6 +481,18 @@
         "competition"
       ],
       "url": "https://www.youtube.com/watch?v=kFrmSchqzX0"
+    },
+    {
+      "id": "BE9vZwBLyg0",
+      "title": "Heli Skiing in British Columbia | The Way Out 2026",
+      "channel": "Matchstick Productions",
+      "published": "2026-12-19T17:00:40Z",
+      "thumbnail": "https://i.ytimg.com/vi/BE9vZwBLyg0/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "powder"
+      ],
+      "url": "https://www.youtube.com/watch?v=BE9vZwBLyg0"
     },
     {
       "id": "kmAirelO7PE",
@@ -1455,18 +1467,6 @@
       "url": "https://www.youtube.com/watch?v=DSe4DduM-uo"
     },
     {
-      "id": "TXVy75Rnhm8",
-      "title": "Finals | WST World Cup Utsunomiya Street 2026",
-      "channel": "World Skate SB",
-      "published": "2026-11-23T06:25:59Z",
-      "thumbnail": "https://i.ytimg.com/vi/TXVy75Rnhm8/hqdefault.jpg",
-      "sport": "skate",
-      "styles": [
-        "competition"
-      ],
-      "url": "https://www.youtube.com/watch?v=TXVy75Rnhm8"
-    },
-    {
       "id": "gjRp8IFgWSQ",
       "title": "You Don&#39;t Understand How Gnarly This Is",
       "channel": "Dan Corrigan",
@@ -1573,18 +1573,6 @@
         "film"
       ],
       "url": "https://www.youtube.com/watch?v=lNYCcdvcpjA"
-    },
-    {
-      "id": "9IYfPgjVS1w",
-      "title": "Best Snowboard Boots 2027: $280 vs $750",
-      "channel": "Freeride Lover",
-      "published": "2026-11-15T14:08:24Z",
-      "thumbnail": "https://i.ytimg.com/vi/9IYfPgjVS1w/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "backcountry"
-      ],
-      "url": "https://www.youtube.com/watch?v=9IYfPgjVS1w"
     }
   ]
 }
