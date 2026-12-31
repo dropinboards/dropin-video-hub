@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-30T19:37:41.797579+00:00",
+  "updatedAt": "2026-12-31T06:32:52.319081+00:00",
   "videos": [
+    {
+      "id": "CgaPIyrsnfo",
+      "title": "Pro Snowboard Extreme – Gameplay Trailer | Android Game",
+      "channel": "Jagg",
+      "published": "2026-12-30T19:41:22Z",
+      "thumbnail": "https://i.ytimg.com/vi/CgaPIyrsnfo/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "powder"
+      ],
+      "url": "https://www.youtube.com/watch?v=CgaPIyrsnfo"
+    },
     {
       "id": "fezfr_io4y8",
       "title": "CONNECTED | A Wakeskate Film by Global Wakeskate Connection",
@@ -36,6 +48,18 @@
         "powder"
       ],
       "url": "https://www.youtube.com/watch?v=72vDeFs3W08"
+    },
+    {
+      "id": "16rgjQfyS_w",
+      "title": "Do Skate Video Parts Even Matter Anymore?",
+      "channel": "Steaktage",
+      "published": "2026-12-29T06:02:19Z",
+      "thumbnail": "https://i.ytimg.com/vi/16rgjQfyS_w/hqdefault.jpg",
+      "sport": "skate",
+      "styles": [
+        "street"
+      ],
+      "url": "https://www.youtube.com/watch?v=16rgjQfyS_w"
     },
     {
       "id": "ZTwa4oRhcKY",
@@ -86,6 +110,18 @@
       "url": "https://www.youtube.com/watch?v=AMM2cqo5EzU"
     },
     {
+      "id": "4Xz6lCS5KPM",
+      "title": "Why Eileen Gu Tried an Untested Trick With a Medal Already Safe",
+      "channel": "BeyondSpotlight",
+      "published": "2026-12-28T10:31:03Z",
+      "thumbnail": "https://i.ytimg.com/vi/4Xz6lCS5KPM/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "competition"
+      ],
+      "url": "https://www.youtube.com/watch?v=4Xz6lCS5KPM"
+    },
+    {
       "id": "_YDEh8H2JYQ",
       "title": "What might happen when Santa Claus chases down new Santa?! #chrismas #santa #winter #snowboarding",
       "channel": "STEEM SNOWBOARDING",
@@ -96,6 +132,18 @@
         "film"
       ],
       "url": "https://www.youtube.com/watch?v=_YDEh8H2JYQ"
+    },
+    {
+      "id": "AYkNb5oEPOw",
+      "title": "Face shots, Hokkaido style ❄️ #japow",
+      "channel": "Pow Atlas",
+      "published": "2026-12-27T02:00:27Z",
+      "thumbnail": "https://i.ytimg.com/vi/AYkNb5oEPOw/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "powder"
+      ],
+      "url": "https://www.youtube.com/watch?v=AYkNb5oEPOw"
     },
     {
       "id": "BxSWRsTH35Q",
@@ -120,6 +168,18 @@
         "competition"
       ],
       "url": "https://www.youtube.com/watch?v=Q4Gugvt8f60"
+    },
+    {
+      "id": "KyRXBICKrI4",
+      "title": "I used to think being Santa was a choice #snowboarding #santa #christmas #winter",
+      "channel": "STEEM SNOWBOARDING",
+      "published": "2026-12-26T18:00:39Z",
+      "thumbnail": "https://i.ytimg.com/vi/KyRXBICKrI4/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "film"
+      ],
+      "url": "https://www.youtube.com/watch?v=KyRXBICKrI4"
     },
     {
       "id": "xKGndKiF9ew",
@@ -217,6 +277,18 @@
         "film"
       ],
       "url": "https://www.youtube.com/watch?v=yqY7h0n7x68"
+    },
+    {
+      "id": "eUBM0ZkgB4A",
+      "title": "He Came Straight at Me in Deep Powder #snowboarding #powder",
+      "channel": "Rotems Adventures",
+      "published": "2026-12-24T18:00:04Z",
+      "thumbnail": "https://i.ytimg.com/vi/eUBM0ZkgB4A/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "powder"
+      ],
+      "url": "https://www.youtube.com/watch?v=eUBM0ZkgB4A"
     },
     {
       "id": "4OPfBzPD1FY",
@@ -459,6 +531,18 @@
       "url": "https://www.youtube.com/watch?v=wPyowj-NeaM"
     },
     {
+      "id": "ZMyQ_BgX0Ec",
+      "title": "First Powder Day at the Arlberg",
+      "channel": "David Meier",
+      "published": "2026-12-20T11:00:39Z",
+      "thumbnail": "https://i.ytimg.com/vi/ZMyQ_BgX0Ec/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "powder"
+      ],
+      "url": "https://www.youtube.com/watch?v=ZMyQ_BgX0Ec"
+    },
+    {
       "id": "FXK6faTlLeg",
       "title": "Copper (USA), Men&#39;s &amp; Women&#39;s SB Halfpipe Finals | FIS Snowboard World Cup",
       "channel": "Ski & Snowboard World Cup",
@@ -639,18 +723,6 @@
       "url": "https://www.youtube.com/watch?v=QpHySOyP59g"
     },
     {
-      "id": "BpG_7Wx1Efw",
-      "title": "Women&#39;s Snowboard Halfpipe @ Winter X Games 1997 | X Games Throwbacks",
-      "channel": "X Games",
-      "published": "2026-12-17T16:30:22Z",
-      "thumbnail": "https://i.ytimg.com/vi/BpG_7Wx1Efw/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "competition"
-      ],
-      "url": "https://www.youtube.com/watch?v=BpG_7Wx1Efw"
-    },
-    {
       "id": "-glig6Kexl0",
       "title": "Men&#39;s Snowboard Halfpipe @ Winter X Games 1997 | X Games Throwbacks",
       "channel": "X Games",
@@ -721,18 +793,6 @@
         "street"
       ],
       "url": "https://www.youtube.com/watch?v=ftdmzvfe7u4"
-    },
-    {
-      "id": "TRkXnijDmbY",
-      "title": "Drop Everything (Full Movie) | Ski Movie of the Year, Free",
-      "channel": "Matchstick Productions",
-      "published": "2026-12-15T18:07:46Z",
-      "thumbnail": "https://i.ytimg.com/vi/TRkXnijDmbY/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "film"
-      ],
-      "url": "https://www.youtube.com/watch?v=TRkXnijDmbY"
     },
     {
       "id": "8PFmC0X0FZ4",
@@ -903,18 +963,6 @@
       "url": "https://www.youtube.com/watch?v=qe--c-TSqs4"
     },
     {
-      "id": "zGXGYTW1dVA",
-      "title": "Onodera&#39;s final run scores 92.33, taking first from Nyjah",
-      "channel": "Adrenaline Realm",
-      "published": "2026-12-12T11:33:23Z",
-      "thumbnail": "https://i.ytimg.com/vi/zGXGYTW1dVA/hqdefault.jpg",
-      "sport": "skate",
-      "styles": [
-        "competition"
-      ],
-      "url": "https://www.youtube.com/watch?v=zGXGYTW1dVA"
-    },
-    {
       "id": "3AMQtxlcuXo",
       "title": "🏂 Carving Through Fresh Powder on a Sunlit Peak",
       "channel": "Sunil Kumar",
@@ -985,18 +1033,6 @@
         "competition"
       ],
       "url": "https://www.youtube.com/watch?v=A-E9I1WMkO0"
-    },
-    {
-      "id": "5nKG9AvtC1w",
-      "title": "🛹 Pro Skater Nails Massive Rail Grind in Finals",
-      "channel": "AZI A.I VIDEO SHORTS",
-      "published": "2026-12-10T05:22:37Z",
-      "thumbnail": "https://i.ytimg.com/vi/5nKG9AvtC1w/hqdefault.jpg",
-      "sport": "skate",
-      "styles": [
-        "competition"
-      ],
-      "url": "https://www.youtube.com/watch?v=5nKG9AvtC1w"
     },
     {
       "id": "h8oD_M4ZtlY",
@@ -1141,18 +1177,6 @@
         "competition"
       ],
       "url": "https://www.youtube.com/watch?v=O7H--oFCaYw"
-    },
-    {
-      "id": "Gh4-BWvE8aA",
-      "title": "FINAL FEMININA STU PRO TOUR RJ 2026 🔥❤️🛹 #skategirls #skateboardvibes #rayssaleal",
-      "channel": "Sk8 Girls Mídia",
-      "published": "2026-12-06T12:51:13Z",
-      "thumbnail": "https://i.ytimg.com/vi/Gh4-BWvE8aA/hqdefault.jpg",
-      "sport": "skate",
-      "styles": [
-        "competition"
-      ],
-      "url": "https://www.youtube.com/watch?v=Gh4-BWvE8aA"
     },
     {
       "id": "8WZW-ShmDow",
@@ -1467,16 +1491,40 @@
       "url": "https://www.youtube.com/watch?v=DSe4DduM-uo"
     },
     {
-      "id": "gjRp8IFgWSQ",
-      "title": "You Don&#39;t Understand How Gnarly This Is",
-      "channel": "Dan Corrigan",
-      "published": "2026-11-22T20:15:31Z",
-      "thumbnail": "https://i.ytimg.com/vi/gjRp8IFgWSQ/hqdefault.jpg",
+      "id": "vkO1TPSiWW4",
+      "title": "DIÁRIO DO SKATE | KANG É CAMPEÃO NO JAPÃO | 24/11",
+      "channel": "AllSports Brasil",
+      "published": "2026-11-24T14:03:59Z",
+      "thumbnail": "https://i.ytimg.com/vi/vkO1TPSiWW4/hqdefault.jpg",
       "sport": "skate",
       "styles": [
-        "technical"
+        "competition"
       ],
-      "url": "https://www.youtube.com/watch?v=gjRp8IFgWSQ"
+      "url": "https://www.youtube.com/watch?v=vkO1TPSiWW4"
+    },
+    {
+      "id": "ridujzabRIw",
+      "title": "RAYSSA LEAL CONQUISTA OURO NO SKATE STREET EM FINAL EMOCIONANTE!",
+      "channel": "Olimpíada Todo Dia",
+      "published": "2026-11-23T20:47:01Z",
+      "thumbnail": "https://i.ytimg.com/vi/ridujzabRIw/hqdefault.jpg",
+      "sport": "skate",
+      "styles": [
+        "competition"
+      ],
+      "url": "https://www.youtube.com/watch?v=ridujzabRIw"
+    },
+    {
+      "id": "TXVy75Rnhm8",
+      "title": "Finals | WST World Cup Utsunomiya Street 2026",
+      "channel": "World Skate SB",
+      "published": "2026-11-23T06:25:59Z",
+      "thumbnail": "https://i.ytimg.com/vi/TXVy75Rnhm8/hqdefault.jpg",
+      "sport": "skate",
+      "styles": [
+        "competition"
+      ],
+      "url": "https://www.youtube.com/watch?v=TXVy75Rnhm8"
     },
     {
       "id": "af0xTQu6lws",
@@ -1549,30 +1597,6 @@
         "film"
       ],
       "url": "https://www.youtube.com/watch?v=PEHbE10ZBxA"
-    },
-    {
-      "id": "Mr6kDRKWedE",
-      "title": "Max Zimmermann Chasing Powder #FreerideSki #PowderSkiing #ScottSports #Skiing",
-      "channel": "Scott Sports",
-      "published": "2026-11-16T15:15:03Z",
-      "thumbnail": "https://i.ytimg.com/vi/Mr6kDRKWedE/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "powder"
-      ],
-      "url": "https://www.youtube.com/watch?v=Mr6kDRKWedE"
-    },
-    {
-      "id": "lNYCcdvcpjA",
-      "title": "Chaplin Learned to Skate Long Before Hollywood",
-      "channel": "The Storm Bill",
-      "published": "2026-11-16T04:45:24Z",
-      "thumbnail": "https://i.ytimg.com/vi/lNYCcdvcpjA/hqdefault.jpg",
-      "sport": "skate",
-      "styles": [
-        "film"
-      ],
-      "url": "https://www.youtube.com/watch?v=lNYCcdvcpjA"
     }
   ]
 }
