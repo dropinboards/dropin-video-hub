@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-31T06:32:52.319081+00:00",
+  "updatedAt": "2026-12-31T19:54:25.831280+00:00",
   "videos": [
+    {
+      "id": "E7tl1eZ2AmE",
+      "title": "One last banger for 2026 🔨 Catch Roope Rautiainen’s full street part on @TheBombHole  #deeluxeboots",
+      "channel": "DEELUXEboots",
+      "published": "2026-12-31T16:11:15Z",
+      "thumbnail": "https://i.ytimg.com/vi/E7tl1eZ2AmE/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "street"
+      ],
+      "url": "https://www.youtube.com/watch?v=E7tl1eZ2AmE"
+    },
+    {
+      "id": "GG_xMrrzAMU",
+      "title": "WE SPENT 45 DAYS IN JAPAN FILMING A SNOWBOARD MOVIE VLOG",
+      "channel": "986 Productions",
+      "published": "2026-12-31T14:22:21Z",
+      "thumbnail": "https://i.ytimg.com/vi/GG_xMrrzAMU/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "film"
+      ],
+      "url": "https://www.youtube.com/watch?v=GG_xMrrzAMU"
+    },
     {
       "id": "CgaPIyrsnfo",
       "title": "Pro Snowboard Extreme – Gameplay Trailer | Android Game",
@@ -12,6 +36,18 @@
         "powder"
       ],
       "url": "https://www.youtube.com/watch?v=CgaPIyrsnfo"
+    },
+    {
+      "id": "y03BkrcIB8s",
+      "title": "Ben Bilodeau NOSESLIDEPRETZEL in new VG movie. Now playing.",
+      "channel": "Slush the Magazine",
+      "published": "2026-12-30T15:00:04Z",
+      "thumbnail": "https://i.ytimg.com/vi/y03BkrcIB8s/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "film"
+      ],
+      "url": "https://www.youtube.com/watch?v=y03BkrcIB8s"
     },
     {
       "id": "fezfr_io4y8",
@@ -122,16 +158,16 @@
       "url": "https://www.youtube.com/watch?v=4Xz6lCS5KPM"
     },
     {
-      "id": "_YDEh8H2JYQ",
-      "title": "What might happen when Santa Claus chases down new Santa?! #chrismas #santa #winter #snowboarding",
-      "channel": "STEEM SNOWBOARDING",
-      "published": "2026-12-27T08:00:36Z",
-      "thumbnail": "https://i.ytimg.com/vi/_YDEh8H2JYQ/hqdefault.jpg",
+      "id": "jMdK6QAUE4E",
+      "title": "My Favorite Powder Stance #Shorts",
+      "channel": "Sarka Pancochova",
+      "published": "2026-12-27T20:00:03Z",
+      "thumbnail": "https://i.ytimg.com/vi/jMdK6QAUE4E/hqdefault.jpg",
       "sport": "snow",
       "styles": [
-        "film"
+        "powder"
       ],
-      "url": "https://www.youtube.com/watch?v=_YDEh8H2JYQ"
+      "url": "https://www.youtube.com/watch?v=jMdK6QAUE4E"
     },
     {
       "id": "AYkNb5oEPOw",
@@ -229,18 +265,6 @@
         "film"
       ],
       "url": "https://www.youtube.com/watch?v=p324FnWFLe4"
-    },
-    {
-      "id": "KIOEVnGbYlw",
-      "title": "How Santa gave up his duties to become a snowboarder #santa #snowboarding #winter #christmas",
-      "channel": "STEEM SNOWBOARDING",
-      "published": "2026-12-25T17:18:22Z",
-      "thumbnail": "https://i.ytimg.com/vi/KIOEVnGbYlw/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "film"
-      ],
-      "url": "https://www.youtube.com/watch?v=KIOEVnGbYlw"
     },
     {
       "id": "jvlxoFihWWI",
@@ -363,6 +387,18 @@
       "url": "https://www.youtube.com/watch?v=M2vQxPkvuSQ"
     },
     {
+      "id": "7TzxBgw0MBU",
+      "title": "Beautiful Big Sky Double Black Diamond Runs; check out the full film below! #bigsky #skiing #skifilm",
+      "channel": "Marci Adventures",
+      "published": "2026-12-22T17:00:06Z",
+      "thumbnail": "https://i.ytimg.com/vi/7TzxBgw0MBU/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "film"
+      ],
+      "url": "https://www.youtube.com/watch?v=7TzxBgw0MBU"
+    },
+    {
       "id": "iE_m8rdDOoE",
       "title": "🏂 Pro Snowboarding: Deep Powder and Big Air",
       "channel": "Dwivedi Ka Sports ",
@@ -483,18 +519,6 @@
       "url": "https://www.youtube.com/watch?v=1vBsda0XMQM"
     },
     {
-      "id": "3VPSGKL0NJg",
-      "title": "IN GOOD COMPANY (FULL MOVIE) - Oxbow snowboards",
-      "channel": "OXBOW",
-      "published": "2026-12-20T17:00:08Z",
-      "thumbnail": "https://i.ytimg.com/vi/3VPSGKL0NJg/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "film"
-      ],
-      "url": "https://www.youtube.com/watch?v=3VPSGKL0NJg"
-    },
-    {
       "id": "Aem-7p_ykro",
       "title": "O Mundo é dela! Rayssa Campeã Copa do Mundo Skate Street Japão Utsunomiya 26",
       "channel": "Embaixada Feminina",
@@ -541,18 +565,6 @@
         "powder"
       ],
       "url": "https://www.youtube.com/watch?v=ZMyQ_BgX0Ec"
-    },
-    {
-      "id": "FXK6faTlLeg",
-      "title": "Copper (USA), Men&#39;s &amp; Women&#39;s SB Halfpipe Finals | FIS Snowboard World Cup",
-      "channel": "Ski & Snowboard World Cup",
-      "published": "2026-12-20T09:04:29Z",
-      "thumbnail": "https://i.ytimg.com/vi/FXK6faTlLeg/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "competition"
-      ],
-      "url": "https://www.youtube.com/watch?v=FXK6faTlLeg"
     },
     {
       "id": "kFrmSchqzX0",
@@ -1119,6 +1131,18 @@
       "url": "https://www.youtube.com/watch?v=c-d_f2N4PKg"
     },
     {
+      "id": "MSZUPV6uBw0",
+      "title": "Sorry (2002) | Classic Skate",
+      "channel": "Skate Nostalgia",
+      "published": "2026-12-06T19:44:21Z",
+      "thumbnail": "https://i.ytimg.com/vi/MSZUPV6uBw0/hqdefault.jpg",
+      "sport": "skate",
+      "styles": [
+        "film"
+      ],
+      "url": "https://www.youtube.com/watch?v=MSZUPV6uBw0"
+    },
+    {
       "id": "JInoZ8ONW9o",
       "title": "Lads went off at the 2026 FIS World Cup Big Air Finals in #Beijing at Shougang #fisfreestyle #ski",
       "channel": "Shaun Hanlon",
@@ -1213,6 +1237,18 @@
         "competition"
       ],
       "url": "https://www.youtube.com/watch?v=lMqaa4wyjc4"
+    },
+    {
+      "id": "aY5hf0JlGwg",
+      "title": "Men&#39;s &amp; Women&#39;s Snowboard Big Air, Beijing (CHN) | Highlights | FIS Park &amp; Pipe",
+      "channel": "Ski & Snowboard World Cup",
+      "published": "2026-12-05T15:45:30Z",
+      "thumbnail": "https://i.ytimg.com/vi/aY5hf0JlGwg/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "competition"
+      ],
+      "url": "https://www.youtube.com/watch?v=aY5hf0JlGwg"
     },
     {
       "id": "0sCYvvNNBUQ",
@@ -1573,30 +1609,6 @@
         "powder"
       ],
       "url": "https://www.youtube.com/watch?v=pFDQZbhf-2o"
-    },
-    {
-      "id": "jr510ak9EjA",
-      "title": "Mammoth Nov 16 SNOWSTORM DEEP POWDER RUNS! #mammoth #snow #snowboarding",
-      "channel": "Rotems Adventures",
-      "published": "2026-11-17T02:04:01Z",
-      "thumbnail": "https://i.ytimg.com/vi/jr510ak9EjA/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "powder"
-      ],
-      "url": "https://www.youtube.com/watch?v=jr510ak9EjA"
-    },
-    {
-      "id": "PEHbE10ZBxA",
-      "title": "This is an All Skate! Everybody Skate!",
-      "channel": "Stillness Engine",
-      "published": "2026-11-16T19:45:17Z",
-      "thumbnail": "https://i.ytimg.com/vi/PEHbE10ZBxA/hqdefault.jpg",
-      "sport": "skate",
-      "styles": [
-        "film"
-      ],
-      "url": "https://www.youtube.com/watch?v=PEHbE10ZBxA"
     }
   ]
 }
