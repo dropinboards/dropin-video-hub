@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2027-01-01T07:01:21.159202+00:00",
+  "updatedAt": "2027-01-01T19:55:33.006249+00:00",
   "videos": [
+    {
+      "id": "zNArFXsoamM",
+      "title": "The Day Seattle Became a Ski Resort | Full Snowboard Film",
+      "channel": "Funner Projects",
+      "published": "2027-01-01T17:00:23Z",
+      "thumbnail": "https://i.ytimg.com/vi/zNArFXsoamM/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "film"
+      ],
+      "url": "https://www.youtube.com/watch?v=zNArFXsoamM"
+    },
+    {
+      "id": "Lyi3tSSNRYA",
+      "title": "billionaire and the skate sharpener full movie, secret billionaire Vermont drama, figure skating dra",
+      "channel": "Hidden Crown Theater",
+      "published": "2027-01-01T11:00:35Z",
+      "thumbnail": "https://i.ytimg.com/vi/Lyi3tSSNRYA/hqdefault.jpg",
+      "sport": "skate",
+      "styles": [
+        "film"
+      ],
+      "url": "https://www.youtube.com/watch?v=Lyi3tSSNRYA"
+    },
     {
       "id": "l_iWQly7nQE",
       "title": "SMASH THE REAR VIEW MIRROR // FORMER 2026 RECAP",
@@ -38,6 +62,18 @@
       "url": "https://www.youtube.com/watch?v=Pw_D9Qu5rK8"
     },
     {
+      "id": "vtI2y5Iipkg",
+      "title": "No Room for Error in the Alaskan Backcountry",
+      "channel": "Connections Movement",
+      "published": "2026-12-31T20:00:00Z",
+      "thumbnail": "https://i.ytimg.com/vi/vtI2y5Iipkg/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "film"
+      ],
+      "url": "https://www.youtube.com/watch?v=vtI2y5Iipkg"
+    },
+    {
       "id": "E7tl1eZ2AmE",
       "title": "One last banger for 2026 🔨 Catch Roope Rautiainen’s full street part on @TheBombHole  #deeluxeboots",
       "channel": "DEELUXEboots",
@@ -62,6 +98,18 @@
       "url": "https://www.youtube.com/watch?v=GG_xMrrzAMU"
     },
     {
+      "id": "2iqD8UOTWrw",
+      "title": "Wait for the WHOOSH",
+      "channel": "Dylan James",
+      "published": "2026-12-31T12:45:09Z",
+      "thumbnail": "https://i.ytimg.com/vi/2iqD8UOTWrw/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "film"
+      ],
+      "url": "https://www.youtube.com/watch?v=2iqD8UOTWrw"
+    },
+    {
       "id": "fkYvy8MwmVw",
       "title": "Cody Warble BS270 in new VIDEOGRASS movie. Watch now.",
       "channel": "Slush the Magazine",
@@ -72,18 +120,6 @@
         "film"
       ],
       "url": "https://www.youtube.com/watch?v=fkYvy8MwmVw"
-    },
-    {
-      "id": "CgaPIyrsnfo",
-      "title": "Pro Snowboard Extreme – Gameplay Trailer | Android Game",
-      "channel": "Jagg",
-      "published": "2026-12-30T19:41:22Z",
-      "thumbnail": "https://i.ytimg.com/vi/CgaPIyrsnfo/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "powder"
-      ],
-      "url": "https://www.youtube.com/watch?v=CgaPIyrsnfo"
     },
     {
       "id": "xt0Z9ve1itQ",
@@ -110,6 +146,18 @@
       "url": "https://www.youtube.com/watch?v=y03BkrcIB8s"
     },
     {
+      "id": "Y_wmoyBd9Bs",
+      "title": "Dan Liedahl BOARDJAMBOARD in new VG movie. Now playing.",
+      "channel": "Slush the Magazine",
+      "published": "2026-12-30T13:00:17Z",
+      "thumbnail": "https://i.ytimg.com/vi/Y_wmoyBd9Bs/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "film"
+      ],
+      "url": "https://www.youtube.com/watch?v=Y_wmoyBd9Bs"
+    },
+    {
       "id": "7DZUSmAQrKQ",
       "title": "John Jackson &amp; Rafael Pease Go FERAL",
       "channel": "Connections Movement",
@@ -120,18 +168,6 @@
         "film"
       ],
       "url": "https://www.youtube.com/watch?v=7DZUSmAQrKQ"
-    },
-    {
-      "id": "CgFikO9qaUM",
-      "title": "💥 Braden Hoban goes off in his &quot;DRONE&quot; part",
-      "channel": "ThrasherMagazine",
-      "published": "2026-12-29T20:00:14Z",
-      "thumbnail": "https://i.ytimg.com/vi/CgFikO9qaUM/hqdefault.jpg",
-      "sport": "skate",
-      "styles": [
-        "street"
-      ],
-      "url": "https://www.youtube.com/watch?v=CgFikO9qaUM"
     },
     {
       "id": "72vDeFs3W08",
@@ -156,18 +192,6 @@
         "street"
       ],
       "url": "https://www.youtube.com/watch?v=16rgjQfyS_w"
-    },
-    {
-      "id": "ZTwa4oRhcKY",
-      "title": "ESTEEM: Half Stack",
-      "channel": "WolfPat Films",
-      "published": "2026-12-28T22:34:50Z",
-      "thumbnail": "https://i.ytimg.com/vi/ZTwa4oRhcKY/hqdefault.jpg",
-      "sport": "skate",
-      "styles": [
-        "film"
-      ],
-      "url": "https://www.youtube.com/watch?v=ZTwa4oRhcKY"
     },
     {
       "id": "3aiXIAGnpc8",
@@ -252,6 +276,18 @@
         "film"
       ],
       "url": "https://www.youtube.com/watch?v=BxSWRsTH35Q"
+    },
+    {
+      "id": "sfI9m0sC7X0",
+      "title": "Kairi Netsuke’s INSANE Heel Flip Earns a 9.2 #shorts",
+      "channel": "punkrockandpinball",
+      "published": "2026-12-26T21:23:16Z",
+      "thumbnail": "https://i.ytimg.com/vi/sfI9m0sC7X0/hqdefault.jpg",
+      "sport": "skate",
+      "styles": [
+        "competition"
+      ],
+      "url": "https://www.youtube.com/watch?v=sfI9m0sC7X0"
     },
     {
       "id": "Q4Gugvt8f60",
@@ -363,6 +399,18 @@
       "url": "https://www.youtube.com/watch?v=yqY7h0n7x68"
     },
     {
+      "id": "eUBM0ZkgB4A",
+      "title": "He Came Straight at Me in Deep Powder #snowboarding #powder",
+      "channel": "Rotems Adventures",
+      "published": "2026-12-24T18:00:04Z",
+      "thumbnail": "https://i.ytimg.com/vi/eUBM0ZkgB4A/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "powder"
+      ],
+      "url": "https://www.youtube.com/watch?v=eUBM0ZkgB4A"
+    },
+    {
       "id": "4OPfBzPD1FY",
       "title": "The Style Experience Full Event Film | Canada Snowboard",
       "channel": "Wild Journey Media",
@@ -435,18 +483,6 @@
       "url": "https://www.youtube.com/watch?v=7TzxBgw0MBU"
     },
     {
-      "id": "iE_m8rdDOoE",
-      "title": "🏂 Pro Snowboarding: Deep Powder and Big Air",
-      "channel": "Dwivedi Ka Sports ",
-      "published": "2026-12-22T02:49:55Z",
-      "thumbnail": "https://i.ytimg.com/vi/iE_m8rdDOoE/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "powder"
-      ],
-      "url": "https://www.youtube.com/watch?v=iE_m8rdDOoE"
-    },
-    {
       "id": "4f1fSE1GOm0",
       "title": "A Snowboard Life : 30 Years Of Colorado | Full Film",
       "channel": "Chad Otterstrom ",
@@ -457,18 +493,6 @@
         "film"
       ],
       "url": "https://www.youtube.com/watch?v=4f1fSE1GOm0"
-    },
-    {
-      "id": "GKQIAEN0sKI",
-      "title": "SASHA for CABALLO, full film now live.  #backcountrysnowboarding #mountains #snowboarding",
-      "channel": "CABALLOS",
-      "published": "2026-12-21T18:51:26Z",
-      "thumbnail": "https://i.ytimg.com/vi/GKQIAEN0sKI/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "film"
-      ],
-      "url": "https://www.youtube.com/watch?v=GKQIAEN0sKI"
     },
     {
       "id": "bYE8cGQlcJQ",
@@ -543,18 +567,6 @@
       "url": "https://www.youtube.com/watch?v=1vBsda0XMQM"
     },
     {
-      "id": "Aem-7p_ykro",
-      "title": "O Mundo é dela! Rayssa Campeã Copa do Mundo Skate Street Japão Utsunomiya 26",
-      "channel": "Embaixada Feminina",
-      "published": "2026-12-20T16:13:40Z",
-      "thumbnail": "https://i.ytimg.com/vi/Aem-7p_ykro/hqdefault.jpg",
-      "sport": "skate",
-      "styles": [
-        "competition"
-      ],
-      "url": "https://www.youtube.com/watch?v=Aem-7p_ykro"
-    },
-    {
       "id": "qIao-sEVCIg",
       "title": "Happy Sunday with Marvin Krapp - Street Snowboarding Part",
       "channel": "One More First Try",
@@ -591,6 +603,18 @@
       "url": "https://www.youtube.com/watch?v=ZMyQ_BgX0Ec"
     },
     {
+      "id": "FXK6faTlLeg",
+      "title": "Copper (USA), Men&#39;s &amp; Women&#39;s SB Halfpipe Finals | FIS Snowboard World Cup",
+      "channel": "Ski & Snowboard World Cup",
+      "published": "2026-12-20T09:04:29Z",
+      "thumbnail": "https://i.ytimg.com/vi/FXK6faTlLeg/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "competition"
+      ],
+      "url": "https://www.youtube.com/watch?v=FXK6faTlLeg"
+    },
+    {
       "id": "kFrmSchqzX0",
       "title": "Men&#39;s Parkstyle Top 8 Semifinal Winning Runs | Rockstar Energy Open 2026",
       "channel": "The PLATFRM",
@@ -603,18 +627,6 @@
       "url": "https://www.youtube.com/watch?v=kFrmSchqzX0"
     },
     {
-      "id": "BE9vZwBLyg0",
-      "title": "Heli Skiing in British Columbia | The Way Out 2026",
-      "channel": "Matchstick Productions",
-      "published": "2026-12-19T17:00:40Z",
-      "thumbnail": "https://i.ytimg.com/vi/BE9vZwBLyg0/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "powder"
-      ],
-      "url": "https://www.youtube.com/watch?v=BE9vZwBLyg0"
-    },
-    {
       "id": "kmAirelO7PE",
       "title": "From Park to Powder – My 4-Ski Quiver for 2026/27 #Skiing #SkiQuiver #SkiGear",
       "channel": "Giovanni Saccarola",
@@ -625,18 +637,6 @@
         "powder"
       ],
       "url": "https://www.youtube.com/watch?v=kmAirelO7PE"
-    },
-    {
-      "id": "MIChHFs9eFM",
-      "title": "the essence of snowboarding",
-      "channel": "GimbalGod",
-      "published": "2026-12-19T15:09:19Z",
-      "thumbnail": "https://i.ytimg.com/vi/MIChHFs9eFM/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "film"
-      ],
-      "url": "https://www.youtube.com/watch?v=MIChHFs9eFM"
     },
     {
       "id": "Ep6I5qNaJ5U",
@@ -699,16 +699,16 @@
       "url": "https://www.youtube.com/watch?v=lYU0PzZ1VkM"
     },
     {
-      "id": "uw8_2OSaUoU",
-      "title": "A snowboard film where every transition is real ❄️ (ski website) #shorts",
-      "channel": "LAMBDAR",
-      "published": "2026-12-18T08:32:02Z",
-      "thumbnail": "https://i.ytimg.com/vi/uw8_2OSaUoU/hqdefault.jpg",
+      "id": "MWgnOtTBmdQ",
+      "title": "What is Big Air? | MoonPay X Games Ruka 2027",
+      "channel": "X Games Ruka",
+      "published": "2026-12-18T13:45:15Z",
+      "thumbnail": "https://i.ytimg.com/vi/MWgnOtTBmdQ/hqdefault.jpg",
       "sport": "snow",
       "styles": [
-        "film"
+        "competition"
       ],
-      "url": "https://www.youtube.com/watch?v=uw8_2OSaUoU"
+      "url": "https://www.youtube.com/watch?v=MWgnOtTBmdQ"
     },
     {
       "id": "0vt2zvuFP-s",
@@ -735,16 +735,16 @@
       "url": "https://www.youtube.com/watch?v=aSs-tphPwNI"
     },
     {
-      "id": "SzDuC9yyBas",
-      "title": "A Ski Film Shot Entirely on 16mm",
-      "channel": "Teton Gravity Research",
-      "published": "2026-12-17T19:59:52Z",
-      "thumbnail": "https://i.ytimg.com/vi/SzDuC9yyBas/hqdefault.jpg",
+      "id": "BpG_7Wx1Efw",
+      "title": "Women&#39;s Snowboard Halfpipe @ Winter X Games 1997 | X Games Throwbacks",
+      "channel": "X Games",
+      "published": "2026-12-17T16:30:22Z",
+      "thumbnail": "https://i.ytimg.com/vi/BpG_7Wx1Efw/hqdefault.jpg",
       "sport": "snow",
       "styles": [
-        "film"
+        "competition"
       ],
-      "url": "https://www.youtube.com/watch?v=SzDuC9yyBas"
+      "url": "https://www.youtube.com/watch?v=BpG_7Wx1Efw"
     },
     {
       "id": "-glig6Kexl0",
@@ -915,18 +915,6 @@
       "url": "https://www.youtube.com/watch?v=cUXLEd6BXIo"
     },
     {
-      "id": "NbDhQJCnD2o",
-      "title": "🏂 Snowboarding With A Real Yeti",
-      "channel": "cricket man",
-      "published": "2026-12-13T15:14:21Z",
-      "thumbnail": "https://i.ytimg.com/vi/NbDhQJCnD2o/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "powder"
-      ],
-      "url": "https://www.youtube.com/watch?v=NbDhQJCnD2o"
-    },
-    {
       "id": "JnLdD6TGEUI",
       "title": "Breckenridge (USA), Men&#39;s &amp; Women&#39;s FK Slopestyle Finals | FIS Freeski World Cup",
       "channel": "Ski & Snowboard World Cup",
@@ -949,6 +937,18 @@
         "competition"
       ],
       "url": "https://www.youtube.com/watch?v=DV9XQWibHlM"
+    },
+    {
+      "id": "6H4hVYD7G88",
+      "title": "Secret Garden (CHN), Men&#39;s &amp; Women&#39;s FK Halfpipe Finals | FIS Freeski World Cup",
+      "channel": "Ski & Snowboard World Cup",
+      "published": "2026-12-12T17:11:33Z",
+      "thumbnail": "https://i.ytimg.com/vi/6H4hVYD7G88/hqdefault.jpg",
+      "sport": "snow",
+      "styles": [
+        "competition"
+      ],
+      "url": "https://www.youtube.com/watch?v=6H4hVYD7G88"
     },
     {
       "id": "qe--c-TSqs4",
@@ -1071,18 +1071,6 @@
       "url": "https://www.youtube.com/watch?v=BgSzkmN3w9w"
     },
     {
-      "id": "Z67SsxPjQsQ",
-      "title": "The Final Big Air Runs Are Absolutely Insane #skier #skiing #skigear #ski #skiingstunts #snow",
-      "channel": "THESKIBUDDY",
-      "published": "2026-12-08T11:20:41Z",
-      "thumbnail": "https://i.ytimg.com/vi/Z67SsxPjQsQ/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "competition"
-      ],
-      "url": "https://www.youtube.com/watch?v=Z67SsxPjQsQ"
-    },
-    {
       "id": "-ljd0AxMo_o",
       "title": "DYLAN JAEB VIDEO",
       "channel": "ThrasherMagazine",
@@ -1117,30 +1105,6 @@
         "competition"
       ],
       "url": "https://www.youtube.com/watch?v=c-d_f2N4PKg"
-    },
-    {
-      "id": "MSZUPV6uBw0",
-      "title": "Sorry (2002) | Classic Skate",
-      "channel": "Skate Nostalgia",
-      "published": "2026-12-06T19:44:21Z",
-      "thumbnail": "https://i.ytimg.com/vi/MSZUPV6uBw0/hqdefault.jpg",
-      "sport": "skate",
-      "styles": [
-        "film"
-      ],
-      "url": "https://www.youtube.com/watch?v=MSZUPV6uBw0"
-    },
-    {
-      "id": "JInoZ8ONW9o",
-      "title": "Lads went off at the 2026 FIS World Cup Big Air Finals in #Beijing at Shougang #fisfreestyle #ski",
-      "channel": "Shaun Hanlon",
-      "published": "2026-12-06T19:25:55Z",
-      "thumbnail": "https://i.ytimg.com/vi/JInoZ8ONW9o/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "competition"
-      ],
-      "url": "https://www.youtube.com/watch?v=JInoZ8ONW9o"
     },
     {
       "id": "cSFiymQCOuE",
@@ -1215,18 +1179,6 @@
       "url": "https://www.youtube.com/watch?v=ZL4EpRXyqQs"
     },
     {
-      "id": "7IVOjqVXCgE",
-      "title": "Beijing (CHN), Men&#39;s &amp; Women&#39;s Big Air Finals | FIS Freeski World Cup",
-      "channel": "Ski & Snowboard World Cup",
-      "published": "2026-12-05T19:32:04Z",
-      "thumbnail": "https://i.ytimg.com/vi/7IVOjqVXCgE/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "competition"
-      ],
-      "url": "https://www.youtube.com/watch?v=7IVOjqVXCgE"
-    },
-    {
       "id": "lMqaa4wyjc4",
       "title": "Rayssa Leal cai na tentativa final e fica com o vice-campeonato no STU Rio",
       "channel": "Lance!",
@@ -1237,18 +1189,6 @@
         "competition"
       ],
       "url": "https://www.youtube.com/watch?v=lMqaa4wyjc4"
-    },
-    {
-      "id": "aY5hf0JlGwg",
-      "title": "Men&#39;s &amp; Women&#39;s Snowboard Big Air, Beijing (CHN) | Highlights | FIS Park &amp; Pipe",
-      "channel": "Ski & Snowboard World Cup",
-      "published": "2026-12-05T15:45:30Z",
-      "thumbnail": "https://i.ytimg.com/vi/aY5hf0JlGwg/hqdefault.jpg",
-      "sport": "snow",
-      "styles": [
-        "competition"
-      ],
-      "url": "https://www.youtube.com/watch?v=aY5hf0JlGwg"
     },
     {
       "id": "0sCYvvNNBUQ",
@@ -1275,18 +1215,6 @@
       "url": "https://www.youtube.com/watch?v=Ww4YqEl130k"
     },
     {
-      "id": "40fxfekUecE",
-      "title": "❤️ UM MOMENTO RARO!",
-      "channel": "Olimpíada Todo Dia",
-      "published": "2026-12-05T13:09:21Z",
-      "thumbnail": "https://i.ytimg.com/vi/40fxfekUecE/hqdefault.jpg",
-      "sport": "skate",
-      "styles": [
-        "competition"
-      ],
-      "url": "https://www.youtube.com/watch?v=40fxfekUecE"
-    },
-    {
       "id": "IcAjand8Ezg",
       "title": "Rayssa Leal garante segunda melhor nota e vai à final do STU Rio",
       "channel": "Lance!",
@@ -1309,18 +1237,6 @@
         "technical"
       ],
       "url": "https://www.youtube.com/watch?v=Wi31vPOH7lQ"
-    },
-    {
-      "id": "E97JNQCPD_Q",
-      "title": "Braden Hoban&#39;s &quot;Drone&quot; Rockstar Energy Part",
-      "channel": "ThrasherMagazine",
-      "published": "2026-12-04T17:00:28Z",
-      "thumbnail": "https://i.ytimg.com/vi/E97JNQCPD_Q/hqdefault.jpg",
-      "sport": "skate",
-      "styles": [
-        "street"
-      ],
-      "url": "https://www.youtube.com/watch?v=E97JNQCPD_Q"
     },
     {
       "id": "siTfGRSt8x0",
@@ -1585,6 +1501,18 @@
         "powder"
       ],
       "url": "https://www.youtube.com/watch?v=af0xTQu6lws"
+    },
+    {
+      "id": "9FOjqzeiCSo",
+      "title": "LIGA GAÚCHA DE STREET SKATE - ETAPA FINAL MONTENEGRO - SÁBADO",
+      "channel": "Liga Gaúcha de Street Skate",
+      "published": "2026-11-22T01:01:46Z",
+      "thumbnail": "https://i.ytimg.com/vi/9FOjqzeiCSo/hqdefault.jpg",
+      "sport": "skate",
+      "styles": [
+        "competition"
+      ],
+      "url": "https://www.youtube.com/watch?v=9FOjqzeiCSo"
     },
     {
       "id": "ZQ2fCMnF_p8",
